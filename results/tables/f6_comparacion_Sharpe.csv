@@ -1,0 +1,77 @@
+periodo,serie,media_%mes,t_NW,vol_anual_%,Sharpe_anual,max_drawdown_%,T
+OOS descubrimiento 1977-2003,MODELO · 1 FM-Lewellen (compuestos) (LS neto),2.4244,7.2303,17.0189,1.7095,-51.9447,324
+OOS descubrimiento 1977-2003,MODELO · 2 OLS agrupada (compuestos) (LS neto),2.4094,7.1403,17.2259,1.6784,-51.5123,324
+OOS descubrimiento 1977-2003,MODELO · 3 Ridge (compuestos) (LS neto),2.2944,6.6367,18.0151,1.5283,-55.3872,324
+OOS descubrimiento 1977-2003,MODELO · 4 LightGBM (compuestos) (LS neto),2.8456,9.0606,15.8243,2.1579,-41.3797,324
+OOS descubrimiento 1977-2003,MODELO · Random forest (compuestos) (LS neto),2.4323,7.1390,17.6724,1.6516,-48.7623,324
+OOS descubrimiento 1977-2003,MODELO · Ridge (46 características) (LS neto),2.1187,5.6587,18.2094,1.3962,-53.2235,324
+OOS descubrimiento 1977-2003,MODELO · LightGBM (46 características) (LS neto),3.4704,10.6649,16.2375,2.5647,-38.3146,324
+OOS descubrimiento 1977-2003,MODELO · OLS agrupada (46 características) (LS neto),2.3762,6.9521,17.1686,1.6609,-40.7030,324
+OOS descubrimiento 1977-2003,MODELO · EBM (46 características) (LS neto),2.7334,7.9281,18.1451,1.8077,-48.7300,324
+OOS descubrimiento 1977-2003,MODELO · 2 OLS agrupada (compuestos) pata larga − RF,1.3260,5.2263,15.9770,0.9959,-29.1605,324
+OOS descubrimiento 1977-2003,Mercado + overlay LS (2 OLS agrupada (compuestos)),3.0110,9.9141,18.6283,1.9396,-33.6165,324
+OOS descubrimiento 1977-2003,Mercado Mkt-RF (proxy S&P 500),0.6016,2.4498,15.8615,0.4552,-49.9955,324
+OOS descubrimiento 1977-2003,SMB,0.2660,1.4933,10.8414,0.2945,-56.4485,324
+OOS descubrimiento 1977-2003,HML,0.4163,2.0558,10.4173,0.4795,-39.7713,324
+OOS descubrimiento 1977-2003,RMW,0.3758,2.3296,9.1708,0.4917,-41.7874,324
+OOS descubrimiento 1977-2003,CMA,0.4108,3.2413,7.3829,0.6677,-17.2140,324
+OOS descubrimiento 1977-2003,UMD (momentum),0.9328,4.1918,15.1151,0.7405,-28.7575,324
+OOS descubrimiento 1977-2003,ST_Rev (reversión),0.4998,3.0849,11.7931,0.5086,-33.7714,324
+OOS descubrimiento 1977-2003,AQR QMJ (calidad),0.4871,3.6459,7.7280,0.7564,-20.8019,324
+OOS descubrimiento 1977-2003,AQR BAB (beta baja),1.1334,4.0269,13.7322,0.9905,-54.6480,324
+OOS descubrimiento 1977-2003,AQR HML-Devil,0.2735,1.2233,12.1152,0.2709,-50.6460,324
+OOS descubrimiento 1977-2003,JKP tema: accruals,0.2909,3.7285,4.2756,0.8164,-20.6768,324
+OOS descubrimiento 1977-2003,JKP tema: debt_issuance,0.3378,7.1093,2.6766,1.5143,-3.6724,324
+OOS descubrimiento 1977-2003,JKP tema: investment,0.4129,2.7519,9.0240,0.5491,-28.1316,324
+OOS descubrimiento 1977-2003,JKP tema: low_leverage,-0.0341,-0.1454,13.7367,-0.0298,-70.5581,324
+OOS descubrimiento 1977-2003,JKP tema: low_risk,0.1900,0.7454,15.8105,0.1442,-63.0400,324
+OOS descubrimiento 1977-2003,JKP tema: momentum,0.5310,3.0986,12.5384,0.5082,-28.9248,324
+OOS descubrimiento 1977-2003,JKP tema: profit_growth,0.2461,3.1051,4.3142,0.6845,-19.5700,324
+OOS descubrimiento 1977-2003,JKP tema: profitability,0.3450,2.4103,8.5078,0.4866,-33.0723,324
+OOS descubrimiento 1977-2003,JKP tema: quality,0.3338,3.8782,5.3385,0.7504,-12.1414,324
+OOS descubrimiento 1977-2003,JKP tema: seasonality,0.1554,4.3622,2.1576,0.8645,-3.3776,324
+OOS descubrimiento 1977-2003,JKP tema: short_term_reversal,0.1347,1.8690,5.0290,0.3214,-23.2935,324
+OOS descubrimiento 1977-2003,JKP tema: size,0.1549,1.1650,7.7178,0.2409,-46.5159,324
+OOS descubrimiento 1977-2003,JKP tema: value,0.4515,1.7551,14.1557,0.3828,-61.9601,324
+OOS descubrimiento 1977-2003,Chen-Zimmermann: 179 señales publicadas (mediana),,,,0.5880,,324
+OOS descubrimiento 1977-2003,Chen-Zimmermann: percentil 90,,,,1.3667,,324
+OOS descubrimiento 1977-2003,% señales CZ con Sharpe < modelo principal,,,,0.9441,,324
+OOS descubrimiento 1977-2003,Pata larga: alfa CAPM %mes (t),0.8074,4.5140,,,,324
+Holdout 2004-2016,MODELO · 1 FM-Lewellen (compuestos) (LS neto),0.9282,1.6272,18.6203,0.5982,-61.9198,156
+Holdout 2004-2016,MODELO · 2 OLS agrupada (compuestos) (LS neto),0.9296,1.6287,18.1453,0.6148,-61.2011,156
+Holdout 2004-2016,MODELO · 3 Ridge (compuestos) (LS neto),0.9299,1.6291,18.1447,0.6150,-61.2011,156
+Holdout 2004-2016,MODELO · 4 LightGBM (compuestos) (LS neto),0.9669,1.6622,18.5274,0.6262,-61.1998,156
+Holdout 2004-2016,MODELO · Random forest (compuestos) (LS neto),0.9403,1.6581,18.3560,0.6147,-61.5202,156
+Holdout 2004-2016,MODELO · Ridge (46 características) (LS neto),0.5912,1.0846,18.6370,0.3806,-62.1578,156
+Holdout 2004-2016,MODELO · LightGBM (46 características) (LS neto),1.4431,2.5819,18.8508,0.9186,-55.4028,156
+Holdout 2004-2016,MODELO · OLS agrupada (46 características) (LS neto),0.5910,1.0844,18.6045,0.3812,-62.1586,156
+Holdout 2004-2016,MODELO · EBM (46 características) (LS neto),0.8979,1.5719,19.1407,0.5629,-61.6651,156
+Holdout 2004-2016,MODELO · 2 OLS agrupada (compuestos) pata larga − RF,1.0285,2.6945,14.8359,0.8319,-45.6570,156
+Holdout 2004-2016,Mercado + overlay LS (2 OLS agrupada (compuestos)),1.5742,3.6647,16.7830,1.1256,-45.6902,156
+Holdout 2004-2016,Mercado Mkt-RF (proxy S&P 500),0.6446,1.7174,14.2252,0.5437,-51.4300,156
+Holdout 2004-2016,SMB,0.1617,0.9677,8.1815,0.2371,-15.8827,156
+Holdout 2004-2016,HML,0.1003,0.4412,8.6455,0.1392,-28.3172,156
+Holdout 2004-2016,RMW,0.3019,2.1219,5.7269,0.6326,-12.1214,156
+Holdout 2004-2016,CMA,0.0471,0.3836,4.7050,0.1202,-14.7019,156
+Holdout 2004-2016,UMD (momentum),0.0378,0.0879,15.8391,0.0287,-57.7765,156
+Holdout 2004-2016,ST_Rev (reversión),0.0079,0.0371,10.1930,0.0093,-32.1200,156
+Holdout 2004-2016,AQR QMJ (calidad),0.3505,1.3950,8.6782,0.4846,-28.2064,156
+Holdout 2004-2016,AQR BAB (beta baja),0.6121,2.4247,9.5683,0.7677,-39.9978,156
+Holdout 2004-2016,AQR HML-Devil,0.1776,0.5459,12.4298,0.1715,-38.4677,156
+Holdout 2004-2016,JKP tema: accruals,0.1070,1.5751,3.1108,0.4127,-9.1708,156
+Holdout 2004-2016,JKP tema: debt_issuance,0.0702,1.2742,2.3563,0.3576,-9.8194,156
+Holdout 2004-2016,JKP tema: investment,0.1300,1.0373,5.1062,0.3055,-21.2158,156
+Holdout 2004-2016,JKP tema: low_leverage,-0.0545,-0.4911,5.0515,-0.1294,-15.8077,156
+Holdout 2004-2016,JKP tema: low_risk,0.1492,0.6001,9.7680,0.1833,-31.9817,156
+Holdout 2004-2016,JKP tema: momentum,0.0400,0.1511,10.2632,0.0468,-40.4675,156
+Holdout 2004-2016,JKP tema: profit_growth,0.0318,0.4484,3.1543,0.1208,-10.0357,156
+Holdout 2004-2016,JKP tema: profitability,0.1559,1.3106,4.7380,0.3948,-16.5360,156
+Holdout 2004-2016,JKP tema: quality,0.2172,1.7743,5.0313,0.5181,-11.7091,156
+Holdout 2004-2016,JKP tema: seasonality,0.1357,2.9671,1.9196,0.8481,-2.7187,156
+Holdout 2004-2016,JKP tema: short_term_reversal,0.0320,0.4196,3.5764,0.1074,-11.5343,156
+Holdout 2004-2016,JKP tema: size,0.0520,0.3340,6.3537,0.0982,-19.4817,156
+Holdout 2004-2016,JKP tema: value,0.2275,1.5916,6.3325,0.4310,-16.0575,156
+Holdout 2004-2016,Chen-Zimmermann: 207 señales publicadas (mediana),,,,0.2999,,156
+Holdout 2004-2016,Chen-Zimmermann: percentil 90,,,,0.8717,,156
+Holdout 2004-2016,% señales CZ con Sharpe < modelo principal,,,,0.7633,,156
+Holdout 2004-2016,Pata larga: alfa CAPM %mes (t),0.3981,3.1043,,,,156

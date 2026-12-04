@@ -1,0 +1,75 @@
+#### etapa eval
+                                   IC_medio  t_NW_IC  IC_sd  ICIR_anual  pct_IC>0  LS_bruto_%mes    t_LS  Sharpe_bruto  Sharpe_neto  turnover_medio  max_drawdown_neto  Sharpe_neto_mitad_grande  LS_mitad_grande_%mes  alfa_FF5+UMD_%mes(neto)  t_alfa  \
+modelo                                                                                                                                                                                                                                                    
+1 FM-Lewellen (compuestos)            0.098   17.277  0.089       3.836     0.877          2.736   8.092         1.923        1.717           2.932             -0.525                     1.237                 2.069                    2.593   7.622   
+2 OLS agrupada (compuestos)           0.098   17.208  0.089       3.809     0.880          2.673   7.817         1.844        1.648           2.845             -0.530                     1.248                 2.053                    2.563   7.220   
+3 Ridge (compuestos)                  0.098   15.986  0.096       3.537     0.867          2.569   7.273         1.693        1.516           2.694             -0.565                     1.164                 2.001                    2.491   6.776   
+4 LightGBM (compuestos)               0.100   18.385  0.084       4.101     0.895          3.099   9.662         2.300        2.091           2.826             -0.420                     1.394                 2.215                    2.960   8.831   
+Random forest (compuestos)            0.098   16.555  0.092       3.677     0.873          2.667   7.489         1.771        1.585           2.800             -0.525                     1.211                 2.087                    2.618   7.050   
+EBM (compuestos)                      0.101   18.259  0.086       4.073     0.901          2.865   7.999         1.918        1.730           2.814             -0.541                     1.279                 2.134                    2.697   7.369   
+OLS agrupada (46 características)     0.101   18.821  0.085       4.102     0.895          2.664   7.579         1.823        1.647           2.582             -0.436                     1.396                 2.138                    2.494   7.047   
+Ridge (46 características)            0.101   17.348  0.090       3.858     0.886          2.385   6.207         1.533        1.380           2.409             -0.515                     1.321                 2.090                    2.230   5.770   
+LightGBM (46 características)         0.112   22.628  0.078       4.939     0.932          3.802  11.140         2.786        2.593           2.628             -0.351                     1.708                 2.580                    3.617  10.414   
+EBM (46 características)              0.104   20.080  0.081       4.429     0.907          3.097   8.628         2.074        1.902           2.578             -0.484                     1.386                 2.151                    3.003   8.161   
+
+                                   R2_spanning  alfa_mitad_grande  t_alfa_mitad_grande  
+modelo                                                                                  
+1 FM-Lewellen (compuestos)               0.017              1.925                6.008  
+2 OLS agrupada (compuestos)              0.023              1.947                6.192  
+3 Ridge (compuestos)                     0.021              1.926                5.836  
+4 LightGBM (compuestos)                  0.014              2.181                6.850  
+Random forest (compuestos)               0.022              2.026                5.987  
+EBM (compuestos)                         0.017              2.039                6.270  
+OLS agrupada (46 características)        0.014              1.967                6.849  
+Ridge (46 características)               0.008              1.934                6.405  
+LightGBM (46 características)            0.016              2.541                8.854  
+EBM (46 características)                 0.028              2.008                6.791  
+Puerta EBM: {'comp': {'t_lgbm_vs_wols': 1.620798968477462, 't_lgbm_vs_ridge': 1.3909260732842035, 'usar_EBM': False}, 'char46': {'t_lgbm_vs_wols': 7.799887670850449, 't_lgbm_vs_ridge': 6.3247996747740105, 'usar_EBM': True}}
+                                   de                              a     ΔIC    t_NW  meses_mejora  sube_escalon(t>=2)
+0          1 FM-Lewellen (compuestos)    2 OLS agrupada (compuestos)  0.0003  0.6415        0.5586               False
+1         2 OLS agrupada (compuestos)           3 Ridge (compuestos) -0.0003 -0.4010        0.4753               False
+2                3 Ridge (compuestos)        4 LightGBM (compuestos)  0.0019  1.3909        0.5463               False
+3                3 Ridge (compuestos)     Random forest (compuestos) -0.0001 -0.0674        0.5093               False
+6                3 Ridge (compuestos)     Ridge (46 características)  0.0026  1.3265        0.5062               False
+7             4 LightGBM (compuestos)  LightGBM (46 características)  0.0119  7.3011        0.6821                True
+8   OLS agrupada (46 características)     Ridge (46 características) -0.0001 -0.0481        0.5154               False
+9   OLS agrupada (46 características)  LightGBM (46 características)  0.0111  7.7999        0.7099                True
+10         Ridge (46 características)  LightGBM (46 características)  0.0111  6.3248        0.6759                True
+11         Ridge (46 características)       EBM (46 características)  0.0029  1.8852        0.5864               False
+12      LightGBM (46 características)       EBM (46 características) -0.0082 -7.7937        0.3148               False
+corr(pred FM, pred OLS agrupada) = 0.995
+                               t_NW         ΔIC(con-sin)        
+modelo                         lgbm   ridge         lgbm   ridge
+cluster                                                         
+investment[D2A]              0.7232  0.8631       0.0002  0.0002
+investment[DPI2A]            3.3423  3.1270       0.0011  0.0007
+low_risk[D2P]                0.4939  0.6742       0.0012  0.0019
+momentum[SUV]                6.6597  6.5409       0.0061  0.0069
+momentum[r12_2]              3.4049  3.5264       0.0073  0.0085
+profitability[CF]            3.7662  4.2470       0.0026  0.0035
+short_term_reversal[ST_REV]  6.4664  5.1792       0.0223  0.0205
+value[E2P]                   2.7686  2.6364       0.0025  0.0028
+value[NI]                    3.0354  2.6082       0.0010  0.0005
+                     SR_ann  PSR(0)    DSR   N    T
+trial                                              
+F4_char46_lgbm        2.593     1.0  0.999  54  324
+F4_comp_lgbm          2.091     1.0  0.934  54  324
+F4_char46_ebm         1.902     1.0  0.789  54  324
+F4_comp_ebm           1.730     1.0  0.571  54  324
+F4_comp_fm            1.717     1.0  0.553  54  324
+F4_char46_lgbm_big    1.708     1.0  0.539  54  324
+F4_comp_wols          1.648     1.0  0.446  54  324
+F4_char46_wols        1.647     1.0  0.444  54  324
+F4_comp_rf            1.585     1.0  0.350  54  324
+F4_comp_ridge         1.516     1.0  0.251  54  324
+F4_char46_wols_big    1.396     1.0  0.110  54  324
+F4_comp_lgbm_big      1.394     1.0  0.102  54  324
+F4_char46_ebm_big     1.386     1.0  0.104  54  324
+F4_char46_ridge       1.380     1.0  0.107  54  324
+F4_char46_ridge_big   1.321     1.0  0.059  54  324
+F4_comp_ebm_big       1.279     1.0  0.033  54  324
+F4_comp_wols_big      1.248     1.0  0.028  54  324
+F4_comp_fm_big        1.237     1.0  0.023  54  324
+F4_comp_rf_big        1.211     1.0  0.016  54  324
+F4_comp_ridge_big     1.164     1.0  0.010  54  324
+N intentos 66 N efectivo 54.2 PBO todos 0.0 PBO modelos 0.0

@@ -1,0 +1,103 @@
+{
+ "clusters": {
+  "momentum[r12_2]": [
+   "r12_2",
+   "r12_7",
+   "Rel2High"
+  ],
+  "low_risk[D2P]": [
+   "Beta",
+   "D2P",
+   "IdioVol",
+   "MktBeta",
+   "Resid_Var",
+   "Variance"
+  ],
+  "quality[PROF]": [
+   "CTO",
+   "PROF"
+  ],
+  "profitability[CF]": [
+   "CF",
+   "OP",
+   "PCM",
+   "PM",
+   "RNA",
+   "ROA",
+   "ROE"
+  ],
+  "low_leverage[Lev]": [
+   "Lev"
+  ],
+  "value[E2P]": [
+   "BEME",
+   "CF2P",
+   "E2P",
+   "Q",
+   "S2P"
+  ],
+  "investment[DPI2A]": [
+   "DPI2A",
+   "Investment",
+   "NOA"
+  ],
+  "value[NI]": [
+   "NI"
+  ],
+  "investment[D2A]": [
+   "D2A"
+  ],
+  "momentum[SUV]": [
+   "SUV"
+  ],
+  "short_term_reversal[ST_REV]": [
+   "ST_REV"
+  ]
+ },
+ "signs": {
+  "BEME": 1,
+  "Beta": -1,
+  "CF": 1,
+  "CF2P": 1,
+  "CTO": 1,
+  "D2A": 1,
+  "D2P": 1,
+  "DPI2A": -1,
+  "E2P": 1,
+  "IdioVol": -1,
+  "Investment": -1,
+  "Lev": -1,
+  "MktBeta": -1,
+  "NI": -1,
+  "NOA": -1,
+  "OP": 1,
+  "PCM": 1,
+  "PM": 1,
+  "PROF": 1,
+  "Q": -1,
+  "r12_2": 1,
+  "r12_7": 1,
+  "Rel2High": 1,
+  "Resid_Var": -1,
+  "RNA": 1,
+  "ROA": 1,
+  "ROE": 1,
+  "S2P": 1,
+  "ST_REV": -1,
+  "SUV": 1,
+  "Variance": -1
+ },
+ "survivors": [
+  "momentum[r12_2]",
+  "low_risk[D2P]",
+  "profitability[CF]",
+  "value[E2P]",
+  "investment[DPI2A]",
+  "value[NI]",
+  "investment[D2A]",
+  "momentum[SUV]",
+  "short_term_reversal[ST_REV]"
+ ],
+ "k": 11,
+ "ARI_vs_JKP": 0.7217457214664699
+}

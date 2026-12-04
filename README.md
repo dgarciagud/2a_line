@@ -1,0 +1,67 @@
+# TFM · Línea 2.A — Descubrimiento de factores cross-seccionales con machine learning
+
+Implementación completa del anexo práctico de la guía (línea 2, sublínea 2.A):
+fases 0–5, registro de intentos, DSR, PBO y tests anti look-ahead.
+La memoria de resultados está en `INFORME_2A.md`.
+
+## Datos (todos gratuitos)
+
+| Fuente | Qué se usa | Cómo se obtiene |
+|---|---|---|
+| Chen, Pelger y Zhu (2024), vía repositorio de S. Jansen (`data/equities/firm_characteristics`) | Panel acción × mes 1967–2016, 46 características en rango, retorno del mes de la fila (características conocidas al cierre del mes anterior), id anónimo de empresa (tensores NPZ) | Google Drive de los autores (`drive.usercontent.google.com`, ids en `download.py` del repo) |
+| Ken French Data Library (`data/factors/ff_download.py`) | FF5 (2×3), UMD, ST_Rev, FF3 diario (volatilidad de mercado), 49 industrias | `mba.tuck.dartmouth.edu/.../ftp/*.zip` |
+| AQR (`data/factors/aqr_download.py`) | QMJ, BAB, HML-Devil, UMD (EE. UU., mensual) | `www.aqr.com/-/media/AQR/Documents/Insights/Data-Sets/*.xlsx` |
+| Jensen, Kelly y Pedersen (JKP, `jkpfactors.com`) | 13 temas y 153 factores, EE. UU., mensual, VW cap | `data.jkpfactors.com/public/[usa]_[all_themes]_[monthly]_[vw_cap].parquet` |
+| Chen y Zimmermann (Open Source Asset Pricing) | Carteras long-short de 212 señales publicadas | paquete `openassetpricing` (Hugging Face, release 2025.10) |
+| FRED | BAA y AAA (diferencial de crédito, variable de régimen) | `fred.stlouisfed.org/graph/fredgraph.csv?id=BAA,AAA` |
+
+Los ficheros brutos se guardan en `data/raw/` y los procesados en `data/processed/`.
+
+## Ejecución
+
+```bash
+cd src
+python 00_build_panel.py     # Fase 0: panel, objetivo, pesos 1/N(t), factores externos
+python hypotheses.py         # Hipótesis prerregistradas (signo y tema JKP de las 46)
+python 01_screening.py       # Fase 1: cribado univariante
+python 02_redundancy.py      # Fase 2: clusters, compuestos, clustered MDA
+python 03_regime.py          # Fase 3: régimen (solo con hipótesis previa)
+python 04_models.py          # Fase 4: FM, escalera, LOO por cluster, SHAP, carteras, DSR/PBO
+python 05_holdout.py         # Fase 5: holdout 2004–2016 (una única ejecución)
+python 05_holdout.py --bookkeeping  # Reregistra los intentos H_ y calcula los DSR del holdout sin reentrenar
+python 06_compare.py         # Comparación con factores conocidos (IC, Sharpe, Ledoit-Wolf)
+python 07_tests.py           # Tests de integridad y anti look-ahead
+python 08_catalog.py         # Spanning por cluster y catálogo final de las 46 características
+```
+
+`src/common.py` contiene utilidades (Newey-West, BH, DSR, PBO-CSCV, registro de intentos);
+`src/wf.py` el motor walk-forward y los modelos (FM-Lewellen, OLS agrupada ponderada,
+ridge, LightGBM, random forest, EBM).
+
+## Decisiones de diseño relevantes
+
+- **Alineación temporal verificada**: el `ret` de la fila *t* reaparece como `ST_REV`
+  en *t+1* (ρ = 0,9999) ⇒ el `ret` de la fila *t* es el retorno **del mes t** y las
+  características son las conocidas al cierre de *t−1*. Se confirma con los factores
+  de French: el spread de r12_2 correlaciona 0,86 con UMD del mismo mes y ≈ 0 con los
+  adyacentes (test automático en `07_tests.py`). `rdate = date`; los factores externos
+  se alinean con ese mes. Una primera versión (v1) desplazó esta fecha un mes; está
+  archivada en `archive/v1_desalineado_1mes/` y declarada en el informe.
+- **Periodos por mes de retorno**: descubrimiento 1967-01…2003-12 (OOS del walk-forward 1977-01…2003-12); holdout 2004-01…2016-12.
+- **Walk-forward**: anual, ventana de 10 años, purga de 1 mes; hiperparámetros elegidos
+  solo con los 2 últimos años de cada ventana de entrenamiento. Primer año OOS: 1977.
+- **Pesos 1/N(t)** en todos los ajustes; **N efectivo = meses** (t de Newey-West sobre
+  series mensuales, retardo floor(4(T/100)^(2/9))).
+- **Sin capitalización en niveles**: el conjunto CPZ solo trae el rango de tamaño (LME).
+  La versión "ponderada por capitalización" se sustituye por la cartera restringida a la
+  **mitad grande** (LME > mediana) y el control de tamaño de la fase 1 se hace con
+  **ordenación doble** por terciles de LME (la guía admite una de las dos).
+- **Turnover** con el identificador anónimo de empresa de los tensores NPZ; en los dos
+  cambios de tensor (1986→1987 y 1991→1992) los identificadores cambian de espacio, lo que
+  infla el turnover de dos meses (efecto despreciable y conservador).
+- **Costes**: 10 pb por unidad de turnover (una cara).
+- **Hipótesis prerregistradas** (`hypotheses.py`, `03_regime.py`) escritas antes de cada fase.
+- **Regla de uso del EBM** (fijada por quien firma el TFM): el EBM solo se ajusta en
+  un conjunto de variables si LightGBM mejora claramente a la OLS agrupada **y** al ridge
+  (ΔIC con t NW ≥ 2 frente a ambos). Se evalúa por conjunto (`ebm_gate.json`): no se cumple
+  en los compuestos y sí en las 46 características.

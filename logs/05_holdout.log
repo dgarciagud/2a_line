@@ -1,0 +1,129 @@
+Modelo principal (regla de la escalera): 2 OLS agrupada (compuestos)
+1 FM-Lewellen (compuestos) IC=0.0676 t=7.38 SRnet=0.61
+2 OLS agrupada (compuestos) IC=0.0668 t=7.20 SRnet=0.61
+3 Ridge (compuestos) IC=0.0668 t=7.20 SRnet=0.61
+4 LightGBM (compuestos) IC=0.0725 t=8.56 SRnet=0.64
+Random forest (compuestos) IC=0.0727 t=8.21 SRnet=0.60
+OLS agrupada (46 características) IC=0.0652 t=7.85 SRnet=0.41
+Ridge (46 características) IC=0.0652 t=7.85 SRnet=0.41
+LightGBM (46 características) IC=0.0787 t=9.40 SRnet=0.90
+EBM (46 características) IC=0.0704 t=8.88 SRnet=0.63
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+  sr = r.mean() / r.std(ddof=1)
+  ret = ret.dtype.type(ret / rcount)
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  g3 = stats.skew(r)
+  g4 = stats.kurtosis(r, fisher=False)
+  dsr = stats.norm.cdf((sr - sr0) * np.sqrt(T - 1) / den)
+  psr0 = stats.norm.cdf(sr * np.sqrt(T - 1) / den)
+                                   IC_medio  t_NW_IC  IC_sd  ICIR_anual  pct_IC>0  LS_bruto_%mes   t_LS  Sharpe_bruto  Sharpe_neto  turnover_medio  max_drawdown_neto  Sharpe_neto_mitad_grande  alfa_FF5+UMD_%mes(neto)  t_alfa  R2_spanning  \
+modelo                                                                                                                                                                                                                                          
+1 FM-Lewellen (compuestos)            0.068    7.376  0.100       2.346     0.750          1.203  2.109         0.779        0.613           2.566             -0.622                     0.055                    0.679   1.228        0.090   
+2 OLS agrupada (compuestos)           0.067    7.199  0.101       2.288     0.756          1.167  2.023         0.770        0.610           2.435             -0.610                     0.085                    0.674   1.220        0.089   
+3 Ridge (compuestos)                  0.067    7.199  0.101       2.288     0.756          1.167  2.023         0.770        0.610           2.435             -0.610                     0.086                    0.674   1.220        0.089   
+4 LightGBM (compuestos)               0.072    8.564  0.090       2.788     0.795          1.232  2.178         0.802        0.644           2.439             -0.591                     0.111                    0.760   1.381        0.090   
+Random forest (compuestos)            0.073    8.213  0.094       2.670     0.782          1.159  2.027         0.749        0.598           2.342             -0.622                     0.134                    0.720   1.318        0.077   
+OLS agrupada (46 características)     0.065    7.849  0.092       2.455     0.795          0.836  1.519         0.543        0.409           2.069             -0.612                    -0.145                    0.378   0.708        0.085   
+Ridge (46 características)            0.065    7.847  0.092       2.455     0.795          0.844  1.535         0.549        0.414           2.069             -0.613                    -0.145                    0.383   0.718        0.084   
+LightGBM (46 características)         0.079    9.400  0.090       3.037     0.833          1.626  2.892         1.040        0.897           2.241             -0.546                     0.162                    1.169   2.163        0.079   
+EBM (46 características)              0.070    8.881  0.088       2.781     0.840          1.207  2.171         0.755        0.627           2.049             -0.623                    -0.007                    0.731   1.349        0.077   
+
+                                   alfa_mitad_grande  t_alfa_mitad_grande  PRINCIPAL  IC_descubrimiento  Sharpe_neto_descubrimiento  encogimiento_IC_%  encogimiento_Sharpe_%  mismo_signo  PSR(0)_holdout  DSR_holdout  
+modelo                                                                                                                                                                                                                   
+1 FM-Lewellen (compuestos)                    -0.182               -0.445      False              0.098                       1.717             31.042                 64.307         True             NaN          NaN  
+2 OLS agrupada (compuestos)                   -0.117               -0.286       True              0.098                       1.648             32.082                 63.009         True             NaN          NaN  
+3 Ridge (compuestos)                          -0.116               -0.286      False              0.098                       1.516             31.944                 59.794         True             NaN          NaN  
+4 LightGBM (compuestos)                       -0.116               -0.286      False              0.100                       2.091             27.468                 69.212         True             NaN          NaN  
+Random forest (compuestos)                    -0.080               -0.191      False              0.098                       1.585             25.867                 62.292         True             NaN          NaN  
+OLS agrupada (46 características)             -0.402               -0.919      False              0.101                       1.646             35.269                 75.162         True             NaN          NaN  
+Ridge (46 características)                    -0.400               -0.910      False              0.101                       1.380             35.256                 69.982         True             NaN          NaN  
+LightGBM (46 características)                 -0.042               -0.093      False              0.112                       2.593             29.636                 65.422         True             NaN          NaN  
+EBM (46 características)                      -0.266               -0.648      False              0.104                       1.902             32.080                 67.052         True             NaN          NaN  
+            robusto_descubrimiento  ...  mantiene_signo
+feature                             ...                
+SUV                           True  ...            True
+ST_REV                        True  ...            True
+r12_2                         True  ...            True
+NI                            True  ...            True
+r12_7                         True  ...            True
+OP                            True  ...            True
+CF2P                          True  ...            True
+Investment                    True  ...            True
+DPI2A                         True  ...            True
+BEME                          True  ...            True
+C                             True  ...           False
+
+[11 rows x 5 columns]

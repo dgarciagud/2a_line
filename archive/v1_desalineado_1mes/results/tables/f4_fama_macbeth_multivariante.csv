@@ -1,0 +1,41 @@
+dependiente,especificacion,variable,coef_medio,t_NW,miembros
+ret_%,solo controles,ctl_LME,-0.2874,-3.0117,LME
+ret_%,solo controles,ctl_BEME,0.1807,2.5330,BEME
+ret_%,solo controles,ctl_OP,0.1406,2.5022,OP
+ret_%,solo controles,ctl_Investment,-0.2674,-7.5944,Investment
+ret_%,solo controles,ctl_r12_2,0.3184,4.1620,r12_2
+ret_%,solo controles,ctl_ST_REV,-0.7704,-11.7414,ST_REV
+ret_%,controles + compuestos,momentum[r12_2],0.2469,3.9621,"r12_7, Rel2High"
+ret_%,controles + compuestos,low_risk[D2P],-0.0334,-0.3650,"Beta, D2P, IdioVol, MktBeta, Resid_Var, Variance"
+ret_%,controles + compuestos,profitability[CF],0.1536,3.3921,"CF, PCM, PM, RNA, ROA, ROE"
+ret_%,controles + compuestos,value[E2P],0.0872,1.4565,"CF2P, E2P, Q, S2P"
+ret_%,controles + compuestos,investment[DPI2A],0.2008,5.6087,"DPI2A, NOA"
+ret_%,controles + compuestos,value[NI],0.1045,4.7720,NI
+ret_%,controles + compuestos,investment[D2A],0.1709,4.6456,D2A
+ret_%,controles + compuestos,momentum[SUV],0.4520,15.7032,SUV
+ret_%,controles + compuestos,ctl_LME,-0.3271,-4.2404,LME
+ret_%,controles + compuestos,ctl_BEME,0.1031,1.9540,BEME
+ret_%,controles + compuestos,ctl_OP,0.0134,0.3363,OP
+ret_%,controles + compuestos,ctl_Investment,-0.0938,-2.6011,Investment
+ret_%,controles + compuestos,ctl_r12_2,0.1110,1.3302,r12_2
+ret_%,controles + compuestos,ctl_ST_REV,-0.9724,-14.8395,ST_REV
+rango,solo controles,ctl_LME,0.0354,4.6180,LME
+rango,solo controles,ctl_BEME,0.0351,6.8622,BEME
+rango,solo controles,ctl_OP,0.0274,7.7541,OP
+rango,solo controles,ctl_Investment,-0.0121,-4.4102,Investment
+rango,solo controles,ctl_r12_2,0.0400,7.1345,r12_2
+rango,solo controles,ctl_ST_REV,-0.0683,-15.1495,ST_REV
+rango,controles + compuestos,momentum[r12_2],0.0203,3.8471,"r12_7, Rel2High"
+rango,controles + compuestos,low_risk[D2P],0.0398,5.7069,"Beta, D2P, IdioVol, MktBeta, Resid_Var, Variance"
+rango,controles + compuestos,profitability[CF],0.0213,5.8920,"CF, PCM, PM, RNA, ROA, ROE"
+rango,controles + compuestos,value[E2P],0.0148,3.0531,"CF2P, E2P, Q, S2P"
+rango,controles + compuestos,investment[DPI2A],0.0123,4.6839,"DPI2A, NOA"
+rango,controles + compuestos,value[NI],0.0100,5.2842,NI
+rango,controles + compuestos,investment[D2A],0.0078,2.8207,D2A
+rango,controles + compuestos,momentum[SUV],0.0355,18.0656,SUV
+rango,controles + compuestos,ctl_LME,0.0162,2.4763,LME
+rango,controles + compuestos,ctl_BEME,0.0142,3.2519,BEME
+rango,controles + compuestos,ctl_OP,0.0049,1.7273,OP
+rango,controles + compuestos,ctl_Investment,-0.0033,-1.1513,Investment
+rango,controles + compuestos,ctl_r12_2,0.0191,3.2889,r12_2
+rango,controles + compuestos,ctl_ST_REV,-0.0848,-19.6137,ST_REV

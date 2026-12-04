@@ -1,0 +1,6 @@
+cluster,R,signo_esperado,referencia,gamma_%,t_NW,percentil_vs_sombras,T,b_medio_bajo,b_medio_alto,peor_mes_alto,indicio
+momentum[r12_2],mkt_state,1,"Cooper, Gutierrez y Hameed (2004)",0.1564,1.2608,0.9340,444,-0.0932,0.3038,-3.8322,False
+momentum[r12_2],mkt_vol,-1,Daniel y Moskowitz (2016),-0.2721,-1.3901,0.8840,444,0.3521,0.1967,-16.8014,False
+short_term_reversal[ST_REV],mkt_vol,1,Nagel (2012),0.4139,1.7897,0.9480,444,0.4669,0.7529,-10.2527,False
+short_term_reversal[ST_REV],disp,1,Nagel (2012),0.1470,1.0241,0.8680,324,0.4850,0.7482,-10.2527,False
+low_risk[D2P],credit,-1,Frazzini y Pedersen (2014),-0.0182,-0.0827,0.3920,444,-0.0806,0.1372,-9.1461,False

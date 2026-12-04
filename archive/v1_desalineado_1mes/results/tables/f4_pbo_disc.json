@@ -1,0 +1,23 @@
+{
+ "N_intentos": 66,
+ "N_efectivo": 54.180454306454465,
+ "T_meses": 324,
+ "PBO_todos_los_intentos": {
+  "PBO": 0.0,
+  "n_comb": 12870,
+  "N": 66,
+  "T": 324,
+  "median_logit": 4.1896547420264225,
+  "slope_oos_on_is": -0.6227837346460744,
+  "prob_oos_loss": 0.0
+ },
+ "PBO_solo_modelos_F4": {
+  "PBO": 0.0,
+  "n_comb": 12870,
+  "N": 20,
+  "T": 324,
+  "median_logit": 2.99573227355399,
+  "slope_oos_on_is": -0.9063334755055868,
+  "prob_oos_loss": 0.0
+ }
+}

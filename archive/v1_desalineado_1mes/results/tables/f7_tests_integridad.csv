@@ -1,0 +1,7 @@
+test,resultado,detalle
+"timing: corr(ret_t, ST_REV_{t+1}) > 0.99",PASA,0.99991
+compuestos idénticos antes de d,PASA,max|Δ|=0.00e+00
+régimen (z expansivo) idéntico antes de d,PASA,
+predicciones walk-forward ridge idénticas antes de d,PASA,max|Δ|=0.00e+00
+predicciones walk-forward fm idénticas antes de d,PASA,max|Δ|=0.00e+00
+ningún retorno del descubrimiento en el holdout,PASA,2003-12-31

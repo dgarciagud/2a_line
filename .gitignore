@@ -1,0 +1,6 @@
+# Datos brutos y procesados (varios GB): se regeneran con src/00_build_panel.py
+data/raw/
+data/processed/*
+!data/processed/*.json
+__pycache__/
+*.pyc

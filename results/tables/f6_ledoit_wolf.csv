@@ -1,0 +1,93 @@
+periodo,modelo,frente_a,ΔSR_anual,z,p,T
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),Mercado Mkt-RF (proxy S&P 500),1.2252,2.8616,0.0042,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),SMB,1.3861,3.1406,0.0017,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),HML,1.2007,3.7227,0.0002,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),RMW,1.1885,4.7484,0.0000,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),CMA,1.0123,2.9899,0.0028,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),UMD (momentum),0.9393,2.9264,0.0034,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),ST_Rev (reversión),1.1716,3.4352,0.0006,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),AQR QMJ (calidad),0.9235,3.9706,0.0001,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),AQR BAB (beta baja),0.6890,2.0767,0.0378,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),AQR HML-Devil,1.4098,3.8847,0.0001,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: accruals,0.8633,2.2214,0.0263,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: debt_issuance,0.1644,0.4340,0.6643,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: investment,1.1311,3.7307,0.0002,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: low_leverage,1.7109,3.7036,0.0002,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: low_risk,1.5366,6.0632,0.0000,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: momentum,1.1720,3.4782,0.0005,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: profit_growth,0.9954,2.4093,0.0160,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: profitability,1.1936,4.5447,0.0000,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: quality,0.9294,2.6063,0.0092,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: seasonality,0.8152,2.2787,0.0227,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: short_term_reversal,1.3591,4.5965,0.0000,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: size,1.4398,3.0780,0.0021,324
+OOS descubrimiento 1977-2003,2 OLS agrupada (compuestos),JKP tema: value,1.2977,4.4434,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),Mercado Mkt-RF (proxy S&P 500),2.1128,4.4403,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),SMB,2.2737,4.5747,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),HML,2.0884,5.4221,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),RMW,2.0762,7.4135,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),CMA,1.9000,4.6150,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),UMD (momentum),1.8270,4.4517,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),ST_Rev (reversión),2.0593,5.7604,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),AQR QMJ (calidad),1.8111,5.7443,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),AQR BAB (beta baja),1.5767,4.1560,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),AQR HML-Devil,2.2974,5.7853,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: accruals,1.7510,3.8821,0.0001,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: debt_issuance,1.0521,2.5775,0.0100,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: investment,2.0187,5.6782,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: low_leverage,2.5985,4.9520,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: low_risk,2.4242,7.6879,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: momentum,2.0596,4.9396,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: profit_growth,1.8831,3.9088,0.0001,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: profitability,2.0813,7.0176,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: quality,1.8171,4.2614,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: seasonality,1.7028,3.8299,0.0001,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: short_term_reversal,2.2468,6.8676,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: size,2.3274,4.4860,0.0000,324
+OOS descubrimiento 1977-2003,LightGBM (46 características),JKP tema: value,2.1853,6.8991,0.0000,324
+Holdout 2004-2016,2 OLS agrupada (compuestos),Mercado Mkt-RF (proxy S&P 500),0.0713,0.1022,0.9186,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),SMB,0.3789,0.6323,0.5272,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),HML,0.4772,0.7984,0.4246,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),RMW,-0.0179,-0.0473,0.9622,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),CMA,0.4962,0.8680,0.3854,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),UMD (momentum),0.5880,2.2581,0.0239,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),ST_Rev (reversión),0.6075,1.1123,0.2660,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),AQR QMJ (calidad),0.1306,0.4695,0.6387,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),AQR BAB (beta baja),-0.1534,-0.2653,0.7908,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),AQR HML-Devil,0.4448,0.6485,0.5166,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: accruals,0.2027,0.3378,0.7355,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: debt_issuance,0.2580,0.4710,0.6376,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: investment,0.3103,0.5758,0.5647,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: low_leverage,0.7466,1.2836,0.1993,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: low_risk,0.4329,1.7062,0.0880,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: momentum,0.5698,2.0936,0.0363,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: profit_growth,0.4956,1.3181,0.1875,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: profitability,0.2207,0.8616,0.3889,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: quality,0.0970,0.2640,0.7918,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: seasonality,-0.2340,-0.4952,0.6204,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: short_term_reversal,0.5090,1.0534,0.2922,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: size,0.5183,0.7489,0.4539,156
+Holdout 2004-2016,2 OLS agrupada (compuestos),JKP tema: value,0.1843,0.3413,0.7329,156
+Holdout 2004-2016,LightGBM (46 características),Mercado Mkt-RF (proxy S&P 500),0.3761,0.5445,0.5861,156
+Holdout 2004-2016,LightGBM (46 características),SMB,0.6837,1.1499,0.2502,156
+Holdout 2004-2016,LightGBM (46 características),HML,0.7820,1.3006,0.1934,156
+Holdout 2004-2016,LightGBM (46 características),RMW,0.2869,0.7122,0.4763,156
+Holdout 2004-2016,LightGBM (46 características),CMA,0.8010,1.4097,0.1586,156
+Holdout 2004-2016,LightGBM (46 características),UMD (momentum),0.8928,3.1797,0.0015,156
+Holdout 2004-2016,LightGBM (46 características),ST_Rev (reversión),0.9123,1.6660,0.0957,156
+Holdout 2004-2016,LightGBM (46 características),AQR QMJ (calidad),0.4354,1.4330,0.1519,156
+Holdout 2004-2016,LightGBM (46 características),AQR BAB (beta baja),0.1514,0.2603,0.7946,156
+Holdout 2004-2016,LightGBM (46 características),AQR HML-Devil,0.7496,1.0816,0.2794,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: accruals,0.5075,0.8197,0.4124,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: debt_issuance,0.5628,1.0317,0.3022,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: investment,0.6151,1.1149,0.2649,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: low_leverage,1.0514,1.8059,0.0709,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: low_risk,0.7377,2.5238,0.0116,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: momentum,0.8747,2.9946,0.0027,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: profit_growth,0.8004,2.1056,0.0352,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: profitability,0.5255,1.9516,0.0510,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: quality,0.4018,1.0945,0.2737,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: seasonality,0.0708,0.1438,0.8857,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: short_term_reversal,0.8139,1.6613,0.0967,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: size,0.8231,1.1893,0.2343,156
+Holdout 2004-2016,LightGBM (46 características),JKP tema: value,0.4892,0.8921,0.3723,156

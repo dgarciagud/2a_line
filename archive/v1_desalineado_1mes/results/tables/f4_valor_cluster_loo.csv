@@ -1,0 +1,19 @@
+modelo,cluster,miembros,ΔIC(con-sin),t_NW,aporta(t>=2)
+ridge,momentum[r12_2],"r12_2, r12_7, Rel2High",0.00848,3.52639,True
+ridge,low_risk[D2P],"Beta, D2P, IdioVol, MktBeta, Resid_Var, Variance",0.00187,0.67416,False
+ridge,profitability[CF],"CF, OP, PCM, PM, RNA, ROA, ROE",0.00348,4.24704,True
+ridge,value[E2P],"BEME, CF2P, E2P, Q, S2P",0.00279,2.63638,True
+ridge,investment[DPI2A],"DPI2A, Investment, NOA",0.00068,3.12701,True
+ridge,value[NI],NI,0.00052,2.60816,True
+ridge,investment[D2A],D2A,0.00022,0.86312,False
+ridge,momentum[SUV],SUV,0.00686,6.54090,True
+ridge,short_term_reversal[ST_REV],ST_REV,0.02047,5.17922,True
+lgbm,momentum[r12_2],"r12_2, r12_7, Rel2High",0.00726,3.40494,True
+lgbm,low_risk[D2P],"Beta, D2P, IdioVol, MktBeta, Resid_Var, Variance",0.00122,0.49390,False
+lgbm,profitability[CF],"CF, OP, PCM, PM, RNA, ROA, ROE",0.00257,3.76616,True
+lgbm,value[E2P],"BEME, CF2P, E2P, Q, S2P",0.00248,2.76858,True
+lgbm,investment[DPI2A],"DPI2A, Investment, NOA",0.00106,3.34229,True
+lgbm,value[NI],NI,0.00104,3.03539,True
+lgbm,investment[D2A],D2A,0.00023,0.72316,False
+lgbm,momentum[SUV],SUV,0.00608,6.65966,True
+lgbm,short_term_reversal[ST_REV],ST_REV,0.02231,6.46644,True

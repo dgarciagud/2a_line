@@ -1,0 +1,15 @@
+cluster,miembros,n,temas_jkp,IC_compuesto,t_NW_compuesto,mejor_miembro,IC_mejor_miembro(alineado),compuesto>=mejor,ratio_IC,importancia_media,t_NW,imp_1977-1986,imp_1987-1996,imp_1997-2003,decadas_positivas_de_3,p95_sombras,> p95 sombras,SOBREVIVE
+investment[D2A],D2A,1.00000,investment,0.00980,2.93149,D2A,0.00980,True,1.00047,0.00070,2.89344,-0.00001,0.00106,0.00119,2,0.00009,True,True
+investment[DPI2A],"DPI2A, Investment, NOA",3.00000,investment,0.00975,2.74943,DPI2A,0.01020,False,0.95610,0.00131,3.98093,0.00097,0.00135,0.00173,3,0.00009,True,True
+low_leverage[Lev],Lev,1.00000,low_leverage,0.01704,4.17721,Lev,0.01700,True,1.00228,0.00014,0.72442,-0.00024,0.00024,0.00053,2,0.00009,True,False
+low_risk[D2P],"Beta, D2P, IdioVol, MktBeta, Resid_Var, Variance",6.00000,"low_risk, value",0.06510,7.91373,Variance,0.06570,False,0.99087,0.01155,3.86944,0.01471,0.01344,0.00434,3,0.00009,True,True
+momentum[SUV],SUV,1.00000,momentum,0.03124,9.72098,SUV,0.03120,True,1.00124,0.01183,12.56906,0.01080,0.01075,0.01486,3,0.00009,True,True
+momentum[r12_2],"r12_2, r12_7, Rel2High",3.00000,momentum,0.05252,8.91218,r12_2,0.05490,False,0.95662,0.01832,7.53351,0.01833,0.01769,0.01922,3,0.00009,True,True
+profitability[CF],"CF, OP, PCM, PM, RNA, ROA, ROE",7.00000,profitability,0.03226,6.06773,PM,0.03100,True,1.04054,0.00652,4.97102,0.00629,0.00674,0.00652,3,0.00009,True,True
+profitability[PROF],"ATO, CTO, PROF",3.00000,"profitability, quality",0.01242,2.43730,PROF,0.01330,False,0.93390,-0.00009,-0.13578,-0.00098,0.00068,0.00009,2,0.00009,False,False
+shadow1,,,,,,,,,,0.00006,1.39755,0.00018,-0.00004,0.00001,2,0.00009,False,False
+shadow2,,,,,,,,,,-0.00001,-0.70086,-0.00003,-0.00001,0.00002,1,0.00009,False,False
+shadow3,,,,,,,,,,-0.00002,-1.59677,-0.00002,-0.00003,-0.00003,0,0.00009,False,False
+short_term_reversal[ST_REV],ST_REV,1.00000,short_term_reversal,0.05455,11.19725,ST_REV,0.05450,True,1.00088,0.03485,10.07224,0.05055,0.02597,0.02512,3,0.00009,True,True
+value[E2P],"BEME, CF2P, E2P, Q, S2P",5.00000,value,0.03376,5.97584,E2P,0.04470,False,0.75522,0.00578,4.16700,0.00962,0.00401,0.00283,3,0.00009,True,True
+value[NI],NI,1.00000,value,0.03010,7.56548,NI,0.03010,True,0.99992,0.00095,2.70158,0.00093,0.00050,0.00160,3,0.00009,True,True

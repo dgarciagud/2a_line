@@ -1,0 +1,22 @@
+Using cookies from /root/.cache/gdown/cookies.txt
+warning: `--folder` is no longer required for folder URLs and will be removed in a future release
+Retrieving folder contents
+Processing file 1h9O7YwPLaRBbghtF50Cr-JmIq0aHHi4Y datasets.zip
+Processing file 1m8H4IOYRAUVDLUrneCQLDDcSHJIsNIY1 Macro.csv
+Processing file 1gNfB8EXMQVz1SnIJ-yMALtdvGEDb8fU2 RetChar.csv
+Processing file 16CcdIdPxsyH3cRGHcx5P_VUnH9tggtOb sample_checkpoints.zip
+Retrieving folder contents completed
+Building directory structure
+Building directory structure completed
+Failed to use proxy:
+
+	HTTPSConnectionPool(host='doc-14-bs-docs.googleusercontent.com',
+	port=443): Max retries exceeded with url: /docs/securesc/6hadv5iual7uu
+	uokt9eqpm6elfctkv9v/bi3vthpj2lt6b31720u2a90thdd8tg14/1796385300000/109
+	86279960349403935/07767636679761021629Z/1h9O7YwPLaRBbghtF50Cr-
+	JmIq0aHHi4Y?uuid=525a7720-07f3-4836-8631-932d8184c3ba (Caused by
+	ProxyError('Unable to connect to proxy', OSError('Tunnel connection
+	failed: 403 Forbidden (agent proxy: no rule or network setting allows
+	this host)')))
+
+Please check your proxy settings.

@@ -1,0 +1,10 @@
+test,resultado,detalle
+sin look-ahead: ret de la fila t reaparece como ST_REV en t+1 (corr > 0.99),PASA,0.99991
+alineación FF: F1_Q5Q1_r12_2 vs UMD máxima en el mismo mes,PASA,lag-1=-0.09 lag0=0.86 lag1=-0.02
+alineación FF: F1_Q5Q1_ST_REV vs ST_Rev máxima en el mismo mes,PASA,lag-1=0.02 lag0=0.79 lag1=-0.04
+alineación FF: F1_Q5Q1_BEME vs HML máxima en el mismo mes,PASA,lag-1=0.04 lag0=0.72 lag1=0.10
+compuestos idénticos antes de d,PASA,max|Δ|=0.00e+00
+régimen (z expansivo) idéntico antes de d,PASA,
+predicciones walk-forward ridge idénticas antes de d,PASA,max|Δ|=0.00e+00
+predicciones walk-forward fm idénticas antes de d,PASA,max|Δ|=0.00e+00
+ningún retorno del descubrimiento en el holdout,PASA,2003-12-31

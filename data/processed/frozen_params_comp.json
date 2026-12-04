@@ -1,0 +1,1 @@
+{"ridge_alpha": 10.0, "lgbm": {"min_child_samples": 2000, "n_estimators": 236, "num_leaves": 7}}

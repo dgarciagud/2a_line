@@ -1,0 +1,12 @@
+de,a,ΔIC,t_NW,meses_mejora,sube_escalon(t>=2)
+1 FM-Lewellen (compuestos),2 OLS agrupada (compuestos),0.0003,0.6415,0.5586,False
+2 OLS agrupada (compuestos),3 Ridge (compuestos),-0.0003,-0.4010,0.4753,False
+3 Ridge (compuestos),4 LightGBM (compuestos),0.0019,1.3909,0.5463,False
+3 Ridge (compuestos),Random forest (compuestos),-0.0001,-0.0674,0.5093,False
+3 Ridge (compuestos),Ridge (46 características),0.0026,1.3265,0.5062,False
+4 LightGBM (compuestos),LightGBM (46 características),0.0119,7.3011,0.6821,True
+OLS agrupada (46 características),Ridge (46 características),-0.0001,-0.0481,0.5154,False
+OLS agrupada (46 características),LightGBM (46 características),0.0111,7.7999,0.7099,True
+Ridge (46 características),LightGBM (46 características),0.0111,6.3248,0.6759,True
+Ridge (46 características),EBM (46 características),0.0029,1.8852,0.5864,False
+LightGBM (46 características),EBM (46 características),-0.0082,-7.7937,0.3148,False
