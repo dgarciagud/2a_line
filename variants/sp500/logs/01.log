@@ -1,0 +1,52 @@
+panel descubrimiento (221599, 51) 1967-01-31 2003-12-31
+                       tema_jkp  ...  contradice_hipotesis
+char                             ...                      
+SUV                    momentum  ...                 False
+ST_REV      short_term_reversal  ...                 False
+r12_7                  momentum  ...                 False
+NI                        value  ...                 False
+r12_2                  momentum  ...                 False
+CF                profitability  ...                 False
+NOA                  investment  ...                 False
+Resid_Var              low_risk  ...                 False
+DPI2A                investment  ...                 False
+Variance               low_risk  ...                 False
+IdioVol                low_risk  ...                 False
+E2P                       value  ...                 False
+Beta                   low_risk  ...                 False
+D2P                       value  ...                 False
+Spread                     size  ...                  True
+Investment           investment  ...                 False
+PROF              profitability  ...                 False
+MktBeta                low_risk  ...                 False
+OP                profitability  ...                 False
+OA                     accruals  ...                 False
+AC                     accruals  ...                 False
+OL                      quality  ...                 False
+S2P                       value  ...                 False
+SGA2S                   quality  ...                 False
+FC2Y                    quality  ...                 False
+LT_Rev                    value  ...                 False
+CTO                     quality  ...                 False
+CF2P                      value  ...                 False
+BEME                      value  ...                 False
+RNA               profitability  ...                 False
+ATO               profitability  ...                 False
+PCM               profitability  ...                 False
+C                  low_leverage  ...                 False
+ROE               profitability  ...                 False
+Lev                low_leverage  ...                 False
+Q                         value  ...                 False
+r2_1                   momentum  ...                 False
+ROA               profitability  ...                 False
+r36_13                    value  ...                 False
+A2ME                      value  ...                 False
+PM                profitability  ...                 False
+LTurnover              low_risk  ...                 False
+D2A                  investment  ...                 False
+LME                        size  ...                 False
+Rel2High               momentum  ...                 False
+AT                         size  ...                 False
+
+[46 rows x 12 columns]
+Pasan: 21 | BH: 21 | contradicen: 1

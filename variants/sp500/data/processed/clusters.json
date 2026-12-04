@@ -1,0 +1,79 @@
+{
+ "clusters": {
+  "accruals[OA]": [
+   "AC",
+   "OA"
+  ],
+  "momentum[r12_7]": [
+   "r12_2",
+   "r12_7"
+  ],
+  "profitability[PROF]": [
+   "OP",
+   "PROF"
+  ],
+  "quality[OL]": [
+   "OL"
+  ],
+  "profitability[CF]": [
+   "CF"
+  ],
+  "investment[NOA]": [
+   "DPI2A",
+   "Investment",
+   "NOA"
+  ],
+  "value[NI]": [
+   "NI"
+  ],
+  "low_risk[Resid_Var]": [
+   "Beta",
+   "IdioVol",
+   "MktBeta",
+   "Resid_Var",
+   "Variance"
+  ],
+  "value[E2P]": [
+   "D2P",
+   "E2P"
+  ],
+  "momentum[SUV]": [
+   "SUV"
+  ],
+  "short_term_reversal[ST_REV]": [
+   "ST_REV"
+  ]
+ },
+ "signs": {
+  "AC": -1,
+  "Beta": -1,
+  "CF": 1,
+  "D2P": 1,
+  "DPI2A": -1,
+  "E2P": 1,
+  "IdioVol": -1,
+  "Investment": -1,
+  "MktBeta": -1,
+  "NI": -1,
+  "NOA": -1,
+  "OA": -1,
+  "OL": 1,
+  "OP": 1,
+  "PROF": 1,
+  "r12_2": 1,
+  "r12_7": 1,
+  "Resid_Var": -1,
+  "ST_REV": -1,
+  "SUV": 1,
+  "Variance": -1
+ },
+ "survivors": [
+  "momentum[r12_7]",
+  "profitability[PROF]",
+  "value[E2P]",
+  "momentum[SUV]",
+  "short_term_reversal[ST_REV]"
+ ],
+ "k": 11,
+ "ARI_vs_JKP": 0.8346022578104489
+}

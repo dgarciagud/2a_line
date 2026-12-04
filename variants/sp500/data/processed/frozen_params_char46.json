@@ -1,0 +1,1 @@
+{"lgbm": {"min_child_samples": 2000, "n_estimators": 60, "num_leaves": 7}, "ridge_alpha": 1000.0}

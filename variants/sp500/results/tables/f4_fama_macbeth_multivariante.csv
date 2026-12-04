@@ -1,0 +1,33 @@
+dependiente,especificacion,variable,coef_medio,t_NW,miembros
+ret_%,solo controles,ctl_LME,-0.1045,-1.8295,LME
+ret_%,solo controles,ctl_BEME,0.1269,1.7806,BEME
+ret_%,solo controles,ctl_OP,0.0981,1.7449,OP
+ret_%,solo controles,ctl_Investment,-0.1240,-3.3330,Investment
+ret_%,solo controles,ctl_r12_2,0.2648,3.0939,r12_2
+ret_%,solo controles,ctl_ST_REV,-0.4359,-8.2523,ST_REV
+ret_%,controles + compuestos,momentum[r12_7],0.1715,2.5336,r12_7
+ret_%,controles + compuestos,profitability[PROF],0.0775,1.2457,PROF
+ret_%,controles + compuestos,value[E2P],0.0634,1.0837,"D2P, E2P"
+ret_%,controles + compuestos,momentum[SUV],0.2299,9.0945,SUV
+ret_%,controles + compuestos,ctl_LME,-0.0791,-1.2623,LME
+ret_%,controles + compuestos,ctl_BEME,0.0934,1.4435,BEME
+ret_%,controles + compuestos,ctl_OP,0.0294,0.4985,OP
+ret_%,controles + compuestos,ctl_Investment,-0.1252,-3.5021,Investment
+ret_%,controles + compuestos,ctl_r12_2,0.1097,1.1960,r12_2
+ret_%,controles + compuestos,ctl_ST_REV,-0.4927,-9.7486,ST_REV
+rango,solo controles,ctl_LME,-0.0034,-0.4933,LME
+rango,solo controles,ctl_BEME,0.0142,1.7754,BEME
+rango,solo controles,ctl_OP,0.0182,3.5366,OP
+rango,solo controles,ctl_Investment,-0.0120,-2.9786,Investment
+rango,solo controles,ctl_r12_2,0.0319,3.8940,r12_2
+rango,solo controles,ctl_ST_REV,-0.0563,-10.0212,ST_REV
+rango,controles + compuestos,momentum[r12_7],0.0238,3.2168,r12_7
+rango,controles + compuestos,profitability[PROF],0.0111,1.5068,PROF
+rango,controles + compuestos,value[E2P],0.0200,3.0016,"D2P, E2P"
+rango,controles + compuestos,momentum[SUV],0.0269,9.2354,SUV
+rango,controles + compuestos,ctl_LME,0.0035,0.4664,LME
+rango,controles + compuestos,ctl_BEME,0.0040,0.5510,BEME
+rango,controles + compuestos,ctl_OP,0.0053,0.8686,OP
+rango,controles + compuestos,ctl_Investment,-0.0116,-2.9644,Investment
+rango,controles + compuestos,ctl_r12_2,0.0109,1.1432,r12_2
+rango,controles + compuestos,ctl_ST_REV,-0.0639,-11.5898,ST_REV

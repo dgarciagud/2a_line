@@ -34,13 +34,26 @@ import pandas as pd
 from common import FIG, PROC, SEED, TAB, log_trial, nw_ols, nw_tstat, sharpe
 from wf import decile_ls, ic_series, walk_forward
 
-HYPS = [  # (cluster, variable, signo esperado de gamma, referencia)
-    ("momentum[r12_2]", "mkt_state", +1, "Cooper, Gutierrez y Hameed (2004)"),
-    ("momentum[r12_2]", "mkt_vol", -1, "Daniel y Moskowitz (2016)"),
-    ("short_term_reversal[ST_REV]", "mkt_vol", +1, "Nagel (2012)"),
-    ("short_term_reversal[ST_REV]", "disp", +1, "Nagel (2012)"),
-    ("low_risk[D2P]", "credit", -1, "Frazzini y Pedersen (2014)"),
+HYPS = [  # (característica ancla del cluster, variable, signo esperado de gamma, referencia)
+    # El cluster se identifica por la característica ancla de la hipótesis (r12_2
+    # para momentum, ST_REV para reversión, Beta para bajo riesgo/BAB), así la
+    # hipótesis no depende de la etiqueta que reciba el cluster en cada universo.
+    ("r12_2", "mkt_state", +1, "Cooper, Gutierrez y Hameed (2004)"),
+    ("r12_2", "mkt_vol", -1, "Daniel y Moskowitz (2016)"),
+    ("ST_REV", "mkt_vol", +1, "Nagel (2012)"),
+    ("ST_REV", "disp", +1, "Nagel (2012)"),
+    ("Beta", "credit", -1, "Frazzini y Pedersen (2014)"),
 ]
+
+
+def resolve_hyps(cl):
+    """Traduce cada hipótesis a su cluster; solo se contrastan los supervivientes."""
+    memb = {c: k for k, m in cl["clusters"].items() for c in m}
+    out, skipped = [], []
+    for anchor, v, s, ref in HYPS:
+        k = memb.get(anchor)
+        (out if k in cl["survivors"] else skipped).append((k or f"(sin cluster: {anchor})", v, s, ref))
+    return out, skipped
 N_CIRC_FILTER, MIN_SHIFT = 500, 36
 N_CIRC_MODEL = 20
 
@@ -92,7 +105,12 @@ def main():
     # ---------------- Paso 1: filtro b(t) ----------------
     rows = []
     bs = {}
-    for c, v, s_exp, ref in HYPS:
+    hyps, skipped = resolve_hyps(cl)
+    for k, v, _, ref in skipped:
+        print(f"Hipótesis no contrastable: {k} x {v} ({ref}): el cluster no supera el clustered MDA")
+    pd.DataFrame(skipped, columns=["cluster", "R", "signo_esperado", "referencia"]).to_csv(
+        TAB / "f3_hipotesis_no_contrastables.csv", index=False)
+    for c, v, s_exp, ref in hyps:
         if c not in bs:
             bs[c] = b_series(disc, c)
         b = bs[c]

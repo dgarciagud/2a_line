@@ -375,6 +375,22 @@ Es el mejor candidato a "factor nuevo" respecto al modelo de Fama‑French.
 
 ---
 
+## 8 bis. Robustez: universo comparable al S&P 500 (top 500 por capitalización)
+
+Detalle completo en `variants/sp500/INFORME_SP500.md`. Es el mismo pipeline, restringido cada mes a las 500 acciones de mayor capitalización (LME), con las características re‑rankeadas dentro de ese subuniverso. Se ejecutó después de ver el holdout del universo completo, así que su holdout no es ciego.
+
+| | Universo completo | Top 500 |
+|---|---|---|
+| Pasan el cribado / clusters supervivientes | 31 / 9 | 21 / 5 |
+| IC OOS 1977–2003 (principal) | 0,098 (t 17,3) | 0,061 (t 8,5) |
+| Sharpe neto 1977–2003 (principal) | 1,68 | 1,00 |
+| **IC holdout 2004–2016 (principal)** | 0,066 (t 7,1) | **0,012 (t 1,2)** |
+| **Sharpe neto holdout (principal / LightGBM‑46)** | 0,62 / 0,92 | **−0,08 / −0,14** |
+| α FF5+UMD holdout (principal) | 0,94 %/mes (t 3,0) | −0,30 %/mes (t −1,0) |
+| SUV: α en el holdout | 0,67 %/mes (t 3,0) | −0,40 %/mes (t −2,4) |
+
+Entre las grandes empresas las señales funcionaron hasta 2003, con la mitad de IC. En 2004–2016 **desaparecen**: ningún modelo tiene IC significativo y ninguno bate al mercado. Por tanto, el resultado del holdout principal, incluido el de SUV como candidato a factor nuevo, **depende de las acciones pequeñas**. Entre las grandes, la no linealidad que aporta LightGBM es de forma, no de interacciones: el EBM recoge casi toda la mejora.
+
 ## 9. Limitaciones, incidencias y declaraciones
 
 1. **Incidencia de alineación temporal (v1), corregida y declarada.**
@@ -396,3 +412,4 @@ Es el mejor candidato a "factor nuevo" respecto al modelo de Fama‑French.
 - Las semillas son fijas (42).
 - El registro de intentos está en `results/trial_registry.csv` (más `trial_returns.parquet`).
 - Los tests de integridad, todos superados, están en `results/tables/f7_tests_integridad.csv`.
+- La variante top 500 se ejecuta con `UNIVERSE=sp500` y escribe en `variants/sp500/`.

@@ -1,0 +1,206 @@
+Modelo principal: 2 OLS agrupada (compuestos) comp_wols
+                         periodo                                       señal  IC_medio   t_NW  IC_sd  ICIR_anual  pct_meses_IC>0  pct_ventanas36m_IC>0
+0   OOS descubrimiento 1977-2003         MODELO · 1 FM-Lewellen (compuestos)     0.062  9.339  0.123       1.741           0.728                 1.000
+1   OOS descubrimiento 1977-2003        MODELO · 2 OLS agrupada (compuestos)     0.061  8.485  0.131       1.621           0.716                 1.000
+2   OOS descubrimiento 1977-2003               MODELO · 3 Ridge (compuestos)     0.060  8.322  0.132       1.584           0.719                 1.000
+3   OOS descubrimiento 1977-2003            MODELO · 4 LightGBM (compuestos)     0.062  9.406  0.120       1.790           0.756                 1.000
+4   OOS descubrimiento 1977-2003         MODELO · Random forest (compuestos)     0.063  9.095  0.126       1.726           0.756                 1.000
+5   OOS descubrimiento 1977-2003         MODELO · Ridge (46 características)     0.054  6.999  0.130       1.451           0.657                 1.000
+6   OOS descubrimiento 1977-2003      MODELO · LightGBM (46 características)     0.066  9.536  0.112       2.037           0.738                 1.000
+7   OOS descubrimiento 1977-2003  MODELO · OLS agrupada (46 características)     0.057  7.920  0.118       1.663           0.691                 1.000
+8   OOS descubrimiento 1977-2003           MODELO · EBM (46 características)     0.063  8.984  0.116       1.887           0.710                 1.000
+9   OOS descubrimiento 1977-2003      Beta de mercado (MktBeta, orientada −)     0.017  1.540  0.197       0.302           0.549                 0.633
+10  OOS descubrimiento 1977-2003                   Tamaño (LME, orientada −)     0.002  0.276  0.113       0.061           0.506                 0.460
+11  OOS descubrimiento 1977-2003             Value (B/M) (BEME, orientada +)     0.004  0.427  0.130       0.097           0.475                 0.512
+12  OOS descubrimiento 1977-2003          Momentum 12-2 (r12_2, orientada +)     0.039  3.694  0.186       0.734           0.623                 0.990
+13  OOS descubrimiento 1977-2003    Rentabilidad operativa (OP, orientada +)     0.018  2.687  0.111       0.550           0.568                 0.789
+14  OOS descubrimiento 1977-2003         Inversión (Investment, orientada −)     0.012  1.739  0.110       0.366           0.531                 0.678
+15  OOS descubrimiento 1977-2003       Reversión 1 mes (ST_REV, orientada −)     0.039  4.798  0.136       1.000           0.611                 0.858
+16  OOS descubrimiento 1977-2003                      SUV (SUV, orientada +)     0.015  4.236  0.064       0.787           0.586                 0.983
+17             Holdout 2004-2016         MODELO · 1 FM-Lewellen (compuestos)     0.012  1.168  0.113       0.365           0.526                 0.752
+18             Holdout 2004-2016        MODELO · 2 OLS agrupada (compuestos)     0.013  1.198  0.116       0.373           0.519                 0.736
+19             Holdout 2004-2016               MODELO · 3 Ridge (compuestos)     0.013  1.199  0.116       0.373           0.519                 0.736
+20             Holdout 2004-2016            MODELO · 4 LightGBM (compuestos)     0.012  1.397  0.094       0.446           0.571                 0.727
+21             Holdout 2004-2016         MODELO · Random forest (compuestos)     0.015  1.509  0.107       0.496           0.532                 0.744
+22             Holdout 2004-2016         MODELO · Ridge (46 características)     0.004  0.366  0.131       0.111           0.500                 0.669
+23             Holdout 2004-2016      MODELO · LightGBM (46 características)     0.009  0.897  0.117       0.272           0.538                 0.678
+24             Holdout 2004-2016  MODELO · OLS agrupada (46 características)     0.008  0.745  0.126       0.215           0.532                 0.694
+25             Holdout 2004-2016           MODELO · EBM (46 características)     0.008  0.812  0.121       0.242           0.526                 0.661
+26             Holdout 2004-2016      Beta de mercado (MktBeta, orientada −)     0.011  0.596  0.216       0.169           0.519                 0.645
+27             Holdout 2004-2016                   Tamaño (LME, orientada −)     0.012  1.521  0.088       0.459           0.564                 0.727
+28             Holdout 2004-2016             Value (B/M) (BEME, orientada +)    -0.003 -0.295  0.110      -0.096           0.494                 0.347
+29             Holdout 2004-2016          Momentum 12-2 (r12_2, orientada +)     0.015  1.086  0.184       0.292           0.558                 0.702
+30             Holdout 2004-2016    Rentabilidad operativa (OP, orientada +)     0.017  2.193  0.089       0.673           0.583                 0.942
+31             Holdout 2004-2016         Inversión (Investment, orientada −)    -0.007 -0.928  0.093      -0.267           0.455                 0.355
+32             Holdout 2004-2016       Reversión 1 mes (ST_REV, orientada −)     0.009  0.795  0.140       0.213           0.474                 0.669
+33             Holdout 2004-2016                      SUV (SUV, orientada +)     0.001  0.153  0.065       0.036           0.494                 0.628
+                         periodo                                                 serie  media_%mes   t_NW  vol_anual_%  Sharpe_anual  max_drawdown_%    T
+0   OOS descubrimiento 1977-2003         MODELO · 1 FM-Lewellen (compuestos) (LS neto)       1.363  5.685       15.776         1.037         -35.794  324
+1   OOS descubrimiento 1977-2003        MODELO · 2 OLS agrupada (compuestos) (LS neto)       1.400  5.152       16.881         0.995         -40.666  324
+2   OOS descubrimiento 1977-2003               MODELO · 3 Ridge (compuestos) (LS neto)       1.357  4.949       17.301         0.941         -43.209  324
+3   OOS descubrimiento 1977-2003            MODELO · 4 LightGBM (compuestos) (LS neto)       1.465  5.552       16.710         1.052         -40.873  324
+4   OOS descubrimiento 1977-2003         MODELO · Random forest (compuestos) (LS neto)       1.455  5.363       16.913         1.033         -52.071  324
+5   OOS descubrimiento 1977-2003         MODELO · Ridge (46 características) (LS neto)       1.192  4.133       17.310         0.826         -53.530  324
+6   OOS descubrimiento 1977-2003      MODELO · LightGBM (46 características) (LS neto)       1.610  6.018       16.329         1.183         -39.302  324
+7   OOS descubrimiento 1977-2003  MODELO · OLS agrupada (46 características) (LS neto)       1.278  4.999       15.444         0.993         -48.529  324
+8   OOS descubrimiento 1977-2003           MODELO · EBM (46 características) (LS neto)       1.571  5.899       16.856         1.119         -44.915  324
+9   OOS descubrimiento 1977-2003  MODELO · 2 OLS agrupada (compuestos) pata larga − RF       0.984  3.237       20.465         0.577         -42.486  324
+10  OOS descubrimiento 1977-2003    Mercado + overlay LS (2 OLS agrupada (compuestos))       2.002  5.474       23.007         1.044         -53.906  324
+11  OOS descubrimiento 1977-2003                        Mercado Mkt-RF (proxy S&P 500)       0.602  2.450       15.862         0.455         -49.995  324
+12  OOS descubrimiento 1977-2003                                                   SMB       0.266  1.493       10.841         0.294         -56.448  324
+13  OOS descubrimiento 1977-2003                                                   HML       0.416  2.056       10.417         0.480         -39.771  324
+14  OOS descubrimiento 1977-2003                                                   RMW       0.376  2.330        9.171         0.492         -41.787  324
+15  OOS descubrimiento 1977-2003                                                   CMA       0.411  3.241        7.383         0.668         -17.214  324
+16  OOS descubrimiento 1977-2003                                        UMD (momentum)       0.933  4.192       15.115         0.741         -28.758  324
+17  OOS descubrimiento 1977-2003                                    ST_Rev (reversión)       0.500  3.085       11.793         0.509         -33.771  324
+18  OOS descubrimiento 1977-2003                                     AQR QMJ (calidad)       0.487  3.646        7.728         0.756         -20.802  324
+19  OOS descubrimiento 1977-2003                                   AQR BAB (beta baja)       1.133  4.027       13.732         0.990         -54.648  324
+20  OOS descubrimiento 1977-2003                                         AQR HML-Devil       0.273  1.223       12.115         0.271         -50.646  324
+21  OOS descubrimiento 1977-2003                                    JKP tema: accruals       0.291  3.729        4.276         0.816         -20.677  324
+22  OOS descubrimiento 1977-2003                               JKP tema: debt_issuance       0.338  7.109        2.677         1.514          -3.672  324
+23  OOS descubrimiento 1977-2003                                  JKP tema: investment       0.413  2.752        9.024         0.549         -28.132  324
+24  OOS descubrimiento 1977-2003                                JKP tema: low_leverage      -0.034 -0.145       13.737        -0.030         -70.558  324
+25  OOS descubrimiento 1977-2003                                    JKP tema: low_risk       0.190  0.745       15.810         0.144         -63.040  324
+26  OOS descubrimiento 1977-2003                                    JKP tema: momentum       0.531  3.099       12.538         0.508         -28.925  324
+27  OOS descubrimiento 1977-2003                               JKP tema: profit_growth       0.246  3.105        4.314         0.685         -19.570  324
+28  OOS descubrimiento 1977-2003                               JKP tema: profitability       0.345  2.410        8.508         0.487         -33.072  324
+29  OOS descubrimiento 1977-2003                                     JKP tema: quality       0.334  3.878        5.338         0.750         -12.141  324
+30  OOS descubrimiento 1977-2003                                 JKP tema: seasonality       0.155  4.362        2.158         0.865          -3.378  324
+31  OOS descubrimiento 1977-2003                         JKP tema: short_term_reversal       0.135  1.869        5.029         0.321         -23.294  324
+32  OOS descubrimiento 1977-2003                                        JKP tema: size       0.155  1.165        7.718         0.241         -46.516  324
+33  OOS descubrimiento 1977-2003                                       JKP tema: value       0.452  1.755       14.156         0.383         -61.960  324
+34  OOS descubrimiento 1977-2003     Chen-Zimmermann: 179 señales publicadas (mediana)         NaN    NaN          NaN         0.588             NaN  324
+35  OOS descubrimiento 1977-2003                         Chen-Zimmermann: percentil 90         NaN    NaN          NaN         1.367             NaN  324
+36  OOS descubrimiento 1977-2003            % señales CZ con Sharpe < modelo principal         NaN    NaN          NaN         0.793             NaN  324
+37  OOS descubrimiento 1977-2003                        Pata larga: alfa CAPM %mes (t)       0.296  1.748          NaN           NaN             NaN  324
+38             Holdout 2004-2016         MODELO · 1 FM-Lewellen (compuestos) (LS neto)      -0.182 -0.530       12.396        -0.176         -50.871  156
+39             Holdout 2004-2016        MODELO · 2 OLS agrupada (compuestos) (LS neto)      -0.082 -0.237       12.757        -0.078         -47.360  156
+40             Holdout 2004-2016               MODELO · 3 Ridge (compuestos) (LS neto)      -0.082 -0.237       12.757        -0.078         -47.360  156
+41             Holdout 2004-2016            MODELO · 4 LightGBM (compuestos) (LS neto)      -0.056 -0.175       11.889        -0.056         -47.958  156
+42             Holdout 2004-2016         MODELO · Random forest (compuestos) (LS neto)       0.024  0.070       11.993         0.024         -43.400  156
+43             Holdout 2004-2016         MODELO · Ridge (46 características) (LS neto)      -0.063 -0.173       14.489        -0.053         -50.539  156
+44             Holdout 2004-2016      MODELO · LightGBM (46 características) (LS neto)      -0.160 -0.436       14.101        -0.136         -58.684  156
+45             Holdout 2004-2016  MODELO · OLS agrupada (46 características) (LS neto)      -0.028 -0.082       14.119        -0.024         -48.493  156
+46             Holdout 2004-2016           MODELO · EBM (46 características) (LS neto)      -0.181 -0.497       14.017        -0.155         -53.925  156
+47             Holdout 2004-2016  MODELO · 2 OLS agrupada (compuestos) pata larga − RF       0.769  1.406       19.343         0.477         -61.706  156
+48             Holdout 2004-2016    Mercado + overlay LS (2 OLS agrupada (compuestos))       0.562  1.032       19.856         0.340         -62.246  156
+49             Holdout 2004-2016                        Mercado Mkt-RF (proxy S&P 500)       0.645  1.717       14.225         0.544         -51.430  156
+50             Holdout 2004-2016                                                   SMB       0.162  0.968        8.182         0.237         -15.883  156
+51             Holdout 2004-2016                                                   HML       0.100  0.441        8.646         0.139         -28.317  156
+52             Holdout 2004-2016                                                   RMW       0.302  2.122        5.727         0.633         -12.121  156
+53             Holdout 2004-2016                                                   CMA       0.047  0.384        4.705         0.120         -14.702  156
+54             Holdout 2004-2016                                        UMD (momentum)       0.038  0.088       15.839         0.029         -57.776  156
+55             Holdout 2004-2016                                    ST_Rev (reversión)       0.008  0.037       10.193         0.009         -32.120  156
+56             Holdout 2004-2016                                     AQR QMJ (calidad)       0.350  1.395        8.678         0.485         -28.206  156
+57             Holdout 2004-2016                                   AQR BAB (beta baja)       0.612  2.425        9.568         0.768         -39.998  156
+58             Holdout 2004-2016                                         AQR HML-Devil       0.178  0.546       12.430         0.171         -38.468  156
+59             Holdout 2004-2016                                    JKP tema: accruals       0.107  1.575        3.111         0.413          -9.171  156
+60             Holdout 2004-2016                               JKP tema: debt_issuance       0.070  1.274        2.356         0.358          -9.819  156
+61             Holdout 2004-2016                                  JKP tema: investment       0.130  1.037        5.106         0.306         -21.216  156
+62             Holdout 2004-2016                                JKP tema: low_leverage      -0.054 -0.491        5.051        -0.129         -15.808  156
+63             Holdout 2004-2016                                    JKP tema: low_risk       0.149  0.600        9.768         0.183         -31.982  156
+64             Holdout 2004-2016                                    JKP tema: momentum       0.040  0.151       10.263         0.047         -40.468  156
+65             Holdout 2004-2016                               JKP tema: profit_growth       0.032  0.448        3.154         0.121         -10.036  156
+66             Holdout 2004-2016                               JKP tema: profitability       0.156  1.311        4.738         0.395         -16.536  156
+67             Holdout 2004-2016                                     JKP tema: quality       0.217  1.774        5.031         0.518         -11.709  156
+68             Holdout 2004-2016                                 JKP tema: seasonality       0.136  2.967        1.920         0.848          -2.719  156
+69             Holdout 2004-2016                         JKP tema: short_term_reversal       0.032  0.420        3.576         0.107         -11.534  156
+70             Holdout 2004-2016                                        JKP tema: size       0.052  0.334        6.354         0.098         -19.482  156
+71             Holdout 2004-2016                                       JKP tema: value       0.227  1.592        6.332         0.431         -16.057  156
+72             Holdout 2004-2016     Chen-Zimmermann: 207 señales publicadas (mediana)         NaN    NaN          NaN         0.300             NaN  156
+73             Holdout 2004-2016                         Chen-Zimmermann: percentil 90         NaN    NaN          NaN         0.872             NaN  156
+74             Holdout 2004-2016            % señales CZ con Sharpe < modelo principal         NaN    NaN          NaN         0.097             NaN  156
+75             Holdout 2004-2016                        Pata larga: alfa CAPM %mes (t)      -0.007 -0.026          NaN           NaN             NaN  156
+                         periodo                         modelo                        frente_a  ΔSR_anual      z      p    T
+0   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)  Mercado Mkt-RF (proxy S&P 500)      0.541  1.802  0.072  324
+1   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                             SMB      0.702  2.227  0.026  324
+2   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                             HML      0.517  1.391  0.164  324
+3   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                             RMW      0.504  1.505  0.132  324
+4   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                             CMA      0.328  0.929  0.353  324
+5   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                  UMD (momentum)      0.255  1.250  0.211  324
+6   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)              ST_Rev (reversión)      0.487  1.750  0.080  324
+7   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)               AQR QMJ (calidad)      0.239  0.842  0.400  324
+8   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)             AQR BAB (beta baja)      0.005  0.014  0.989  324
+9   OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                   AQR HML-Devil      0.726  1.858  0.063  324
+10  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)              JKP tema: accruals      0.179  0.586  0.558  324
+11  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)         JKP tema: debt_issuance     -0.520 -1.651  0.099  324
+12  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)            JKP tema: investment      0.447  1.313  0.189  324
+13  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)          JKP tema: low_leverage      1.027  3.765  0.000  324
+14  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)              JKP tema: low_risk      0.852  2.548  0.011  324
+15  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)              JKP tema: momentum      0.488  2.155  0.031  324
+16  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)         JKP tema: profit_growth      0.311  1.513  0.130  324
+17  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)         JKP tema: profitability      0.509  1.549  0.121  324
+18  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)               JKP tema: quality      0.245  0.846  0.398  324
+19  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)           JKP tema: seasonality      0.131  0.433  0.665  324
+20  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)   JKP tema: short_term_reversal      0.675  2.139  0.032  324
+21  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                  JKP tema: size      0.756  2.174  0.030  324
+22  OOS descubrimiento 1977-2003    2 OLS agrupada (compuestos)                 JKP tema: value      0.613  1.628  0.104  324
+23  OOS descubrimiento 1977-2003  LightGBM (46 características)  Mercado Mkt-RF (proxy S&P 500)      0.729  2.407  0.016  324
+24  OOS descubrimiento 1977-2003  LightGBM (46 características)                             SMB      0.890  2.658  0.008  324
+25  OOS descubrimiento 1977-2003  LightGBM (46 características)                             HML      0.705  1.980  0.048  324
+26  OOS descubrimiento 1977-2003  LightGBM (46 características)                             RMW      0.693  2.081  0.037  324
+27  OOS descubrimiento 1977-2003  LightGBM (46 características)                             CMA      0.517  1.579  0.114  324
+28  OOS descubrimiento 1977-2003  LightGBM (46 características)                  UMD (momentum)      0.444  2.032  0.042  324
+29  OOS descubrimiento 1977-2003  LightGBM (46 características)              ST_Rev (reversión)      0.676  2.804  0.005  324
+30  OOS descubrimiento 1977-2003  LightGBM (46 características)               AQR QMJ (calidad)      0.428  1.480  0.139  324
+31  OOS descubrimiento 1977-2003  LightGBM (46 características)             AQR BAB (beta baja)      0.193  0.562  0.574  324
+32  OOS descubrimiento 1977-2003  LightGBM (46 características)                   AQR HML-Devil      0.914  2.514  0.012  324
+33  OOS descubrimiento 1977-2003  LightGBM (46 características)              JKP tema: accruals      0.368  1.317  0.188  324
+34  OOS descubrimiento 1977-2003  LightGBM (46 características)         JKP tema: debt_issuance     -0.331 -1.112  0.266  324
+35  OOS descubrimiento 1977-2003  LightGBM (46 características)            JKP tema: investment      0.635  2.046  0.041  324
+36  OOS descubrimiento 1977-2003  LightGBM (46 características)          JKP tema: low_leverage      1.215  4.388  0.000  324
+37  OOS descubrimiento 1977-2003  LightGBM (46 características)              JKP tema: low_risk      1.041  3.295  0.001  324
+38  OOS descubrimiento 1977-2003  LightGBM (46 características)              JKP tema: momentum      0.676  2.858  0.004  324
+39  OOS descubrimiento 1977-2003  LightGBM (46 características)         JKP tema: profit_growth      0.500  2.347  0.019  324
+40  OOS descubrimiento 1977-2003  LightGBM (46 características)         JKP tema: profitability      0.698  2.149  0.032  324
+41  OOS descubrimiento 1977-2003  LightGBM (46 características)               JKP tema: quality      0.434  1.384  0.166  324
+42  OOS descubrimiento 1977-2003  LightGBM (46 características)           JKP tema: seasonality      0.319  1.026  0.305  324
+43  OOS descubrimiento 1977-2003  LightGBM (46 características)   JKP tema: short_term_reversal      0.863  2.913  0.004  324
+44  OOS descubrimiento 1977-2003  LightGBM (46 características)                  JKP tema: size      0.944  2.681  0.007  324
+45  OOS descubrimiento 1977-2003  LightGBM (46 características)                 JKP tema: value      0.802  2.265  0.024  324
+46             Holdout 2004-2016    2 OLS agrupada (compuestos)  Mercado Mkt-RF (proxy S&P 500)     -0.623 -1.442  0.149  156
+47             Holdout 2004-2016    2 OLS agrupada (compuestos)                             SMB     -0.316 -0.739  0.460  156
+48             Holdout 2004-2016    2 OLS agrupada (compuestos)                             HML     -0.217 -0.491  0.624  156
+49             Holdout 2004-2016    2 OLS agrupada (compuestos)                             RMW     -0.712 -1.698  0.090  156
+50             Holdout 2004-2016    2 OLS agrupada (compuestos)                             CMA     -0.198 -0.406  0.685  156
+51             Holdout 2004-2016    2 OLS agrupada (compuestos)                  UMD (momentum)     -0.107 -0.327  0.744  156
+52             Holdout 2004-2016    2 OLS agrupada (compuestos)              ST_Rev (reversión)     -0.087 -0.277  0.782  156
+53             Holdout 2004-2016    2 OLS agrupada (compuestos)               AQR QMJ (calidad)     -0.564 -1.242  0.214  156
+54             Holdout 2004-2016    2 OLS agrupada (compuestos)             AQR BAB (beta baja)     -0.848 -2.218  0.027  156
+55             Holdout 2004-2016    2 OLS agrupada (compuestos)                   AQR HML-Devil     -0.250 -0.499  0.618  156
+56             Holdout 2004-2016    2 OLS agrupada (compuestos)              JKP tema: accruals     -0.492 -1.122  0.262  156
+57             Holdout 2004-2016    2 OLS agrupada (compuestos)         JKP tema: debt_issuance     -0.437 -0.932  0.351  156
+58             Holdout 2004-2016    2 OLS agrupada (compuestos)            JKP tema: investment     -0.384 -0.777  0.437  156
+59             Holdout 2004-2016    2 OLS agrupada (compuestos)          JKP tema: low_leverage      0.052  0.117  0.907  156
+60             Holdout 2004-2016    2 OLS agrupada (compuestos)              JKP tema: low_risk     -0.262 -0.613  0.540  156
+61             Holdout 2004-2016    2 OLS agrupada (compuestos)              JKP tema: momentum     -0.125 -0.384  0.701  156
+62             Holdout 2004-2016    2 OLS agrupada (compuestos)         JKP tema: profit_growth     -0.199 -0.640  0.522  156
+63             Holdout 2004-2016    2 OLS agrupada (compuestos)         JKP tema: profitability     -0.474 -1.221  0.222  156
+64             Holdout 2004-2016    2 OLS agrupada (compuestos)               JKP tema: quality     -0.598 -1.588  0.112  156
+65             Holdout 2004-2016    2 OLS agrupada (compuestos)           JKP tema: seasonality     -0.929 -2.591  0.010  156
+66             Holdout 2004-2016    2 OLS agrupada (compuestos)   JKP tema: short_term_reversal     -0.186 -0.631  0.528  156
+67             Holdout 2004-2016    2 OLS agrupada (compuestos)                  JKP tema: size     -0.176 -0.340  0.734  156
+68             Holdout 2004-2016    2 OLS agrupada (compuestos)                 JKP tema: value     -0.510 -1.101  0.271  156
+69             Holdout 2004-2016  LightGBM (46 características)  Mercado Mkt-RF (proxy S&P 500)     -0.682 -1.515  0.130  156
+70             Holdout 2004-2016  LightGBM (46 características)                             SMB     -0.375 -0.878  0.380  156
+71             Holdout 2004-2016  LightGBM (46 características)                             HML     -0.276 -0.619  0.536  156
+72             Holdout 2004-2016  LightGBM (46 características)                             RMW     -0.771 -1.848  0.065  156
+73             Holdout 2004-2016  LightGBM (46 características)                             CMA     -0.257 -0.554  0.580  156
+74             Holdout 2004-2016  LightGBM (46 características)                  UMD (momentum)     -0.166 -0.543  0.587  156
+75             Holdout 2004-2016  LightGBM (46 características)              ST_Rev (reversión)     -0.146 -0.445  0.656  156
+76             Holdout 2004-2016  LightGBM (46 características)               AQR QMJ (calidad)     -0.623 -1.478  0.139  156
+77             Holdout 2004-2016  LightGBM (46 características)             AQR BAB (beta baja)     -0.907 -2.349  0.019  156
+78             Holdout 2004-2016  LightGBM (46 características)                   AQR HML-Devil     -0.309 -0.606  0.545  156
+79             Holdout 2004-2016  LightGBM (46 características)              JKP tema: accruals     -0.551 -1.179  0.238  156
+80             Holdout 2004-2016  LightGBM (46 características)         JKP tema: debt_issuance     -0.496 -1.157  0.247  156
+81             Holdout 2004-2016  LightGBM (46 características)            JKP tema: investment     -0.443 -0.931  0.352  156
+82             Holdout 2004-2016  LightGBM (46 características)          JKP tema: low_leverage     -0.007 -0.017  0.987  156
+83             Holdout 2004-2016  LightGBM (46 características)              JKP tema: low_risk     -0.321 -0.833  0.405  156
+84             Holdout 2004-2016  LightGBM (46 características)              JKP tema: momentum     -0.184 -0.607  0.544  156
+85             Holdout 2004-2016  LightGBM (46 características)         JKP tema: profit_growth     -0.258 -0.939  0.348  156
+86             Holdout 2004-2016  LightGBM (46 características)         JKP tema: profitability     -0.533 -1.494  0.135  156
+87             Holdout 2004-2016  LightGBM (46 características)               JKP tema: quality     -0.657 -1.899  0.058  156
+88             Holdout 2004-2016  LightGBM (46 características)           JKP tema: seasonality     -0.988 -2.851  0.004  156
+89             Holdout 2004-2016  LightGBM (46 características)   JKP tema: short_term_reversal     -0.244 -0.796  0.426  156
+90             Holdout 2004-2016  LightGBM (46 características)                  JKP tema: size     -0.235 -0.462  0.644  156
+91             Holdout 2004-2016  LightGBM (46 características)                 JKP tema: value     -0.569 -1.260  0.208  156

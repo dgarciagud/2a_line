@@ -1,0 +1,12 @@
+{
+ "comp": {
+  "t_lgbm_vs_wols": 0.31306105060256845,
+  "t_lgbm_vs_ridge": 0.8171756597795424,
+  "usar_EBM": false
+ },
+ "char46": {
+  "t_lgbm_vs_wols": 3.1618416470835666,
+  "t_lgbm_vs_ridge": 3.0565486216196462,
+  "usar_EBM": true
+ }
+}

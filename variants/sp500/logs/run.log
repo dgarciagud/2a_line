@@ -1,0 +1,13 @@
+tema_jkp
+accruals                2
+investment              4
+low_leverage            2
+low_risk                6
+momentum                5
+profitability           9
+quality                 4
+short_term_reversal     1
+size                    3
+value                  10
+dtype: int64
+EXIT 1

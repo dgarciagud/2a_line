@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import itertools
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -15,12 +16,34 @@ from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
-PROC = ROOT / "data" / "processed"
-TAB = ROOT / "results" / "tables"
-FIG = ROOT / "results" / "figures"
-LOGS = ROOT / "logs"
+BASE_PROC = ROOT / "data" / "processed"
+
+# Universo: "all" (panel CPZ completo) o "sp500" (las TOP_N acciones de mayor
+# capitalización cada mes, aproximación al S&P 500). Se elige con la variable de
+# entorno UNIVERSE; la variante escribe todo en variants/<universo>/ y no toca
+# los resultados del universo completo.
+UNIVERSE = os.environ.get("UNIVERSE", "all")
+TOP_N = int(os.environ.get("TOP_N", "500"))
+SHARED_INPUTS = ["factors_ff.parquet", "factors_aqr.parquet", "jkp_themes.parquet",
+                 "jkp_factors.parquet", "cz_ls.parquet", "ff_daily.parquet",
+                 "ff49_vw.parquet", "fred_credit.parquet"]
+if UNIVERSE == "all":
+    PROC = BASE_PROC
+    RES = ROOT / "results"
+    LOGS = ROOT / "logs"
+else:
+    VAR = ROOT / "variants" / UNIVERSE
+    PROC = VAR / "data" / "processed"
+    RES = VAR / "results"
+    LOGS = VAR / "logs"
+TAB = RES / "tables"
+FIG = RES / "figures"
 for p in (PROC, TAB, FIG, LOGS):
     p.mkdir(parents=True, exist_ok=True)
+if UNIVERSE != "all":
+    for _f in SHARED_INPUTS:  # factores externos: comunes a todas las variantes
+        if not (PROC / _f).exists() and (BASE_PROC / _f).exists():
+            (PROC / _f).symlink_to(BASE_PROC / _f)
 
 SEED = 42
 # Periodos de la guía (2.A)
@@ -41,6 +64,8 @@ CHARS = ['A2ME', 'AC', 'AT', 'ATO', 'BEME', 'Beta', 'C', 'CF', 'CF2P', 'CTO', 'D
 def load_panel(period: str | None = None, cols=None) -> pd.DataFrame:
     if cols is not None:
         cols = list(dict.fromkeys(list(cols) + ["date", "rdate"]))
+    if UNIVERSE != "all":
+        _build_variant_panel()
     df = pd.read_parquet(PROC / "panel.parquet", columns=cols)
     # Los periodos se definen por el MES DEL RETORNO (rdate; en CPZ coincide con
     # la fecha de la fila), de modo que ninguna etiqueta del descubrimiento cae en
@@ -50,6 +75,37 @@ def load_panel(period: str | None = None, cols=None) -> pd.DataFrame:
     elif period == "hold":
         df = df[(df.rdate >= HOLD_START) & (df.rdate <= HOLD_END)]
     return df.reset_index(drop=True)
+
+
+def _build_variant_panel() -> None:
+    """Crea (una vez) el panel de la variante a partir del panel completo.
+
+    sp500: cada mes se quedan las TOP_N acciones de mayor LME (rango de la
+    capitalización conocida al formar la cartera, fin de t-1). El objetivo y los
+    pesos se recalculan DENTRO del subuniverso: ret_dm, y_rank, n_t y w_t=1/N(t).
+    Las características se re-rankean dentro del subuniverso (misma información,
+    conocida al formar la cartera).
+    """
+    out = PROC / "panel.parquet"
+    if out.exists():
+        return
+    if UNIVERSE != "sp500":
+        raise ValueError(f"Universo desconocido: {UNIVERSE}")
+    p = pd.read_parquet(BASE_PROC / "panel.parquet")
+    r = p.groupby("date")["LME"].rank(method="first", ascending=False)
+    p = p[r <= TOP_N].copy()
+    # Rango de cada característica recalculado DENTRO del subuniverso, en
+    # [-0.5, 0.5] como en CPZ (si no, LME y otras quedan concentradas en una cola
+    # y los quintiles/terciles y la "mitad grande" pierden sentido).
+    g = p.groupby("date")
+    n = g["ret"].transform("size")
+    for c in CHARS:
+        p[c] = (g[c].rank(method="average") - 1) / (n - 1) - 0.5
+    p["ret_dm"] = p.ret - p.groupby("date").ret.transform("mean")
+    p["y_rank"] = p.groupby("date")["ret"].transform(rank_std)
+    p["n_t"] = p.groupby("date")["ret"].transform("size")
+    p["w_t"] = 1.0 / p["n_t"]
+    p.sort_values(["date", "permno"]).reset_index(drop=True).to_parquet(out, index=False)
 
 
 def load_factors() -> pd.DataFrame:
@@ -187,8 +243,8 @@ def portfolio_returns(w: pd.DataFrame, df: pd.DataFrame, cost_bp: float = COST_B
 # --------------------------------------------------------------------------
 # Registro de intentos
 # --------------------------------------------------------------------------
-TRIALS_CSV = ROOT / "results" / "trial_registry.csv"
-TRIALS_RET = ROOT / "results" / "trial_returns.parquet"
+TRIALS_CSV = RES / "trial_registry.csv"
+TRIALS_RET = RES / "trial_returns.parquet"
 
 
 def log_trial(name: str, phase: str, ls_returns: pd.Series, info: dict | None = None):

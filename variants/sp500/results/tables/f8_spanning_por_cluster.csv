@@ -1,0 +1,11 @@
+periodo,cluster,miembros,IC_medio,t_IC,LS_neto_%mes,Sharpe_neto,alfa_FF5UMD_%mes,t_alfa,R2,b_UMD,b_RMW,b_HML,factor_nuevo(t_alfa>=3)
+descubrimiento 1967-2003,momentum[r12_7],"r12_2, r12_7",0.0446,5.4475,1.2092,0.6576,0.3973,1.9749,0.7385,1.2687,-0.2772,-0.1094,False
+descubrimiento 1967-2003,profitability[PROF],"OP, PROF",0.0174,2.8034,0.2727,0.2428,-0.0678,-0.4858,0.4964,0.0190,1.1351,0.1029,False
+descubrimiento 1967-2003,value[E2P],"D2P, E2P",0.0243,3.1887,0.5436,0.3882,-0.1118,-0.7481,0.6118,0.0755,0.6086,0.9661,False
+descubrimiento 1967-2003,momentum[SUV],SUV,0.0220,6.4937,0.3125,0.4171,0.2989,2.2003,0.0279,0.0168,-0.0780,0.1058,False
+descubrimiento 1967-2003,short_term_reversal[ST_REV],ST_REV,0.0407,6.1879,0.6117,0.4199,0.7337,3.0123,0.1900,-0.3992,0.3242,0.0480,True
+holdout 2004-2016,momentum[r12_7],"r12_2, r12_7",0.0133,0.9771,0.0271,0.0167,-0.0158,-0.0675,0.7636,1.0890,-0.2958,-0.0367,False
+holdout 2004-2016,profitability[PROF],"OP, PROF",0.0194,2.0618,0.4597,0.5748,0.3752,1.4998,0.1020,0.0641,0.3670,0.1024,False
+holdout 2004-2016,value[E2P],"D2P, E2P",0.0169,1.8775,0.2815,0.3324,-0.0324,-0.1937,0.4957,-0.0037,1.0271,0.5624,False
+holdout 2004-2016,momentum[SUV],SUV,0.0007,0.1534,-0.4810,-0.8039,-0.3971,-2.3470,0.0210,0.0113,-0.1440,0.0795,False
+holdout 2004-2016,short_term_reversal[ST_REV],ST_REV,0.0086,0.7951,-0.4524,-0.3561,-0.4990,-1.5439,0.1526,-0.0724,-0.4251,0.0210,False

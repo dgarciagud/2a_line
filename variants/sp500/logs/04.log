@@ -1,0 +1,636 @@
+#### etapa fm
+dependiente                          rango  ...          ret_%
+especificacion      controles + compuestos  ... solo controles
+variable                                    ...               
+ctl_BEME                              0.55  ...           1.78
+ctl_Investment                       -2.96  ...          -3.33
+ctl_LME                               0.47  ...          -1.83
+ctl_OP                                0.87  ...           1.74
+ctl_ST_REV                          -11.59  ...          -8.25
+ctl_r12_2                             1.14  ...           3.09
+momentum[SUV]                         9.24  ...            NaN
+momentum[r12_7]                       3.22  ...            NaN
+profitability[PROF]                   1.51  ...            NaN
+value[E2P]                            3.00  ...            NaN
+
+[10 rows x 4 columns]
+#### etapa ladder
+== escalera fm
+  [fm] 1977: n_train=59,099 {} (0s)
+  [fm] 1978: n_train=59,500 {} (0s)
+  [fm] 1979: n_train=59,500 {} (0s)
+  [fm] 1980: n_train=59,500 {} (0s)
+  [fm] 1981: n_train=59,500 {} (0s)
+  [fm] 1982: n_train=59,500 {} (0s)
+  [fm] 1983: n_train=59,500 {} (0s)
+  [fm] 1984: n_train=59,500 {} (0s)
+  [fm] 1985: n_train=59,500 {} (0s)
+  [fm] 1986: n_train=59,500 {} (0s)
+  [fm] 1987: n_train=59,500 {} (0s)
+  [fm] 1988: n_train=59,500 {} (0s)
+  [fm] 1989: n_train=59,500 {} (0s)
+  [fm] 1990: n_train=59,500 {} (0s)
+  [fm] 1991: n_train=59,500 {} (0s)
+  [fm] 1992: n_train=59,500 {} (0s)
+  [fm] 1993: n_train=59,500 {} (0s)
+  [fm] 1994: n_train=59,500 {} (0s)
+  [fm] 1995: n_train=59,500 {} (0s)
+  [fm] 1996: n_train=59,500 {} (0s)
+  [fm] 1997: n_train=59,500 {} (0s)
+  [fm] 1998: n_train=59,500 {} (0s)
+  [fm] 1999: n_train=59,500 {} (0s)
+  [fm] 2000: n_train=59,500 {} (0s)
+  [fm] 2001: n_train=59,500 {} (0s)
+  [fm] 2002: n_train=59,500 {} (0s)
+  [fm] 2003: n_train=59,500 {} (0s)
+== escalera wols
+  [wols] 1977: n_train=59,099 {} (0s)
+  [wols] 1978: n_train=59,500 {} (0s)
+  [wols] 1979: n_train=59,500 {} (0s)
+  [wols] 1980: n_train=59,500 {} (0s)
+  [wols] 1981: n_train=59,500 {} (0s)
+  [wols] 1982: n_train=59,500 {} (0s)
+  [wols] 1983: n_train=59,500 {} (0s)
+  [wols] 1984: n_train=59,500 {} (0s)
+  [wols] 1985: n_train=59,500 {} (0s)
+  [wols] 1986: n_train=59,500 {} (0s)
+  [wols] 1987: n_train=59,500 {} (0s)
+  [wols] 1988: n_train=59,500 {} (0s)
+  [wols] 1989: n_train=59,500 {} (0s)
+  [wols] 1990: n_train=59,500 {} (0s)
+  [wols] 1991: n_train=59,500 {} (0s)
+  [wols] 1992: n_train=59,500 {} (0s)
+  [wols] 1993: n_train=59,500 {} (0s)
+  [wols] 1994: n_train=59,500 {} (0s)
+  [wols] 1995: n_train=59,500 {} (0s)
+  [wols] 1996: n_train=59,500 {} (0s)
+  [wols] 1997: n_train=59,500 {} (0s)
+  [wols] 1998: n_train=59,500 {} (0s)
+  [wols] 1999: n_train=59,500 {} (0s)
+  [wols] 2000: n_train=59,500 {} (0s)
+  [wols] 2001: n_train=59,500 {} (0s)
+  [wols] 2002: n_train=59,500 {} (0s)
+  [wols] 2003: n_train=59,500 {} (0s)
+== escalera ridge
+  [ridge] 1977: n_train=59,099 {"alpha": 10.0} (0s)
+  [ridge] 1978: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1979: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1980: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1981: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 1982: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1983: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1984: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1985: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1986: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 1987: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1988: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1989: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1990: n_train=59,500 {"alpha": 100000.0} (0s)
+  [ridge] 1991: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1992: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1993: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1994: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1995: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1996: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1997: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1998: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1999: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 2000: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 2001: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 2002: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 2003: n_train=59,500 {"alpha": 10.0} (0s)
+== escalera lgbm
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1977: n_train=59,099 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 178} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1978: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 114} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1979: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 123} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1980: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 79} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1981: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 151} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1982: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 62} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1983: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1984: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 90} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1985: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 132} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1986: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 225} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1987: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 122} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1988: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 76} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1989: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 69} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1990: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 91} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1991: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1992: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1993: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1994: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1995: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1996: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 64} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1997: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 99} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1998: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 90} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1999: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 165} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2000: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 166} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2001: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2002: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2003: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 159} (1s)
+== escalera rf
+  [rf] 1977: n_train=59,099 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1978: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1979: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1980: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1981: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1982: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1983: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1984: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1985: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1986: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1987: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1988: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1989: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1990: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1991: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1992: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1993: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1994: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1995: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1996: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1997: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1998: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 1999: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 2000: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 2001: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 2002: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+  [rf] 2003: n_train=59,500 {"n_estimators": 200, "max_depth": 8, "min_samples_leaf": 500, "max_features": 0.5, "max_samples": 0.25, "random_state": 42} (1s)
+Puerta EBM (compuestos): {'t_lgbm_vs_wols': 0.31306105060256845, 't_lgbm_vs_ridge': 0.8171756597795424, 'usar_EBM': False}
+#### etapa chars
+== 46 características ridge
+  [ridge] 1977: n_train=59,099 {"alpha": 10.0} (0s)
+  [ridge] 1978: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1979: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1980: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1981: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1982: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1983: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1984: n_train=59,500 {"alpha": 100000.0} (0s)
+  [ridge] 1985: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1986: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1987: n_train=59,500 {"alpha": 100000.0} (0s)
+  [ridge] 1988: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 1989: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1990: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1991: n_train=59,500 {"alpha": 100000.0} (0s)
+  [ridge] 1992: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1993: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1994: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1995: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1996: n_train=59,500 {"alpha": 10.0} (0s)
+  [ridge] 1997: n_train=59,500 {"alpha": 1000000.0} (0s)
+  [ridge] 1998: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 1999: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 2000: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 2001: n_train=59,500 {"alpha": 10000.0} (0s)
+  [ridge] 2002: n_train=59,500 {"alpha": 1000.0} (0s)
+  [ridge] 2003: n_train=59,500 {"alpha": 1000.0} (0s)
+== 46 características lgbm
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1977: n_train=59,099 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 141} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1978: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 169} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1979: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 375} (3s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1980: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 258} (3s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1981: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 99} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1982: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 136} (3s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1983: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1984: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 84} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1985: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 67} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1986: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 266} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1987: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 267} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1988: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 63} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1989: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 94} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1990: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 158} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1991: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1992: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1993: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1994: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 60} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1995: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 130} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1996: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 249} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1997: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 154} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1998: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 72} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 1999: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 157} (3s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2000: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 211} (2s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2001: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2002: n_train=59,500 {"num_leaves": 31, "min_child_samples": 1000, "n_estimators": 60} (1s)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  [lgbm] 2003: n_train=59,500 {"num_leaves": 7, "min_child_samples": 2000, "n_estimators": 166} (2s)
+#### etapa chars_ebm
+  [wols] 1977: n_train=59,099 {} (0s)
+  [wols] 1978: n_train=59,500 {} (0s)
+  [wols] 1979: n_train=59,500 {} (0s)
+  [wols] 1980: n_train=59,500 {} (0s)
+  [wols] 1981: n_train=59,500 {} (0s)
+  [wols] 1982: n_train=59,500 {} (0s)
+  [wols] 1983: n_train=59,500 {} (0s)
+  [wols] 1984: n_train=59,500 {} (0s)
+  [wols] 1985: n_train=59,500 {} (0s)
+  [wols] 1986: n_train=59,500 {} (0s)
+  [wols] 1987: n_train=59,500 {} (0s)
+  [wols] 1988: n_train=59,500 {} (0s)
+  [wols] 1989: n_train=59,500 {} (0s)
+  [wols] 1990: n_train=59,500 {} (0s)
+  [wols] 1991: n_train=59,500 {} (0s)
+  [wols] 1992: n_train=59,500 {} (0s)
+  [wols] 1993: n_train=59,500 {} (0s)
+  [wols] 1994: n_train=59,500 {} (0s)
+  [wols] 1995: n_train=59,500 {} (0s)
+  [wols] 1996: n_train=59,500 {} (0s)
+  [wols] 1997: n_train=59,500 {} (0s)
+  [wols] 1998: n_train=59,500 {} (0s)
+  [wols] 1999: n_train=59,500 {} (0s)
+  [wols] 2000: n_train=59,500 {} (0s)
+  [wols] 2001: n_train=59,500 {} (0s)
+  [wols] 2002: n_train=59,500 {} (0s)
+  [wols] 2003: n_train=59,500 {} (0s)
+Puerta EBM (46 características): {'t_lgbm_vs_wols': 3.1618416470835666, 't_lgbm_vs_ridge': 3.0565486216196462, 'usar_EBM': True}
+  [ebm] 1977: n_train=59,099 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (6s)
+  [ebm] 1978: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1979: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1980: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1981: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1982: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1983: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1984: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1985: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1986: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1987: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1988: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1989: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1990: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1991: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (5s)
+  [ebm] 1992: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1993: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1994: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1995: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1996: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (5s)
+  [ebm] 1997: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (5s)
+  [ebm] 1998: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 1999: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (5s)
+  [ebm] 2000: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 2001: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+  [ebm] 2002: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (5s)
+  [ebm] 2003: n_train=59,500 {"interactions": 0, "max_bins": 64, "outer_bags": 4, "inner_bags": 0, "learning_rate": 0.02, "max_rounds": 2000, "early_stopping_rounds": 100, "random_state": 42, "subsample_w": 150000} (4s)
+#### etapa loo
+loo momentum[r12_7]
+loo profitability[PROF]
+loo value[E2P]
+loo momentum[SUV]
+loo short_term_reversal[ST_REV]
+#### etapa shap
+                             mean_abs_shap  ...  rho_1977-1981
+feature                                     ...               
+momentum[r12_7]                     0.0282  ...         1.0000
+short_term_reversal[ST_REV]         0.0271  ...         0.9879
+value[E2P]                          0.0179  ...         1.0000
+momentum[SUV]                       0.0177  ...         0.9879
+profitability[PROF]                 0.0118  ...         0.7455
+shadow3                             0.0046  ...         0.2000
+shadow2                             0.0046  ...        -0.3455
+shadow1                             0.0042  ...         0.5273
+
+[8 rows x 6 columns]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+/usr/local/lib/python3.13/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+            mean_abs_shap  signo_global  subperiodos_mismo_signo  subperiodos_monotonos(|rho|>=0.9)  rho_bins_min_abs  rho_1977-1981
+feature                                                                                                                             
+ST_REV             0.0213          -1.0                        6                                  6            0.9636        -1.0000
+r12_7              0.0175           1.0                        6                                  6            0.9879         1.0000
+r12_2              0.0096           1.0                        6                                  6            0.9879         1.0000
+Beta               0.0080          -1.0                        5                                  2            0.6970        -0.9879
+SUV                0.0079           1.0                        6                                  6            0.9879         1.0000
+D2P                0.0056           1.0                        4                                  5            0.8788         0.9879
+Resid_Var          0.0053          -1.0                        6                                  3            0.2000        -0.6606
+Variance           0.0046          -1.0                        6                                  3            0.5879        -0.9879
+Rel2High           0.0044          -1.0                        5                                  2            0.0545         0.8303
+MktBeta            0.0037          -1.0                        4                                  4            0.6364        -0.9879
+r2_1               0.0036          -1.0                        6                                  1            0.7212        -0.7212
+E2P                0.0033           1.0                        6                                  5            0.7576         0.9273
+FC2Y               0.0026           1.0                        6                                  5            0.1273         0.1273
+LME                0.0024          -1.0                        3                                  4            0.8061        -0.9394
+PROF               0.0024           1.0                        6                                  5            0.8667         0.8667
+Spread             0.0022          -1.0                        5                                  1            0.1152        -0.1152
+LTurnover          0.0022           1.0                        5                                  4            0.7576        -0.7576
+NI                 0.0020          -1.0                        6                                  5            0.6121        -0.9879
+LT_Rev             0.0020          -1.0                        4                                  5            0.7818        -1.0000
+NOA                0.0018          -1.0                        6                                  6            0.9152        -0.9152
+CF                 0.0016           1.0                        6                                  5            0.8667         1.0000
+OP                 0.0015           1.0                        6                                  3            0.7333         0.7576
+CF2P               0.0012           1.0                        5                                  3            0.6364         0.8909
+IdioVol            0.0012          -1.0                        6                                  2            0.5879        -0.5879
+SGA2S              0.0011           1.0                        6                                  4            0.8788         0.8909
+OL                 0.0010           1.0                        4                                  3            0.6727        -0.7939
+AT                 0.0010           1.0                        4                                  3            0.6485         0.7333
+S2P                0.0009           1.0                        6                                  3            0.6606         0.6606
+BEME               0.0007           1.0                        6                                  2            0.2364         0.8061
+CTO                0.0007           1.0                        4                                  5            0.6364        -0.9879
+RNA                0.0006           1.0                        3                                  0            0.3576        -0.3576
+Investment         0.0006          -1.0                        6                                  4            0.5879        -0.9879
+DPI2A              0.0006          -1.0                        6                                  3            0.7939        -1.0000
+C                  0.0005           1.0                        6                                  4            0.5273         0.9273
+PCM                0.0005           1.0                        5                                  1            0.3939         0.6364
+OA                 0.0005          -1.0                        6                                  5            0.6606        -0.6606
+r36_13             0.0004          -1.0                        3                                  3            0.3455         0.3455
+ATO                0.0004           1.0                        5                                  2            0.3576        -0.7333
+D2A                0.0004           1.0                        6                                  3            0.1758         1.0000
+Lev                0.0004          -1.0                        4                                  0            0.0061        -0.3697
+Q                  0.0003          -1.0                        4                                  2            0.6485        -0.6485
+ROE                0.0003           1.0                        5                                  2            0.3939            NaN
+ROA                0.0003           1.0                        5                                  3            0.5152         0.9030
+A2ME               0.0002           1.0                        5                                  2            0.5879         0.7939
+PM                 0.0002           1.0                        5                                  3            0.4788         0.9879
+AC                 0.0002          -1.0                        6                                  3            0.1636        -0.8909
+sh_BEME            0.0001           1.0                        4                                  1            0.3212         0.6364
+sh_r12_2           0.0001          -1.0                        4                                  0            0.3818        -0.3818
+sh_OP              0.0001          -1.0                        3                                  0            0.5636         0.6848
+#### etapa eval
+                                   IC_medio  t_NW_IC  IC_sd  ICIR_anual  pct_IC>0  LS_bruto_%mes   t_LS  Sharpe_bruto  Sharpe_neto  turnover_medio  max_drawdown_neto  Sharpe_neto_mitad_grande  LS_mitad_grande_%mes  alfa_FF5+UMD_%mes(neto)  t_alfa  \
+modelo                                                                                                                                                                                                                                                   
+1 FM-Lewellen (compuestos)            0.062    9.339  0.123       1.741     0.728          1.670  6.940         1.270        1.037           3.061             -0.358                     0.802                 1.447                    1.011   3.907   
+2 OLS agrupada (compuestos)           0.061    8.485  0.131       1.621     0.716          1.689  6.200         1.201        0.995           2.894             -0.407                     0.781                 1.500                    0.951   3.553   
+3 Ridge (compuestos)                  0.060    8.322  0.132       1.584     0.719          1.640  5.961         1.137        0.941           2.827             -0.432                     0.777                 1.480                    0.918   3.453   
+4 LightGBM (compuestos)               0.062    9.406  0.120       1.790     0.756          1.749  6.633         1.257        1.052           2.840             -0.409                     0.866                 1.531                    0.976   4.070   
+Random forest (compuestos)            0.063    9.095  0.126       1.726     0.756          1.741  6.405         1.235        1.033           2.855             -0.521                     0.834                 1.512                    0.987   4.258   
+OLS agrupada (46 características)     0.057    7.920  0.118       1.663     0.691          1.513  5.898         1.175        0.993           2.351             -0.485                     0.810                 1.350                    1.204   5.223   
+Ridge (46 características)            0.054    6.999  0.130       1.451     0.657          1.401  4.857         0.972        0.826           2.099             -0.535                     0.699                 1.301                    1.205   4.331   
+LightGBM (46 características)         0.066    9.536  0.112       2.037     0.738          1.858  6.928         1.366        1.183           2.475             -0.393                     0.984                 1.680                    1.472   6.065   
+EBM (46 características)              0.063    8.984  0.116       1.887     0.710          1.809  6.790         1.289        1.119           2.372             -0.449                     0.801                 1.440                    1.426   6.127   
+
+                                   R2_spanning  alfa_mitad_grande  t_alfa_mitad_grande  
+modelo                                                                                  
+1 FM-Lewellen (compuestos)               0.284              0.777                2.978  
+2 OLS agrupada (compuestos)              0.391              0.671                2.663  
+3 Ridge (compuestos)                     0.403              0.721                2.812  
+4 LightGBM (compuestos)                  0.411              0.783                3.195  
+Random forest (compuestos)               0.411              0.783                3.288  
+OLS agrupada (46 características)        0.244              1.029                4.104  
+Ridge (46 características)               0.320              1.135                4.275  
+LightGBM (46 características)            0.322              1.294                5.222  
+EBM (46 características)                 0.311              1.049                4.312  
+Puerta EBM: {'comp': {'t_lgbm_vs_wols': 0.31306105060256845, 't_lgbm_vs_ridge': 0.8171756597795424, 'usar_EBM': False}, 'char46': {'t_lgbm_vs_wols': 3.1618416470835666, 't_lgbm_vs_ridge': 3.0565486216196462, 'usar_EBM': True}}
+                                   de                              a     ΔIC    t_NW  meses_mejora  sube_escalon(t>=2)
+0          1 FM-Lewellen (compuestos)    2 OLS agrupada (compuestos) -0.0004 -0.2673        0.4907               False
+1         2 OLS agrupada (compuestos)           3 Ridge (compuestos) -0.0010 -2.2199        0.3488               False
+2                3 Ridge (compuestos)        4 LightGBM (compuestos)  0.0016  0.8172        0.5123               False
+3                3 Ridge (compuestos)     Random forest (compuestos)  0.0022  1.5410        0.5309               False
+4                3 Ridge (compuestos)     Ridge (46 características) -0.0061 -1.2741        0.4475               False
+5             4 LightGBM (compuestos)  LightGBM (46 características)  0.0040  1.0977        0.4784               False
+6   OLS agrupada (46 características)     Ridge (46 características) -0.0023 -0.8266        0.4877               False
+7   OLS agrupada (46 características)  LightGBM (46 características)  0.0094  3.1618        0.5864                True
+8          Ridge (46 características)  LightGBM (46 características)  0.0116  3.0565        0.5833                True
+9          Ridge (46 características)       EBM (46 características)  0.0090  3.2371        0.5586                True
+10      LightGBM (46 características)       EBM (46 características) -0.0027 -1.3981        0.4599               False
+corr(pred FM, pred OLS agrupada) = 0.9902
+                               t_NW         ΔIC(con-sin)        
+modelo                         lgbm   ridge         lgbm   ridge
+cluster                                                         
+momentum[SUV]                2.6229  1.0997       0.0035  0.0016
+momentum[r12_7]              2.6458  2.1177       0.0168  0.0157
+profitability[PROF]          0.5087  0.8721       0.0007  0.0015
+short_term_reversal[ST_REV]  4.2030  2.9084       0.0183  0.0143
+value[E2P]                   1.4856  0.2629       0.0035  0.0007
+                     SR_ann  PSR(0)    DSR   N    T
+trial                                              
+F4_char46_lgbm        1.158     1.0  0.912  57  318
+F4_char46_ebm         1.098     1.0  0.834  57  318
+F4_comp_lgbm          1.024     1.0  0.749  57  318
+F4_comp_fm            1.006     1.0  0.719  57  318
+F4_comp_rf            1.005     1.0  0.713  57  318
+F4_char46_lgbm_big    0.976     1.0  0.686  57  318
+F4_char46_wols        0.966     1.0  0.643  57  318
+F4_comp_wols          0.966     1.0  0.657  57  318
+F4_comp_ridge         0.912     1.0  0.565  57  318
+F4_comp_lgbm_big      0.854     1.0  0.458  57  318
+F4_comp_rf_big        0.824     1.0  0.404  57  318
+F4_char46_ridge       0.801     1.0  0.361  57  318
+F4_comp_fm_big        0.798     1.0  0.358  57  318
+F4_char46_ebm_big     0.797     1.0  0.364  57  318
+F4_char46_wols_big    0.793     1.0  0.354  57  318
+F4_comp_wols_big      0.772     1.0  0.310  57  318
+F4_comp_ridge_big     0.767     1.0  0.301  57  318
+F4_char46_ridge_big   0.683     1.0  0.172  57  318
+N intentos 67 N efectivo 56.9 PBO todos 0.02 PBO modelos 0.279

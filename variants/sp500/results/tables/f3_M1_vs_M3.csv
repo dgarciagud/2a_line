@@ -1,0 +1,2 @@
+cluster,R,ΔIC_medio,t_NW_ΔIC,p95_sombras_circ,> p95,años_con_mejora,estable,Sharpe_neto_M1,Sharpe_neto_M3,Sharpe_neto_M0_volescalado,IC_M1,IC_M3,ACEPTADO
+short_term_reversal[ST_REV],mkt_vol,-0.0002,-0.1893,0.0007,False,10/27,False,0.9801,1.0272,1.2190,0.0614,0.0612,False

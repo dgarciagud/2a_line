@@ -1,0 +1,15 @@
+cluster,miembros,n,temas_jkp,IC_compuesto,t_NW_compuesto,mejor_miembro,IC_mejor_miembro(alineado),compuesto>=mejor,ratio_IC,importancia_media,t_NW,imp_1977-1986,imp_1987-1996,imp_1997-2003,decadas_positivas_de_3,p95_sombras,> p95 sombras,SOBREVIVE
+accruals[OA],"AC, OA",2.00000,accruals,0.00559,2.24672,OA,0.00560,True,0.99853,0.00025,1.46939,0.00011,0.00001,0.00081,3,0.00011,True,False
+investment[NOA],"DPI2A, Investment, NOA",3.00000,investment,0.01952,3.96961,NOA,0.01700,True,1.14837,0.00021,0.31193,0.00040,-0.00067,0.00118,2,0.00011,True,False
+low_risk[Resid_Var],"Beta, IdioVol, MktBeta, Resid_Var, Variance",5.00000,low_risk,0.03139,3.28990,Beta,0.03040,True,1.03262,0.00252,0.84059,0.00454,0.00452,-0.00323,2,0.00011,True,False
+momentum[SUV],SUV,1.00000,momentum,0.02202,6.49370,SUV,0.02200,True,1.00074,0.00536,4.75729,0.00657,0.00681,0.00155,3,0.00011,True,True
+momentum[r12_7],"r12_2, r12_7",2.00000,momentum,0.04458,5.44754,r12_7,0.04280,True,1.04168,0.02029,3.49173,0.02091,0.01699,0.02411,3,0.00011,True,True
+profitability[CF],CF,1.00000,profitability,0.02092,4.46845,CF,0.02090,True,1.00075,0.00042,0.54904,-0.00050,0.00065,0.00141,2,0.00011,True,False
+profitability[PROF],"OP, PROF",2.00000,profitability,0.01738,2.80337,PROF,0.01810,False,0.95996,0.00264,2.09829,0.00425,0.00280,0.00010,3,0.00011,True,True
+quality[OL],OL,1.00000,quality,0.01373,2.01253,OL,0.01370,True,1.00225,0.00020,0.14708,-0.00098,0.00164,-0.00017,1,0.00011,True,False
+shadow1,,,,,,,,,,0.00000,0.00943,0.00002,0.00022,-0.00033,2,0.00011,False,False
+shadow2,,,,,,,,,,-0.00003,-0.22041,0.00009,-0.00005,-0.00018,1,0.00011,False,False
+shadow3,,,,,,,,,,-0.00014,-1.83572,-0.00003,-0.00003,-0.00042,0,0.00011,False,False
+short_term_reversal[ST_REV],ST_REV,1.00000,short_term_reversal,0.04066,6.18785,ST_REV,0.04070,True,0.99891,0.02062,5.20871,0.02889,0.01582,0.01567,3,0.00011,True,True
+value[E2P],"D2P, E2P",2.00000,value,0.02435,3.18865,E2P,0.02280,True,1.06783,0.00477,2.04559,0.01370,-0.00178,0.00136,2,0.00011,True,True
+value[NI],NI,1.00000,value,0.02505,4.90032,NI,0.02510,True,0.99815,0.00024,0.34163,0.00096,-0.00063,0.00045,2,0.00011,True,False

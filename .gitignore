@@ -4,3 +4,6 @@ data/processed/*
 !data/processed/*.json
 __pycache__/
 *.pyc
+# Variantes: paneles y predicciones (se regeneran con UNIVERSE=<variante>)
+variants/*/data/processed/*
+!variants/*/data/processed/*.json

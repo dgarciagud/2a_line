@@ -1,0 +1,65 @@
+                    periodo                      cluster      miembros  IC_medio   t_IC  LS_neto_%mes  Sharpe_neto  alfa_FF5UMD_%mes  t_alfa     R2  b_UMD  b_RMW  b_HML  factor_nuevo(t_alfa>=3)
+0  descubrimiento 1967-2003              momentum[r12_7]  r12_2, r12_7     0.045  5.448         1.209        0.658             0.397   1.975  0.739  1.269 -0.277 -0.109                    False
+1  descubrimiento 1967-2003          profitability[PROF]      OP, PROF     0.017  2.803         0.273        0.243            -0.068  -0.486  0.496  0.019  1.135  0.103                    False
+2  descubrimiento 1967-2003                   value[E2P]      D2P, E2P     0.024  3.189         0.544        0.388            -0.112  -0.748  0.612  0.075  0.609  0.966                    False
+3  descubrimiento 1967-2003                momentum[SUV]           SUV     0.022  6.494         0.313        0.417             0.299   2.200  0.028  0.017 -0.078  0.106                    False
+4  descubrimiento 1967-2003  short_term_reversal[ST_REV]        ST_REV     0.041  6.188         0.612        0.420             0.734   3.012  0.190 -0.399  0.324  0.048                     True
+5         holdout 2004-2016              momentum[r12_7]  r12_2, r12_7     0.013  0.977         0.027        0.017            -0.016  -0.067  0.764  1.089 -0.296 -0.037                    False
+6         holdout 2004-2016          profitability[PROF]      OP, PROF     0.019  2.062         0.460        0.575             0.375   1.500  0.102  0.064  0.367  0.102                    False
+7         holdout 2004-2016                   value[E2P]      D2P, E2P     0.017  1.877         0.282        0.332            -0.032  -0.194  0.496 -0.004  1.027  0.562                    False
+8         holdout 2004-2016                momentum[SUV]           SUV     0.001  0.153        -0.481       -0.804            -0.397  -2.347  0.021  0.011 -0.144  0.079                    False
+9         holdout 2004-2016  short_term_reversal[ST_REV]        ST_REV     0.009  0.795        -0.452       -0.356            -0.499  -1.544  0.153 -0.072 -0.425  0.021                    False
+DECISION
+Descartada                                                25
+Redundante / sin valor incremental                        13
+Superviviente vía cluster (redundante individualmente)     4
+ROBUSTA                                                    4
+Name: count, dtype: int64
+                                cluster    t_F1  SHAP_robusto_6sp  signo_holdout_ok                                                DECISION
+char                                                                                                                                       
+SUV                       momentum[SUV]  6.4937              True              True                                                 ROBUSTA
+ST_REV      short_term_reversal[ST_REV] -6.1879              True              True                                                 ROBUSTA
+r12_7                   momentum[r12_7]  5.7682              True              True                                                 ROBUSTA
+r12_2                   momentum[r12_7]  4.7788              True              True                                                 ROBUSTA
+E2P                          value[E2P]  3.2748             False              True  Superviviente vía cluster (redundante individualmente)
+D2P                          value[E2P]  2.9657             False              True  Superviviente vía cluster (redundante individualmente)
+PROF                profitability[PROF]  2.5893             False              True  Superviviente vía cluster (redundante individualmente)
+OP                  profitability[PROF]  2.4364             False              True  Superviviente vía cluster (redundante individualmente)
+NI                            value[NI] -4.9003             False              True                      Redundante / sin valor incremental
+CF                    profitability[CF]  4.4685             False             False                      Redundante / sin valor incremental
+NOA                     investment[NOA] -4.2619              True              True                      Redundante / sin valor incremental
+Resid_Var           low_risk[Resid_Var] -3.6442             False              True                      Redundante / sin valor incremental
+DPI2A                   investment[NOA] -3.4963             False             False                      Redundante / sin valor incremental
+Variance            low_risk[Resid_Var] -3.3937             False             False                      Redundante / sin valor incremental
+IdioVol             low_risk[Resid_Var] -3.3512             False              True                      Redundante / sin valor incremental
+Beta                low_risk[Resid_Var] -3.0987             False              True                      Redundante / sin valor incremental
+Investment              investment[NOA] -2.7228             False              True                      Redundante / sin valor incremental
+MktBeta             low_risk[Resid_Var] -2.4996             False              True                      Redundante / sin valor incremental
+OA                         accruals[OA] -2.2611             False              True                      Redundante / sin valor incremental
+AC                         accruals[OA] -2.1010             False              True                      Redundante / sin valor incremental
+OL                          quality[OL]  2.0125             False              True                      Redundante / sin valor incremental
+Spread                                - -2.8956             False             False                                              Descartada
+S2P                                   -  1.8970             False              True                                              Descartada
+SGA2S                                 -  1.6933             False             False                                              Descartada
+FC2Y                                  -  1.6240             False             False                                              Descartada
+LT_Rev                                - -1.6218             False             False                                              Descartada
+CTO                                   -  1.4924             False              True                                              Descartada
+CF2P                                  -  1.4508             False              True                                              Descartada
+BEME                                  -  1.3309             False              True                                              Descartada
+RNA                                   -  1.3073             False             False                                              Descartada
+ATO                                   -  1.2522             False             False                                              Descartada
+PCM                                   -  1.2345             False              True                                              Descartada
+C                                     -  1.1844             False              True                                              Descartada
+ROE                                   -  1.0922             False              True                                              Descartada
+Lev                                   - -1.0386             False             False                                              Descartada
+Q                                     - -0.9862             False              True                                              Descartada
+r2_1                                  - -0.9094             False              True                                              Descartada
+ROA                                   -  0.8959             False              True                                              Descartada
+r36_13                                - -0.8600             False             False                                              Descartada
+A2ME                                  -  0.7552             False              True                                              Descartada
+PM                                    -  0.6472             False              True                                              Descartada
+LTurnover                             - -0.5257             False              True                                              Descartada
+D2A                                   -  0.4258             False              True                                              Descartada
+LME                                   - -0.2360             False              True                                              Descartada
+Rel2High                              -  0.2115             False             False                                              Descartada
+AT                                    -  0.0486             False             False                                              Descartada

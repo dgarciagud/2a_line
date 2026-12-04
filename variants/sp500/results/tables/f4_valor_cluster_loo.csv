@@ -1,0 +1,11 @@
+modelo,cluster,miembros,ΔIC(con-sin),t_NW,aporta(t>=2)
+ridge,momentum[r12_7],"r12_2, r12_7",0.01575,2.11768,True
+ridge,profitability[PROF],"OP, PROF",0.00153,0.87212,False
+ridge,value[E2P],"D2P, E2P",0.00074,0.26294,False
+ridge,momentum[SUV],SUV,0.00156,1.09969,False
+ridge,short_term_reversal[ST_REV],ST_REV,0.01429,2.90842,True
+lgbm,momentum[r12_7],"r12_2, r12_7",0.01685,2.64576,True
+lgbm,profitability[PROF],"OP, PROF",0.00074,0.50873,False
+lgbm,value[E2P],"D2P, E2P",0.00354,1.48557,False
+lgbm,momentum[SUV],SUV,0.00355,2.62293,True
+lgbm,short_term_reversal[ST_REV],ST_REV,0.01832,4.20297,True

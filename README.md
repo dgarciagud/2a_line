@@ -65,3 +65,20 @@ ridge, LightGBM, random forest, EBM).
   un conjunto de variables si LightGBM mejora claramente a la OLS agrupada **y** al ridge
   (ΔIC con t NW ≥ 2 frente a ambos). Se evalúa por conjunto (`ebm_gate.json`): no se cumple
   en los compuestos y sí en las 46 características.
+
+## Variante "S&P 500" (top 500 por capitalización)
+
+```bash
+cd src
+export UNIVERSE=sp500   # TOP_N=500 por defecto
+python hypotheses.py && python 01_screening.py && python 02_redundancy.py && python 03_regime.py
+python 04_models.py && python 05_holdout.py && python 05_holdout.py --bookkeeping
+python 06_compare.py && python 07_tests.py && python 08_catalog.py
+```
+
+Cada mes se toman las `TOP_N` acciones de mayor LME (rango de capitalización conocido al
+formar la cartera). Las 46 características, el objetivo y los pesos se recalculan dentro del
+subuniverso. Las salidas (panel, tablas, figuras, registro de intentos y logs) van a
+`variants/sp500/`, sin tocar los resultados del universo completo. Las hipótesis de régimen
+de la fase 3 se asignan al cluster que contiene su característica ancla (r12_2, ST_REV, Beta)
+y solo se contrastan si ese cluster sobrevive al MDA. Informe: `variants/sp500/INFORME_SP500.md`.

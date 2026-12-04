@@ -1,0 +1,13 @@
+                                   Sharpe_neto  ...  DSR_holdout_soloH
+modelo                                          ...                   
+1 FM-Lewellen (compuestos)              -0.176  ...              0.161
+2 OLS agrupada (compuestos)             -0.078  ...              0.264
+3 Ridge (compuestos)                    -0.078  ...              0.264
+4 LightGBM (compuestos)                 -0.056  ...              0.289
+Random forest (compuestos)               0.024  ...              0.395
+OLS agrupada (46 características)       -0.024  ...              0.331
+Ridge (46 características)              -0.053  ...              0.293
+LightGBM (46 características)           -0.136  ...              0.197
+EBM (46 características)                -0.155  ...              0.179
+
+[9 rows x 6 columns]
