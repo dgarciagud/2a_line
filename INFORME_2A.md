@@ -402,7 +402,7 @@ Entre las grandes empresas las señales funcionaron hasta 2003, con la mitad de 
 2. **EBM sobre compuestos.** Se calculó en la v1 antes de fijar la regla de uso del EBM; se cuenta como intento ya realizado. En la v2 no se calcula porque la puerta no se cumple.
 3. **Sin capitalización en niveles.** CPZ solo traen el rango de tamaño. La versión ponderada por capitalización se sustituye por la **mitad grande** (LME > mediana), y el control de tamaño de la fase 1 por la ordenación doble. Los resultados de la mitad grande del holdout indican que la prima reciente se concentra en las acciones pequeñas.
 4. **Costes.** El coste de 10 pb por unidad de turnover es optimista para la mitad pequeña. El turnover mensual es alto, 2,0–2,9: comprar y vender casi toda la cartera cada mes, dominado por la reversión a 1 mes.
-5. **Universo CPZ.** Solo incluye acciones con las 46 características completas, un universo más grande y "limpio" que CRSP completo. Los resultados no son directamente comparables con estudios sobre todo CRSP.
+5. **Universo CPZ.** Solo incluye acciones con las 46 características completas, un universo más pequeño y "limpio" que CRSP completo. Los resultados no son directamente comparables con estudios sobre todo CRSP.
 6. **Régimen.** La potencia es baja (pocos episodios de crisis) y no se han usado *vintages* de FRED‑MD, que en 2.A no son necesarias: todas las variables de régimen son financieras y no se revisan.
 7. **PBO = 0.** Debe leerse con cautela, por lo dicho en la sección 5.6.
 
