@@ -1,0 +1,41 @@
+universo,periodo,serie,factores,alfa_%mes,t_alfa,b_INDMOM,t_INDMOM,R2
+sp500,desc,"OLS agrupada (compuestos), PRINCIPAL",FF5+UMD,0.8221,3.2127,,,0.3849
+sp500,desc,"OLS agrupada (compuestos), PRINCIPAL",FF5+UMD+INDMOM,0.7346,2.8706,-0.3752,-3.1478,0.4181
+sp500,desc,LightGBM (compuestos),FF5+UMD,0.9936,4.1055,,,0.4191
+sp500,desc,LightGBM (compuestos),FF5+UMD+INDMOM,0.9191,3.6498,-0.3197,-3.0779,0.4428
+sp500,desc,LightGBM (46),FF5+UMD,1.4655,6.1609,,,0.2822
+sp500,desc,LightGBM (46),FF5+UMD+INDMOM,1.3660,5.6714,-0.4271,-3.4259,0.3272
+sp500,desc,EBM (46),FF5+UMD,1.4053,6.2154,,,0.2832
+sp500,desc,EBM (46),FF5+UMD+INDMOM,1.3120,5.8117,-0.4007,-3.5009,0.3209
+sp500,desc,Ridge (46),FF5+UMD,1.1961,4.5424,,,0.3144
+sp500,desc,Ridge (46),FF5+UMD+INDMOM,1.1032,4.1586,-0.3990,-3.1833,0.3486
+sp500,desc,cluster momentum[r12_7],FF5+UMD,0.3973,1.9749,,,0.7385
+sp500,desc,cluster momentum[r12_7],FF5+UMD+INDMOM,0.4011,1.9627,-0.1118,-1.1093,0.7403
+sp500,desc,cluster profitability[PROF],FF5+UMD,-0.0678,-0.4858,,,0.4964
+sp500,desc,cluster profitability[PROF],FF5+UMD+INDMOM,-0.0676,-0.4844,-0.0058,-0.1043,0.4964
+sp500,desc,cluster value[E2P],FF5+UMD,-0.1118,-0.7481,,,0.6118
+sp500,desc,cluster value[E2P],FF5+UMD+INDMOM,-0.1097,-0.7287,-0.0648,-0.7768,0.6129
+sp500,desc,cluster momentum[SUV],FF5+UMD,0.2989,2.2003,,,0.0279
+sp500,desc,cluster momentum[SUV],FF5+UMD+INDMOM,0.3014,2.2087,-0.0761,-1.1019,0.0330
+sp500,desc,cluster short_term_reversal[ST_REV],FF5+UMD,0.7337,3.0123,,,0.1900
+sp500,desc,cluster short_term_reversal[ST_REV],FF5+UMD+INDMOM,0.7465,3.0844,-0.3814,-3.0710,0.2237
+sp500,hold,"OLS agrupada (compuestos), PRINCIPAL",FF5+UMD,-0.2750,-0.9298,,,0.3948
+sp500,hold,"OLS agrupada (compuestos), PRINCIPAL",FF5+UMD+INDMOM,-0.2042,-0.6688,-0.3539,-4.6567,0.4510
+sp500,hold,LightGBM (compuestos),FF5+UMD,-0.2709,-1.0566,,,0.3572
+sp500,hold,LightGBM (compuestos),FF5+UMD+INDMOM,-0.2195,-0.8442,-0.2573,-3.0745,0.3925
+sp500,hold,LightGBM (46),FF5+UMD,-0.1825,-0.5599,,,0.2932
+sp500,hold,LightGBM (46),FF5+UMD+INDMOM,-0.1461,-0.4500,-0.1819,-1.0378,0.3053
+sp500,hold,EBM (46),FF5+UMD,-0.1309,-0.4091,,,0.3196
+sp500,hold,EBM (46),FF5+UMD+INDMOM,-0.0816,-0.2565,-0.2468,-1.9565,0.3418
+sp500,hold,Ridge (46),FF5+UMD,-0.1172,-0.3341,,,0.2836
+sp500,hold,Ridge (46),FF5+UMD+INDMOM,-0.0681,-0.1918,-0.2452,-1.5903,0.3044
+sp500,hold,cluster momentum[r12_7],FF5+UMD,-0.0158,-0.0675,,,0.7636
+sp500,hold,cluster momentum[r12_7],FF5+UMD+INDMOM,0.0331,0.1368,-0.2445,-2.1105,0.7754
+sp500,hold,cluster profitability[PROF],FF5+UMD,0.3752,1.4998,,,0.1020
+sp500,hold,cluster profitability[PROF],FF5+UMD+INDMOM,0.3834,1.5599,-0.0412,-0.4071,0.1034
+sp500,hold,cluster value[E2P],FF5+UMD,-0.0324,-0.1937,,,0.4957
+sp500,hold,cluster value[E2P],FF5+UMD+INDMOM,-0.0188,-0.1104,-0.0682,-0.9342,0.4990
+sp500,hold,cluster momentum[SUV],FF5+UMD,-0.3971,-2.3470,,,0.0210
+sp500,hold,cluster momentum[SUV],FF5+UMD+INDMOM,-0.3975,-2.3899,0.0019,0.0254,0.0210
+sp500,hold,cluster short_term_reversal[ST_REV],FF5+UMD,-0.4990,-1.5439,,,0.1526
+sp500,hold,cluster short_term_reversal[ST_REV],FF5+UMD+INDMOM,-0.3925,-1.2430,-0.5329,-3.6117,0.2435

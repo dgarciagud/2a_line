@@ -32,6 +32,7 @@ python 05_holdout.py --bookkeeping  # Reregistra los intentos H_ y calcula los D
 python 06_compare.py         # Comparación con factores conocidos (IC, Sharpe, Ledoit-Wolf)
 python 07_tests.py           # Tests de integridad y anti look-ahead
 python 08_catalog.py         # Spanning por cluster y catálogo final de las 46 características
+python 09_sectors.py         # Sectores inferidos (reenlace de ids + comovimiento con FF49) y análisis sectorial
 ```
 
 `src/common.py` contiene utilidades (Newey-West, BH, DSR, PBO-CSCV, registro de intentos);
@@ -73,7 +74,7 @@ cd src
 export UNIVERSE=sp500   # TOP_N=500 por defecto
 python hypotheses.py && python 01_screening.py && python 02_redundancy.py && python 03_regime.py
 python 04_models.py && python 05_holdout.py && python 05_holdout.py --bookkeeping
-python 06_compare.py && python 07_tests.py && python 08_catalog.py
+python 06_compare.py && python 07_tests.py && python 08_catalog.py && python 09_sectors.py
 ```
 
 Cada mes se toman las `TOP_N` acciones de mayor LME (rango de capitalización conocido al
@@ -82,3 +83,9 @@ subuniverso. Las salidas (panel, tablas, figuras, registro de intentos y logs) v
 `variants/sp500/`, sin tocar los resultados del universo completo. Las hipótesis de régimen
 de la fase 3 se asignan al cluster que contiene su característica ancla (r12_2, ST_REV, Beta)
 y solo se contrastan si ese cluster sobrevive al MDA. Informe: `variants/sp500/INFORME_SP500.md`.
+- **Sectores inferidos** (`09_sectors.py`): el panel no trae SIC, así que el sector se infiere
+  sin look-ahead. Primero se reenlazan los identificadores entre tensores (asignación húngara
+  sobre características lentas y el retorno de diciembre, que reaparece en enero como ST_REV;
+  precisión validada de ~99,9 %). Después, cada mes, se asigna la industria FF49 con la que
+  más correlaciona el retorno en exceso del mercado de los 60 meses previos (mín. 24),
+  agrupada en 12 sectores. Resultado: `data/processed/sectors.parquet`.

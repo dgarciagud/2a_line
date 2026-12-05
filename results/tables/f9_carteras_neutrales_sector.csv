@@ -1,0 +1,21 @@
+universo,periodo,modelo,version,IC,t_IC,Sharpe_neto,LS_neto_%mes,turnover,alfa_FF5UMD_%mes,t_alfa
+all,desc,"OLS agrupada (compuestos), PRINCIPAL",sin neutralizar (mismo subconjunto),0.0959,16.6733,1.6301,2.2630,2.8556,1.8718,8.8302
+all,desc,"OLS agrupada (compuestos), PRINCIPAL",neutral por sector,0.0947,19.2148,1.9158,2.2035,2.8709,2.0493,10.4105
+all,desc,LightGBM (compuestos),sin neutralizar (mismo subconjunto),0.0972,18.0042,2.0662,2.6731,2.8303,2.3548,11.4468
+all,desc,LightGBM (compuestos),neutral por sector,0.0960,20.5049,2.3384,2.5806,2.8497,2.5477,12.5191
+all,desc,LightGBM (46),sin neutralizar (mismo subconjunto),0.1086,22.6940,2.5077,3.2837,2.6129,3.0447,13.3821
+all,desc,LightGBM (46),neutral por sector,0.1067,24.8963,2.6382,3.1498,2.6474,3.1166,13.7942
+all,desc,EBM (46),sin neutralizar (mismo subconjunto),0.1009,20.2678,1.8542,2.6293,2.5783,2.3038,9.6447
+all,desc,EBM (46),neutral por sector,0.0995,22.3617,2.0183,2.5211,2.6016,2.4051,10.9162
+all,desc,Ridge (46),sin neutralizar (mismo subconjunto),0.0974,17.1716,1.3572,2.0023,2.4160,1.7718,6.8744
+all,desc,Ridge (46),neutral por sector,0.0959,18.9806,1.4587,1.9306,2.4388,1.8951,7.4055
+all,hold,"OLS agrupada (compuestos), PRINCIPAL",sin neutralizar (mismo subconjunto),0.0626,6.8380,0.6220,0.9209,2.4418,0.9809,3.2371
+all,hold,"OLS agrupada (compuestos), PRINCIPAL",neutral por sector,0.0587,7.6141,0.6286,0.8334,2.4855,0.8892,2.9458
+all,hold,LightGBM (compuestos),sin neutralizar (mismo subconjunto),0.0672,8.1273,0.6517,0.9677,2.4810,0.9233,2.7979
+all,hold,LightGBM (compuestos),neutral por sector,0.0634,9.0790,0.6893,0.9161,2.5293,0.9112,2.8996
+all,hold,LightGBM (46),sin neutralizar (mismo subconjunto),0.0746,9.4012,0.9228,1.3879,2.2608,1.3587,3.7970
+all,hold,LightGBM (46),neutral por sector,0.0712,10.5388,0.9727,1.3334,2.3199,1.3488,3.8723
+all,hold,EBM (46),sin neutralizar (mismo subconjunto),0.0641,8.4770,0.5764,0.8817,2.0703,0.8437,2.2534
+all,hold,EBM (46),neutral por sector,0.0614,9.3831,0.6156,0.8420,2.1353,0.8101,2.4344
+all,hold,Ridge (46),sin neutralizar (mismo subconjunto),0.0614,7.5596,0.4084,0.6066,2.0967,0.5712,1.7316
+all,hold,Ridge (46),neutral por sector,0.0583,8.2431,0.3939,0.5381,2.1457,0.5240,1.5751

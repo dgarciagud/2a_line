@@ -1,0 +1,7 @@
+universo,periodo,señal,IC,t_IC
+all,desc,momentum de la acción (r12_2),0.0529,8.4515
+all,desc,"momentum de su industria inferida (FF49, 12-2)",0.0223,4.2356
+all,desc,momentum relativo a su sector (r12_2 - media del sector),0.0498,9.0676
+all,hold,momentum de la acción (r12_2),0.0319,3.0157
+all,hold,"momentum de su industria inferida (FF49, 12-2)",0.0083,1.1069
+all,hold,momentum relativo a su sector (r12_2 - media del sector),0.0291,3.0777

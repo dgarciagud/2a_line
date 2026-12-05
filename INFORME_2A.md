@@ -391,6 +391,89 @@ Detalle completo en `variants/sp500/INFORME_SP500.md`. Es el mismo pipeline, res
 
 Entre las grandes empresas las señales funcionaron hasta 2003, con la mitad de IC. En 2004–2016 **desaparecen**: ningún modelo tiene IC significativo y ninguno bate al mercado. Por tanto, el resultado del holdout principal, incluido el de SUV como candidato a factor nuevo, **depende de las acciones pequeñas**. Entre las grandes, la no linealidad que aporta LightGBM es de forma, no de interacciones: el EBM recoge casi toda la mejora.
 
+## 8 ter. Consideraciones sectoriales (sectores inferidos)
+
+Código: `src/09_sectors.py`. Tablas `f9_*` en `results/tables/` (universo completo) y en `variants/sp500/results/tables/` (top 500). Es un análisis añadido después del holdout, así que sus resultados del holdout son descriptivos.
+
+### Inferencia del sector
+
+El panel CPZ no trae SIC ni PERMNO, así que el sector se **infiere** en dos pasos.
+
+**1. Reenlace de identificadores.** El id anónimo cambia en los cortes de tensor (1986→1987 y 1991→1992). Se reenlaza con asignación óptima (algoritmo húngaro) sobre:
+- las 31 características que cambian despacio;
+- el retorno de diciembre, que reaparece en enero como ST_REV.
+
+Validado en 5 cambios de diciembre a enero *dentro* de un tensor, donde se conoce la respuesta: precisión del 99,9–100 % conservando el 99 % de las empresas. En los cortes reales se enlaza el 98,6 % de las acciones.
+
+**2. Sector por comovimiento.** Cada mes *t* se usan los retornos de *t−60* a *t−1* (mínimo 24 meses), en exceso del mercado. Se calcula su correlación con las 49 industrias de French y se asigna la de mayor correlación, agrupada en 12 sectores al estilo FF12. Solo usa información pasada.
+
+**Validación:**
+
+| Medida | Resultado |
+|---|---|
+| Cobertura (acciones con ≥ 24 meses de historia) | 84 % de media: 71 % en el OOS 1977–2003 y 89 % en el holdout |
+| Estabilidad mes a mes | 89 % mantiene su sector y 86 % su industria |
+| R² *fuera de muestra* del retorno del mes siguiente sobre los dummies de sector | 2,3 % frente a 0,7 % de un placebo; con 49 industrias, 5,9 % frente a 2,9 % |
+| Correlación del retorno de cada sector inferido con su homólogo de French | 0,78–0,92 en Manuf, BusEq, Shops, Other, NoDur, Chems, Enrgy, Hlth, Money y Durbl; **Telcm 0,62 y Utils 0,45** |
+| Correlación mediana por industria (49) | 0,76 |
+| Comprobación con k‑means sobre rangos de características que delatan el sector | Concordancia débil: NMI 0,08 frente a 0,02 del placebo |
+
+El método distingue bien los sectores con retornos muy propios, pero clasifica peor utilities y telecomunicaciones: utilities sale con solo un 1–2 % de las acciones. Las características contables en rango, por sí solas, no identifican bien el sector. Por eso el método principal es el de retornos.
+
+### Resultados
+
+**1. ¿Cuánto del long-short es apuesta sectorial?** Se descompone LS = asignación sectorial (Σ (peso largo − peso corto) por sector × retorno medio del sector) + selección dentro del sector.
+
+| Universo y periodo | LS bruto principal %/mes | Asignación sectorial (t) | Selección (t) | % varianza del LS por asignación | Inclinación sectorial media |
+|---|---|---|---|---|---|
+| Completo, 1977–2003 | 2,55 | 0,02 (0,2) | 2,53 (9,6) | 11 % | 0,33 |
+| Completo, 2004–2016 | 1,17 | 0,07 (0,8) | 1,10 (2,2) | 4 % | 0,36 |
+| Top 500, 1977–2003 | 1,58 | 0,07 (0,6) | 1,51 (8,1) | 32 % | 0,46 |
+| Top 500, 2004–2016 | 0,12 | 0,07 (0,5) | 0,05 (0,2) | 18 % | 0,47 |
+
+Las carteras **sí están inclinadas por sectores**: entre el 33 % y el 47 % del peso de cada pata está en sectores distintos de la otra. Pero esa apuesta **no genera rentabilidad** en ningún modelo ni periodo (t ≤ 1,4). **Toda la prima viene de elegir acciones dentro de cada sector.** Entre las grandes, la apuesta sectorial añade bastante ruido: el 32 % de la varianza.
+
+**2. Carteras neutrales por sector** (deciles formados dentro de cada sector, sobre el mismo subconjunto de acciones con sector):
+
+| Modelo | Versión | Completo 77‑03: Sharpe neto (α, t) | Completo 04‑16 | Top 500 77‑03 | Top 500 04‑16 |
+|---|---|---|---|---|---|
+| Principal (OLS compuestos) | Sin neutralizar | 1,63 (1,87; 8,8) | 0,62 (0,98; 3,2) | 0,95 (0,82; 3,2) | −0,11 |
+| Principal (OLS compuestos) | **Neutral por sector** | **1,92** (2,05; 10,4) | 0,63 (0,89; 2,9) | **1,55** (1,08; 6,6) | −0,33 |
+| LightGBM‑46 | Sin neutralizar | 2,51 (3,05; 13,4) | 0,92 (1,36; 3,8) | 1,15 (1,47; 6,2) | −0,17 |
+| LightGBM‑46 | **Neutral por sector** | **2,64** (3,12; 13,8) | 0,97 (1,35; 3,9) | **1,77** (1,46; 7,5) | −0,45 |
+
+- **Descubrimiento.** Neutralizar mantiene el IC (0,095 frente a 0,096), sube su t y **mejora el Sharpe**, sobre todo entre las grandes (top 500: de 0,95 a 1,55).
+- **Holdout.** En el universo completo la mejora es pequeña (0,62 → 0,63; 0,92 → 0,97). En el top 500 empeora, aunque ahí no hay señal que proteger.
+
+Es una mejora de cartera útil, pero se ha encontrado después del holdout, así que no cambia el modelo principal prerregistrado.
+
+**3. Momentum industrial (Moskowitz y Grinblatt, 1999).** Se construye un factor INDMOM con las 49 industrias: formación de 6 meses, compra el 30 % superior y vende el 30 % inferior. Al añadirlo al spanning:
+- Los modelos tienen una carga **negativa** sobre INDMOM (−0,3 a −0,4; t ≈ −4 en el descubrimiento). Su alfa apenas cambia (por ejemplo, el principal pasa de 1,87 a 1,78 %/mes, t = 8,7). El alfa no es momentum industrial disfrazado. La carga negativa refleja que los modelos están dominados por la reversión a corto plazo.
+- **El cluster de momentum no carga en INDMOM** una vez está UMD (b ≈ 0). Tampoco lo hace SUV, que conserva su α (t = 5,5 y 3,1).
+
+**4. Momentum de la acción frente al de su industria** (IC con el retorno del mes siguiente):
+
+| Señal | Completo 77‑03 | Completo 04‑16 | Top 500 77‑03 | Top 500 04‑16 |
+|---|---|---|---|---|
+| Momentum de la acción, r12_2 | 0,053 (8,5) | 0,032 (3,0) | 0,041 (4,3) | 0,012 (0,9) |
+| Momentum de su industria inferida | 0,022 (4,2) | 0,008 (1,1) | 0,031 (3,7) | 0,008 (0,6) |
+| Momentum relativo al sector | 0,050 (9,1) | 0,029 (3,1) | 0,033 (4,5) | 0,012 (1,0) |
+
+En el universo completo el momentum es **sobre todo específico de la empresa**: quitar el componente sectorial apenas reduce el IC. Entre las grandes, el componente industrial pesa más: el momentum de la industria tiene un IC de 0,031, frente a 0,041 el de la acción. Es coherente con Moskowitz y Grinblatt, cuya muestra está dominada por grandes empresas. Un sector mal asignado atenúa este contraste, así que el peso de la industria puede estar algo infravalorado.
+
+**5. Características relativas a la industria (Asness, Porter y Stevens, 2000).** Se recalcula el rango de cada característica dentro de su sector y mes, y se compara su IC con el de la característica original.
+- **Universo completo, descubrimiento:** solo mejora ST_REV, la reversión relativa al sector (IC 0,058 frente a 0,054, t de la mejora 3,7). **Empeoran 14**, entre ellas volatilidad, beta, momentum, D2P y emisión neta: su componente sectorial también predice. En el holdout mejoran PCM y LTurnover y empeoran 11.
+- **Top 500:** mejora ST_REV y empeoran 8 en el descubrimiento; en el holdout no hay diferencias.
+
+Al contrario que Asness et al., las versiones relativas al sector no mejoran en general. Puede deberse en parte al error de clasificación, que añade ruido a la versión relativa. La excepción robusta es la **reversión a corto plazo relativa al sector**.
+
+**Conclusión sectorial.**
+- Los modelos no ganan por apostar a sectores, sino por elegir acciones dentro de cada sector.
+- Neutralizar por sector mejora el Sharpe del descubrimiento, sobre todo entre las grandes, sin perder IC.
+- El momentum industrial no explica el alfa.
+- La reversión funciona mejor medida respecto al sector.
+- Ninguno de estos resultados cambia las conclusiones del holdout.
+
 ## 9. Limitaciones, incidencias y declaraciones
 
 1. **Incidencia de alineación temporal (v1), corregida y declarada.**
@@ -413,3 +496,4 @@ Entre las grandes empresas las señales funcionaron hasta 2003, con la mitad de 
 - El registro de intentos está en `results/trial_registry.csv` (más `trial_returns.parquet`).
 - Los tests de integridad, todos superados, están en `results/tables/f7_tests_integridad.csv`.
 - La variante top 500 se ejecuta con `UNIVERSE=sp500` y escribe en `variants/sp500/`.
+- Sectores: `python 09_sectors.py` (infiere los sectores, común a ambos universos) y `UNIVERSE=sp500 python 09_sectors.py`.

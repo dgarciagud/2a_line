@@ -192,3 +192,14 @@ Solo la rentabilidad operativa mantiene un IC significativo.
 2. **En el holdout desaparecen entre las grandes.** Esto es coherente con la literatura de arbitraje y publicación: las grandes empresas son las más baratas de arbitrar. Los resultados del análisis principal en 2004–2016 dependen de las acciones pequeñas, donde los costes reales superan los 10 pb supuestos.
 3. **No linealidad.** Entre las grandes es de forma (EBM ≈ LightGBM), no de interacciones. En el universo completo las interacciones explicaban la mayor parte de la mejora.
 4. **Para un inversor limitado al S&P 500**, ninguno de estos modelos habría añadido valor frente al índice en 2004–2016.
+
+## 9. Consideraciones sectoriales
+
+Detalle en la sección 8 ter de `INFORME_2A.md`; las tablas están en `results/tables/f9_*`.
+- Entre las grandes, las carteras de los modelos están muy inclinadas por sectores: el 46 % del peso de cada pata está en sectores distintos, y la apuesta sectorial explica el 32 % de la varianza del long-short. Pero **no genera rentabilidad**: toda la prima del descubrimiento viene de la selección dentro del sector (1,51 %/mes, t = 8,1).
+- **Neutralizar por sector mejora mucho el descubrimiento:**
+  - modelo principal: Sharpe neto de 0,95 a 1,55 y α de 0,82 (t 3,2) a 1,08 %/mes (t 6,6);
+  - LightGBM‑46: Sharpe de 1,15 a 1,77.
+
+  En el holdout no hay señal y la versión neutral es algo peor (Sharpe −0,33 frente a −0,11).
+- El momentum de la industria pesa más entre las grandes: IC de 0,031 frente a 0,041 el de la acción. En el universo completo, 0,022 frente a 0,053.
