@@ -1,0 +1,67 @@
+"""Nombres de las empresas cuyo ticker histórico no está en company_tickers.json
+(fusionadas, excluidas de bolsa o renombradas). Se buscan en cik-lookup-data.txt
+de la SEC y se valida que el CIK tenga 10-K en el periodo de cotización."""
+NAMES = {
+    "ABC": "AMERISOURCEBERGEN CORP", "ABMD": "ABIOMED INC", "ADS": "ALLIANCE DATA SYSTEMS CORP",
+    "AET": "AETNA INC", "AGN": "ALLERGAN PLC", "ALXN": "ALEXION PHARMACEUTICALS",
+    "ANDV": "ANDEAVOR", "ANSS": "ANSYS INC", "ANTM": "ANTHEM INC", "ARNC": "ARCONIC INC",
+    "ATVI": "ACTIVISION BLIZZARD", "AVB": "AVALONBAY COMMUNITIES", "BBBY": "BED BATH & BEYOND",
+    "BCR": "BARD C R INC", "BHI": "BAKER HUGHES INC", "BK": "BANK OF NEW YORK MELLON CORP",
+    "BLL": "BALL CORP", "BMS": "BEMIS CO", "CA": "CA, INC.", "CBS": "CBS CORP",
+    "CDAY": "CERIDIAN HCM HOLDING", "CELG": "CELGENE CORP", "CERN": "CERNER CORP",
+    "CHK": "CHESAPEAKE ENERGY CORP", "CMA": "COMERICA INC", "COG": "CABOT OIL & GAS CORP",
+    "COL": "ROCKWELL COLLINS INC", "CSRA": "CSRA INC", "CTLT": "CATALENT INC",
+    "CTRA": "COTERRA ENERGY", "CTXS": "CITRIX SYSTEMS INC", "CXO": "CONCHO RESOURCES INC",
+    "DFS": "DISCOVER FINANCIAL SERVICES", "DISCA": "DISCOVERY, INC.", "DISCK": "DISCOVERY, INC.",
+    "DISH": "DISH NETWORK CORP", "DLPH": "DELPHI AUTOMOTIVE PLC", "DNB": "DUN & BRADSTREET CORP",
+    "DPS": "DR PEPPER SNAPPLE GROUP", "DRE": "DUKE REALTY CORP", "EA": "ELECTRONIC ARTS INC",
+    "ENDP": "ENDO INTERNATIONAL PLC", "EQR": "EQUITY RESIDENTIAL", "ESRX": "EXPRESS SCRIPTS HOLDING",
+    "ETFC": "E TRADE FINANCIAL CORP", "EVHC": "ENVISION HEALTHCARE CORP", "FB": "FACEBOOK INC",
+    "FBHS": "FORTUNE BRANDS HOME & SECURITY", "FL": "FOOT LOCKER INC", "FLIR": "FLIR SYSTEMS INC",
+    "FLT": "FLEETCOR TECHNOLOGIES", "FRC": "FIRST REPUBLIC BANK", "FTR": "FRONTIER COMMUNICATIONS CORP",
+    "GGP": "GGP INC", "GPS": "GAP INC", "HAR": "HARMAN INTERNATIONAL INDUSTRIES",
+    "HBI": "HANESBRANDS INC", "HCP": "HCP, INC.", "HES": "HESS CORP", "HFC": "HOLLYFRONTIER CORP",
+    "HOLX": "HOLOGIC INC", "INFO": "IHS MARKIT LTD", "IPG": "INTERPUBLIC GROUP OF COMPANIES",
+    "JNPR": "JUNIPER NETWORKS INC", "JWN": "NORDSTROM INC", "K": "KELLOGG CO",
+    "KSU": "KANSAS CITY SOUTHERN", "LEG": "LEGGETT & PLATT INC", "LLL": "L3 TECHNOLOGIES",
+    "LLTC": "LINEAR TECHNOLOGY CORP", "LVLT": "LEVEL 3 COMMUNICATIONS", "MJN": "MEAD JOHNSON NUTRITION",
+    "MMC": "MARSH & MCLENNAN COMPANIES", "MNK": "MALLINCKRODT PLC", "MON": "MONSANTO CO",
+    "MRO": "MARATHON OIL CORP", "MXIM": "MAXIM INTEGRATED PRODUCTS", "MYL": "MYLAN N.V.",
+    "NBL": "NOBLE ENERGY INC", "NFX": "NEWFIELD EXPLORATION CO", "NLOK": "NORTONLIFELOCK INC",
+    "NLSN": "NIELSEN HOLDINGS PLC", "PBCT": "PEOPLE'S UNITED FINANCIAL", "PDCO": "PATTERSON COMPANIES",
+    "PEAK": "HEALTHPEAK PROPERTIES", "PKI": "PERKINELMER INC", "PX": "PRAXAIR INC",
+    "PXD": "PIONEER NATURAL RESOURCES", "QRVO": "QORVO, INC.", "RAI": "REYNOLDS AMERICAN INC",
+    "RE": "EVEREST RE GROUP", "RHT": "RED HAT INC", "RTN": "RAYTHEON CO", "SBNY": "SIGNATURE BANK",
+    "SCG": "SCANA CORP", "SEE": "SEALED AIR CORP", "SIVB": "SVB FINANCIAL GROUP",
+    "SNI": "SCRIPPS NETWORKS INTERACTIVE", "SPLS": "STAPLES INC", "SRCL": "STERICYCLE INC",
+    "STJ": "ST JUDE MEDICAL INC", "SWN": "SOUTHWESTERN ENERGY CO", "SYMC": "SYMANTEC CORP",
+    "TGNA": "TEGNA INC", "TIF": "TIFFANY & CO", "TSO": "TESORO CORP", "TSS": "TOTAL SYSTEM SERVICES",
+    "TWTR": "TWITTER, INC.", "TWX": "TIME WARNER INC", "VAR": "VARIAN MEDICAL SYSTEMS",
+    "VIAB": "VIACOM INC", "VIAC": "VIACOMCBS INC", "VSCO": "VICTORIA'S SECRET & CO",
+    "WBA": "WALGREENS BOOTS ALLIANCE", "WCG": "WELLCARE HEALTH PLANS", "WFM": "WHOLE FOODS MARKET",
+    "WLTW": "WILLIS TOWERS WATSON", "WRK": "WESTROCK CO", "WYN": "WYNDHAM WORLDWIDE CORP",
+    "XEC": "CIMAREX ENERGY CO", "XL": "XL GROUP", "XLNX": "XILINX INC", "YHOO": "YAHOO INC",
+}
+
+# tickers vigentes cuyo CIK actual (company_tickers.json) no es el del periodo
+# 2017-2021 (reorganizaciones en holding o reutilización del ticker)
+NAMES.update({
+    "XOM": "EXXON MOBIL CORP", "BLK": "BLACKROCK INC", "APC": "ANADARKO PETROLEUM CORP",
+    "DOW": "DOW CHEMICAL CO", "LB": "L BRANDS, INC.", "STI": "SUNTRUST BANKS INC",
+    "SE": "SPECTRA ENERGY CORP", "Q": "QUINTILES IMS HOLDINGS", "NAVI": "NAVIENT CORP",
+})
+# correcciones manuales verificadas con entityName y años de 10-K de companyfacts
+MANUAL = {"AET": 1122304, "VIAB": 1339947}
+EXTRA = [("WRK", 1636023, "WestRock antigua, hasta 2018")]
+# enlaces (sec_id, CIK) erróneos por reutilización de ticker, revisados con entityName
+EXCLUDE = [(33928, 1108134, "BBT 2017-2019 es BB&T (=Truist, 92230), no Beacon Financial"),
+           (73235, 1699150, "IR 2017-2020 es Ingersoll-Rand plc (=Trane, 1466258), no Ingersoll Rand Inc."),
+           (5888304, 29915, "DOW desde 2019-04 es Dow Inc. (1751788), no Dow Chemical")]
+# reorganizaciones en holding: CIK antiguo (y nuevo si cae dentro de la muestra),
+# verificados con entityName y años de 10-K. Se añaden sin la validación de fechas.
+MANUAL_LINKS = [(33429, 6769, "APA: Apache Corp antes de APA Corp (2021)"),
+                (34899, 701221, "CI: Cigna antigua hasta 2018"), (34899, 1739940, "CI: Cigna nueva desde 2018"),
+                (44733, 108772, "XRX: Xerox Corp antes de Xerox Holdings"),
+                (84824, 1001039, "DIS: TWDC Enterprises 18 (Disney antes de 2019)"),
+                (190018, 1308161, "FOXA: Twenty-First Century Fox"), (190019, 1308161, "FOX: Twenty-First Century Fox"),
+                (1510642, 1649338, "AVGO: Broadcom Ltd hasta 2018"), (1510642, 1730168, "AVGO: Broadcom Inc desde 2018")]

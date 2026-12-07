@@ -1,0 +1,12 @@
+característica,signo,factor,meses,correlación
+BEME,1,HML,54,0.84
+A2ME,1,HML,54,0.9
+E2P,1,HML,54,0.43
+r12_2,1,UMD,48,0.87
+OP,1,RMW,54,0.16
+PROF,1,RMW,54,0.16
+Investment,-1,CMA,54,0.59
+DPI2A,-1,CMA,54,0.3
+LME,-1,SMB,54,0.73
+ST_REV,1,ST_Rev,54,-0.85
+Beta,1,Mkt-RF,54,0.69

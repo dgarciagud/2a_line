@@ -89,3 +89,7 @@ y solo se contrastan si ese cluster sobrevive al MDA. Informe: `variants/sp500/I
   precisión validada de ~99,9 %). Después, cada mes, se asigna la industria FF49 con la que
   más correlaciona el retorno en exceso del mercado de los 60 meses previos (mín. 24),
   agrupada en 12 sectores. Resultado: `data/processed/sectors.parquet`.
+
+## Piloto S&P 500 2017–2021 con datos gratuitos (`pilot/`)
+
+Reconstrucción de las 46 características para los miembros reales del S&P 500 con AlgoSeek (precios, repo ML4T) y SEC EDGAR (fundamentales point-in-time), y test ciego 2018–2021 de los modelos congelados de la variante sp500. Ver `pilot/INFORME_PILOTO.md`. La descarga de EDGAR necesita la variable `EDGAR_IDENTITY` (nombre y email de contacto exigidos por la SEC) en `pilot/.env`, que no se versiona.
