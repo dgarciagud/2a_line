@@ -467,6 +467,13 @@ En el universo completo el momentum es **sobre todo específico de la empresa**:
 
 Al contrario que Asness et al., las versiones relativas al sector no mejoran en general. Puede deberse en parte al error de clasificación, que añade ruido a la versión relativa. La excepción robusta es la **reversión a corto plazo relativa al sector**.
 
+**6. La estrategia aplicada dentro de cada sector** (`src/10_sector_strategies.py`, tablas `f10_estrategia_por_sector.csv`). Se usan las mismas predicciones, sin reentrenar. En cada sector inferido se calcula el IC dentro del sector y una cartera long-short por quintiles dentro del sector (10 pb); un sector cuenta en un mes si tiene al menos 20 acciones.
+
+- **Universo completo, descubrimiento 1977–2003.** Funciona en los 12 sectores: IC 0,08–0,11 con el principal y 0,09–0,14 con LightGBM‑46, todos con t > 5. Mejores Sharpe netos del principal: Other 1,43, BusEq 1,42, Manuf 1,27 y Money 1,11. Los sectores pequeños (Chems, Telcm, Utils, Durbl) tienen el mismo IC pero un Sharpe de 0,3–0,5.
+- **Universo completo, holdout 2004–2016.** El IC sigue siendo significativo en los 12 sectores (0,05–0,08). Tras costes, solo **tecnología (BusEq)** mantiene α claro (principal: Sharpe neto 0,56, α t 2,1; LightGBM‑46: 0,84, t 3,0). Manuf queda en el límite y el resto, entre 0,07 y 0,5.
+- **Top 500, descubrimiento.** Funciona en todos los sectores evaluables salvo Chems (IC del principal 0,04 en BusEq a 0,08 en Money).
+- **Top 500, holdout.** Desaparece en **todos** los sectores: ningún IC es significativo (el mayor t es 1,6, en Manuf) y el Sharpe neto es negativo en casi todos. No hay sector refugio entre las grandes.
+
 **Conclusión sectorial.**
 - Los modelos no ganan por apostar a sectores, sino por elegir acciones dentro de cada sector.
 - Neutralizar por sector mejora el Sharpe del descubrimiento, sobre todo entre las grandes, sin perder IC.
@@ -497,3 +504,4 @@ Al contrario que Asness et al., las versiones relativas al sector no mejoran en 
 - Los tests de integridad, todos superados, están en `results/tables/f7_tests_integridad.csv`.
 - La variante top 500 se ejecuta con `UNIVERSE=sp500` y escribe en `variants/sp500/`.
 - Sectores: `python 09_sectors.py` (infiere los sectores, común a ambos universos) y `UNIVERSE=sp500 python 09_sectors.py`.
+- Estrategia por sector: `python 10_sector_strategies.py` y `UNIVERSE=sp500 python 10_sector_strategies.py`.

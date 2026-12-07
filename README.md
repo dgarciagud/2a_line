@@ -33,6 +33,7 @@ python 06_compare.py         # Comparación con factores conocidos (IC, Sharpe, 
 python 07_tests.py           # Tests de integridad y anti look-ahead
 python 08_catalog.py         # Spanning por cluster y catálogo final de las 46 características
 python 09_sectors.py         # Sectores inferidos (reenlace de ids + comovimiento con FF49) y análisis sectorial
+python 10_sector_strategies.py  # Estrategia aplicada dentro de cada sector (IC y long-short por quintiles)
 ```
 
 `src/common.py` contiene utilidades (Newey-West, BH, DSR, PBO-CSCV, registro de intentos);

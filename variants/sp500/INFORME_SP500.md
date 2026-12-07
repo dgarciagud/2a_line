@@ -203,3 +203,20 @@ Detalle en la sección 8 ter de `INFORME_2A.md`; las tablas están en `results/t
 
   En el holdout no hay señal y la versión neutral es algo peor (Sharpe −0,33 frente a −0,11).
 - El momentum de la industria pesa más entre las grandes: IC de 0,031 frente a 0,041 el de la acción. En el universo completo, 0,022 frente a 0,053.
+
+### Estrategia aplicada dentro de cada sector (`10_sector_strategies.py`)
+
+Quintiles dentro del sector, 10 pb. Durbl, Telcm y Utils no llegan a 20 acciones al mes y Chems solo en 29 meses.
+
+| Sector | Descubrimiento: IC principal (t) | Sharpe neto | Holdout: IC principal (t) | Sharpe neto |
+|---|---|---|---|---|
+| Manuf | 0,074 (8,6) | 1,11 | 0,024 (1,6) | 0,08 |
+| Other | 0,066 (6,7) | 0,89 | 0,022 (1,4) | −0,15 |
+| Hlth | 0,068 (5,3) | 0,82 | −0,009 (−0,6) | −0,57 |
+| Money | 0,084 (2,8) | 0,82 | −0,002 (−0,1) | −0,01 |
+| Shops | 0,058 (6,8) | 0,73 | 0,011 (0,8) | −0,16 |
+| NoDur | 0,049 (5,3) | 0,66 | 0,003 (0,2) | −0,30 |
+| Enrgy | 0,056 (5,0) | 0,55 | −0,005 (−0,3) | −0,49 |
+| BusEq | 0,039 (4,0) | 0,40 | −0,007 (−0,5) | −0,24 |
+
+La pérdida de señal después de 2003 afecta a todos los sectores por igual: no es un problema de composición sectorial. LightGBM‑46 da el mismo patrón (tabla `f10_estrategia_por_sector.csv`). El piloto 2018–2021 con datos de EDGAR repite el análisis en `pilot/INFORME_PILOTO.md`, sección 5 ter.

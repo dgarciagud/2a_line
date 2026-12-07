@@ -192,6 +192,47 @@ IC por año del principal, único → anual:
 
 Tablas: `results/p7_walkforward_vs_unico.csv`, `p7_ic_por_anio.csv`, `p7_tamano_entrenamiento.csv`.
 
+### 5 ter. Resultados por sector (2018–2021)
+
+`p8_sectors.py`. Sector: código SIC de la empresa en EDGAR (API `submissions`), agrupado en los 12 sectores de Fama‑French. Es el SIC actual, no el de cada fecha, pero las grandes empresas rara vez cambian de sector. Composición media del S&P 500: Money 20 %, BusEq 16 %, Other 14 %, Shops 9 %, Manuf 8 %, Hlth 8 %, NoDur 7 %, Utils 6 %, Enrgy 4 %, Chems 4 %, Telcm 2 %, Durbl 2 %.
+
+En cada sector la estrategia se aplica por separado: IC de Spearman dentro del sector y long-short por quintiles dentro del sector (10 pb). Durbl y Telcm no llegan a 15 acciones al mes. Se evalúan las predicciones con entrenamiento único (test ciego) y con reentrenamiento anual (5 bis).
+
+| Sector | Acciones/mes | Principal: IC (t), único / anual | LightGBM‑46: IC (t), único / anual | OLS‑46: IC (t), único / anual | OLS‑46: Sharpe neto, único / anual |
+|---|---|---|---|---|---|
+| **BusEq** | 79 | 0,004 (0,2) / 0,017 (0,7) | 0,015 (0,7) / 0,031 (1,7) | **0,046 (2,9) / 0,048 (2,8)** | **1,56 / 1,59** |
+| Hlth | 42 | 0,003 (0,1) / 0,017 (0,7) | **0,052 (3,1) / 0,046 (2,0)** | 0,019 (1,0) / 0,026 (1,0) | 0,57 / 0,35 |
+| Other | 68 | 0,030 (1,2) / 0,043 (1,6) | 0,030 (1,3) / 0,044 (2,1) | 0,012 (0,6) / 0,031 (1,3) | −0,39 / 0,06 |
+| NoDur | 33 | 0,002 (0,1) / 0,023 (0,6) | −0,034 (−1,2) / 0,008 (0,2) | 0,047 (1,7) / 0,051 (1,6) | 0,52 / 0,32 |
+| Manuf | 42 | 0,003 (0,1) / −0,003 (−0,1) | 0,028 (0,9) / 0,027 (0,8) | 0,025 (0,9) / 0,013 (0,4) | 0,13 / 0,36 |
+| Shops | 45 | 0,011 (0,4) / 0,034 (1,3) | 0,007 (0,3) / 0,011 (0,4) | −0,021 (−0,8) / −0,023 (−0,7) | −0,59 / −1,01 |
+| Money | 100 | −0,004 (−0,1) / 0,027 (0,8) | 0,018 (0,7) / −0,003 (−0,1) | −0,014 (−0,3) / −0,018 (−0,5) | −0,27 / −0,45 |
+| Utils | 30 | −0,026 (−1,2) / −0,009 (−0,4) | −0,012 (−0,4) / −0,015 (−0,5) | −0,021 (−0,6) / −0,022 (−0,8) | −0,92 / −0,38 |
+| Enrgy | 21 | −0,009 (−0,3) / −0,001 (0,0) | −0,052 (−1,5) / −0,026 (−1,0) | 0,016 (0,4) / 0,000 (0,0) | 0,35 / −0,18 |
+| Chems | 20 | 0,012 (0,3) / −0,005 (−0,1) | 0,002 (0,0) / −0,007 (−0,2) | −0,017 (−0,7) / −0,044 (−1,3) | −0,48 / −0,07 |
+
+**Lectura.**
+- **El modelo principal no es significativo en ningún sector**, con ninguna de las dos versiones (el mayor t es 1,6).
+- **Tecnología (BusEq) con OLS‑46** es el único caso que se repite con las dos versiones: IC ≈ 0,047 (t ≈ 2,8–2,9), Sharpe neto ≈ 1,6 y α frente a FF5+UMD de 0,9–1,0 %/mes (t 2,9–3,3).
+- **Salud con LightGBM‑46** destaca con entrenamiento único (t 3,1), pero baja a t 2,0 con reentrenamiento anual.
+- Utilities, energía, química y financieras tienen IC ≈ 0 o negativo.
+- **Búsqueda múltiple.** Son 10 sectores × 3 modelos × 2 versiones, es decir, 60 contrastes: solo por azar cabe esperar unos 3 con |t| > 2, que es lo que aparece. Con Bonferroni para 30 contrastes el umbral es t ≈ 3,1 y el caso BusEq queda en el límite. En el universo completo, tecnología fue también el sector más robusto del holdout 2004–2016, pero en el top 500 de ese holdout su IC era −0,007. Es una hipótesis para contrastar con datos de 2022 en adelante, no un resultado.
+
+**Cartera global.**
+
+| Modelo (predicciones) | Asignación sectorial %/mes (t) | Selección dentro del sector %/mes (t) | Sharpe neto: sin neutralizar → neutral por sector |
+|---|---|---|---|
+| Principal, entrenamiento único | 0,21 (1,0) | −0,20 (−0,4) | −0,14 → −0,16 |
+| Principal, reentreno anual | 0,33 (1,8) | 0,20 (0,4) | 0,26 → 0,10 |
+| LightGBM‑46, reentreno anual | 0,09 (0,3) | 0,21 (0,6) | 0,10 → −0,28 |
+| OLS‑46, entrenamiento único | 0,24 (1,2) | 0,28 (1,1) | 0,48 → 0,11 |
+
+- Ni la asignación sectorial ni la selección dentro del sector son significativas.
+- En el descubrimiento la selección dentro del sector lo explicaba todo. Aquí ha desaparecido, y el poco rendimiento que queda viene en parte de inclinaciones sectoriales.
+- Por eso **neutralizar por sector empeora el Sharpe** en todos los casos del piloto, al revés que en el descubrimiento (por ejemplo, de 0,95 a 1,55 en el top 500).
+
+Tablas: `results/p8_estrategia_por_sector.csv` y `results/p8_cartera_global_sectores.csv`.
+
 ## 6. Conclusiones
 
 1. **Viabilidad de datos.** Con datos gratuitos (AlgoSeek para precios y EDGAR para fundamentales) se reconstruyen 45 de las 46 características. Además se hace de forma **más limpia que CPZ en lo contable**: point-in-time, con la fecha real de presentación. El coste está en el enlace ticker → CIK, que necesita revisión manual en ~5 % de los valores (reutilización de tickers, holdings).
@@ -228,6 +269,7 @@ pilot/src/p4_characteristics.py  # las 46 características, rango mensual, imput
 pilot/src/p5_blind_test.py       # modelos congelados (sp500) y test ciego 2018-2021
 pilot/src/p6_validation.py       # validación frente a factores publicados
 pilot/src/p7_walkforward.py      # robustez: reentrenamiento anual con datos del piloto
+pilot/src/p8_sectors.py          # resultados por sector (SIC de EDGAR -> FF12)
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.

@@ -74,6 +74,7 @@ def main():
         T[f"pred_{key}"] = p
         print("hecho:", lab, flush=True)
 
+    T.to_parquet(PROC / "preds_piloto_anual.parquet", index=False)
     # comparación con el test ciego (entrenamiento único 2007-2016)
     B = pd.read_parquet(PROC / "preds_piloto.parquet")
     B = B[B.rdate >= "2018-01-01"].set_index(["rdate", "permno"])
