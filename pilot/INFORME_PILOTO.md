@@ -125,7 +125,7 @@ Valor, momento, inversión, tamaño, reversión y beta se replican bien. La rent
 - Entrenamiento: panel CPZ de la variante sp500, última ventana de 10 años (meses de retorno 2007–2016, purga de 1 mes).
 - Especificaciones, clusters, signos e hiperparámetros: los congelados en el descubrimiento sp500.
 - Puerta EBM: la de la variante (sí para 46 características, no para compuestos).
-- Modelos entrenados una sola vez y aplicados sin reajuste a las características del piloto. **No hay reentrenamiento anual**, a diferencia del holdout 2004–2016 (walk-forward con ventana de 10 años hasta el año anterior): CPZ termina en 2016, así que el modelo que predice 2021 usa datos hasta 2016. Esto pone al piloto en ligera desventaja frente al holdout. No parece decisivo (el IC de 2018 no es mejor que el de 2021, y el holdout, que sí reentrenaba, da lo mismo), pero no está contrastado. La comprobación pendiente es un walk-forward anual que añada los datos del propio piloto al entrenamiento.
+- Modelos entrenados una sola vez y aplicados sin reajuste a las características del piloto. **No hay reentrenamiento anual**, a diferencia del holdout 2004–2016 (walk-forward con ventana de 10 años hasta el año anterior): CPZ termina en 2016, así que el modelo que predice 2021 usa datos hasta 2016. Esto pone al piloto en ligera desventaja frente al holdout. No parece decisivo (el IC de 2018 no es mejor que el de 2021, y el holdout, que sí reentrenaba, da lo mismo), pero no está contrastado. Se contrasta en la sección 5 bis con un walk-forward anual que añade los datos del propio piloto: la conclusión no cambia.
 - Cartera: deciles equiponderados, long-short, 10 pb por unidad de turnover.
 - 2017 se informa aparte porque r12_2, r12_7 y Rel2High aún no tienen sus 12 meses de historia.
 
@@ -156,6 +156,41 @@ Valor, momento, inversión, tamaño, reversión y beta se replican bien. La rent
 - **2017 (ventanas incompletas)** sale mejor (IC 0,03–0,07). Son solo 11 meses y con características incompletas: no cambia la conclusión.
 
 **Prueba solo con características de mercado** (`p5_test_ciego_solo_mercado.csv`, las contables imputadas a 0): da prácticamente lo mismo. Añadir las fundamentales de EDGAR no rescata la señal.
+
+### 5 bis. Robustez: reentrenamiento anual con los datos del piloto
+
+`p7_walkforward.py` repite el protocolo del holdout 2004–2016:
+- para predecir el año Y se reentrena con los meses de retorno de [Y−10, Y−1], con purga de 1 mes y los hiperparámetros congelados;
+- las filas hasta 2016 son de CPZ sp500 y las de 2017 en adelante, del piloto;
+- para 2021, 4 de los 10 años de entrenamiento son del piloto.
+
+| Modelo | IC entrenamiento único (t) | IC reentreno anual (t) | Sharpe neto único → anual | α anual %/mes (t) |
+|---|---|---|---|---|
+| OLS agrupada (compuestos), principal | 0,011 (0,7) | 0,028 (1,2) | −0,14 → 0,26 | −0,16 (−0,4) |
+| FM‑Lewellen (compuestos) | 0,013 (0,8) | 0,030 (1,2) | 0,13 → 0,18 | −0,20 (−0,4) |
+| LightGBM (compuestos) | 0,014 (1,2) | 0,020 (1,0) | −0,04 → −0,06 | −0,31 (−0,8) |
+| OLS agrupada (46) | 0,019 (1,4) | 0,022 (1,2) | 0,48 → 0,16 | −0,26 (−0,4) |
+| Ridge (46) | 0,016 (1,1) | 0,024 (1,2) | −0,02 → 0,20 | −0,08 (−0,1) |
+| LightGBM (46) | 0,019 (1,4) | 0,026 (1,3) | −0,17 → 0,09 | −0,10 (−0,2) |
+| EBM (46) | 0,017 (1,2) | 0,025 (1,2) | −0,16 → 0,16 | 0,13 (0,3) |
+
+IC por año del principal, único → anual:
+
+| Año | Único | Anual |
+|---|---|---|
+| 2018 | 0,023 | 0,029 |
+| 2019 | 0,011 | 0,071 |
+| 2020 | 0,013 | 0,023 |
+| 2021 | −0,004 | −0,013 |
+
+**Lectura.**
+- Reentrenar cada año sube el IC medio en todos los modelos (+0,003 a +0,017). La mejora se concentra en **2019**: IC ≈ 0,07 en todos los modelos, el primer año con dos años del piloto en el entrenamiento.
+- En 2021 el IC vuelve a ser ≈ 0 o negativo.
+- **Nada es significativo** (t ≤ 1,3). El Sharpe neto está entre −0,06 y 0,26 y ningún α es distinto de 0.
+- La conclusión no cambia: la falta de reentrenamiento penalizaba algo al test ciego, pero no explica la ausencia de señal.
+- **Cautela con 2019.** Parte de la mejora puede venir de que el modelo aprende particularidades de la construcción del piloto (imputaciones, definiciones XBRL) y no de una prima económica.
+
+Tablas: `results/p7_walkforward_vs_unico.csv`, `p7_ic_por_anio.csv`, `p7_tamano_entrenamiento.csv`.
 
 ## 6. Conclusiones
 
@@ -192,6 +227,7 @@ pilot/src/p3_fundamentals.py     # registros anuales point-in-time y acciones en
 pilot/src/p4_characteristics.py  # las 46 características, rango mensual, imputación
 pilot/src/p5_blind_test.py       # modelos congelados (sp500) y test ciego 2018-2021
 pilot/src/p6_validation.py       # validación frente a factores publicados
+pilot/src/p7_walkforward.py      # robustez: reentrenamiento anual con datos del piloto
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.
