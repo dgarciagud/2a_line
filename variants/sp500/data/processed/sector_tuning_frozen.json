@@ -1,0 +1,76 @@
+{
+ "A_ridge_c": 0.1,
+ "A_lgbm": {
+  "c": 0.1,
+  "num_leaves": 31,
+  "mcs_com\u00fan": 1000,
+  "n_est": {
+   "NoDur": 60,
+   "Hlth": 60,
+   "BusEq": 60,
+   "Manuf": 60,
+   "Other": 60,
+   "Shops": 60,
+   "Enrgy": 60
+  }
+ },
+ "B_ridge": {
+  "Manuf": 1000.0,
+  "NoDur": 100.0,
+  "Other": 100.0,
+  "Shops": 100.0,
+  "Enrgy": 100000.0,
+  "Hlth": 0.01,
+  "BusEq": 100000.0,
+  "Money": 100.0,
+  "Chems": 1000.0
+ },
+ "B_lgbm": {
+  "Manuf": {
+   "num_leaves": 31,
+   "min_child_samples": 200,
+   "n_est": 63
+  },
+  "NoDur": {
+   "num_leaves": 7,
+   "min_child_samples": 1000,
+   "n_est": 60
+  },
+  "Other": {
+   "num_leaves": 7,
+   "min_child_samples": 1000,
+   "n_est": 62
+  },
+  "Shops": {
+   "num_leaves": 31,
+   "min_child_samples": 200,
+   "n_est": 60
+  },
+  "Enrgy": {
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "n_est": 60
+  },
+  "Hlth": {
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "n_est": 60
+  },
+  "BusEq": {
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "n_est": 60
+  },
+  "Money": {
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "n_est": 64
+  },
+  "Chems": {
+   "num_leaves": 7,
+   "min_child_samples": 200,
+   "n_est": 60
+  }
+ },
+ "a_pool": 1000.0
+}

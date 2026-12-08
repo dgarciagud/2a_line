@@ -474,11 +474,57 @@ Al contrario que Asness et al., las versiones relativas al sector no mejoran en 
 - **Top 500, descubrimiento.** Funciona en todos los sectores evaluables salvo Chems (IC del principal 0,04 en BusEq a 0,08 en Money).
 - **Top 500, holdout.** Desaparece en **todos** los sectores: ningún IC es significativo (el mayor t es 1,6, en Manuf) y el Sharpe neto es negativo en casi todos. No hay sector refugio entre las grandes.
 
+**7. Modelos entrenados por sector** (`src/11_sector_training.py`, tablas `f11_*`). Para cada sector inferido se repite el walk-forward anual (10 años, purga de 1 mes, hiperparámetros congelados) usando solo las filas de ese sector en cada mes. Se compara con el modelo común sobre las mismas filas: IC dentro del sector y cartera neutral por sector (deciles, 10 pb).
+
+| Universo y periodo | Modelo | IC común → por sector | ΔIC (t) | Sharpe neto común → por sector |
+|---|---|---|---|---|
+| Completo 77–03 | Principal (OLS compuestos) | 0,096 → 0,093 | −0,003 (−3,8) | 1,93 → 1,89 |
+| Completo 77–03 | Ridge‑46 | 0,097 → 0,089 | −0,007 (−4,2) | 1,46 → 1,70 |
+| Completo 77–03 | LightGBM‑46 | 0,108 → 0,093 | −0,015 (−10,9) | 2,64 → 1,40 |
+| Completo 04–16 | Principal | 0,059 → 0,058 | −0,001 (−1,2) | 0,63 → 0,46 |
+| Completo 04–16 | Ridge‑46 | 0,059 → 0,051 | −0,007 (−4,6) | 0,39 → 0,32 |
+| Completo 04–16 | LightGBM‑46 | 0,072 → 0,060 | −0,011 (−7,5) | 0,97 → 0,42 |
+| Top 500 77–03 | Principal | 0,061 → 0,056 | −0,005 (−2,9) | 1,53 → 1,33 |
+| Top 500 77–03 | LightGBM‑46 | 0,069 → 0,057 | −0,012 (−2,7) | 1,73 → 1,31 |
+| Top 500 04–16 | Principal | 0,009 → 0,006 | −0,004 (−1,0) | −0,32 → −0,46 |
+| Top 500 04–16 | LightGBM‑46 | 0,008 → −0,005 | −0,013 (−2,0) | −0,41 → −0,60 |
+
+- **Entrenar por sector empeora en todos los casos.** En el universo completo, de 72 combinaciones de sector × modelo × periodo, 36 empeoran con t < −2 y solo 1 mejora con t > 2 (Enrgy, principal, holdout).
+- Tampoco ayuda en los sectores con contabilidad distinta: en financieras (Money) y utilities el ΔIC es negativo o nulo.
+- **Cuanto más flexible el modelo, más pierde.** LightGBM pierde entre 0,011 y 0,015 de IC, porque cada sector tiene menos datos y los patrones se comparten entre sectores. La única excepción es el Sharpe del Ridge‑46 en el descubrimiento del universo completo (1,46 → 1,70), mientras su IC empeora.
+- Los hiperparámetros son los del modelo común. Con menos filas el ridge encoge relativamente más y LightGBM (mínimo de 1.000 o 2.000 observaciones por hoja) apenas puede ramificar en los sectores pequeños; reajustarlos por sector sería otra prueba, con más riesgo de sobreajuste.
+
+**8. Modelos por sector con hiperparámetros adaptados** (`src/12_sector_tuning.py`, tabla `f12_sector_hiperparametros.csv`). El punto 7 usaba los hiperparámetros del modelo común, que no son adecuados para muestras más pequeñas. Se prueban tres variantes. Toda elección se hace en la validación interna de los años de descubrimiento y se congela (valor modal) para el holdout:
+- **A. Factor de escala compartido**, elegido en una rejilla de 5 valores: α_s = c·(n_s/n)·α_común en ridge y min_child_samples_s = c·(n_s/n)·valor común en LightGBM. El número de árboles se fija por *early stopping*. Es un único c por año para todos los sectores.
+- **B. Rejilla completa por sector**: α ∈ {10⁻², …, 10⁵}; LightGBM con num_leaves {7, 31} × min_child_samples {50, 200, 1000}.
+- **C. Encogimiento hacia el modelo común por Bayes empírico**, sin rejilla, para la OLS de compuestos y el ridge‑46. Cada año, λ_s = σ²_s/τ², con τ² (dispersión real de los coeficientes entre sectores) estimada por momentos.
+
+En el universo completo LightGBM no se ha ejecutado con A y B: 16 configuraciones por sector con *early stopping* suponían más de 40 minutos por año (más de un día en total).
+
+| Universo, periodo | Modelo | Común | Por sector, hiperp. comunes | A | B | C (Bayes empírico) |
+|---|---|---|---|---|---|---|
+| Completo 77–03 | Principal (OLS compuestos) | 0,096 | −0,003 (−3,8) | — | — | **−0,000 (−0,8)** |
+| Completo 77–03 | Ridge‑46 | 0,097 | −0,007 (−4,1) | −0,007 (−4,2) | −0,007 (−5,2) | −0,004 (−2,2) |
+| Completo 04–16 | Principal | 0,059 | −0,001 (−1,2) | — | — | **0,000 (0,1)** |
+| Completo 04–16 | Ridge‑46 | 0,059 | −0,007 (−4,6) | −0,007 (−4,6) | −0,004 (−3,1) | −0,004 (−3,1) |
+| Top 500 77–03 | Principal | 0,061 | −0,006 (−3,3) | — | — | **−0,001 (−0,5)** |
+| Top 500 77–03 | Ridge‑46 | 0,057 | −0,007 (−2,2) | −0,005 (−1,3) | −0,007 (−1,8) | −0,003 (−0,9) |
+| Top 500 77–03 | LightGBM‑46 | 0,070 | −0,012 (−2,9) | −0,019 (−5,5) | −0,013 (−3,7) | — |
+| Top 500 04–16 | Principal | 0,008 | −0,003 (−0,7) | — | — | −0,001 (−1,5) |
+| Top 500 04–16 | LightGBM‑46 | 0,007 | −0,012 (−1,9) | −0,003 (−0,5) | −0,007 (−1,2) | — |
+
+La columna "Común" da el IC dentro del sector del modelo común; las demás, ΔIC frente a él (t).
+
+- **Adaptar los hiperparámetros no rescata los modelos por sector.** A y B siguen por debajo del modelo común en todos los casos, a menudo de forma significativa. LightGBM es el que más pierde.
+- **Bayes empírico es la mejor de las variantes por sector, pero no supera al modelo común.** En los compuestos estima casi ninguna dispersión real entre sectores (τ² ≈ 10⁻⁴) y vuelve prácticamente al modelo común: ΔIC ≈ 0. En el ridge‑46 la dispersión estimada es mayor y encoge menos. Esa dispersión probablemente está sobreestimada, porque la varianza de muestreo supone errores independientes dentro del mes. Aun así sigue algo por debajo del común.
+- **Conclusión.** Los patrones que predicen el retorno son en gran parte comunes a todos los sectores: cuando el procedimiento puede elegir cuánto separar cada sector, decide no separarlos. Las variantes se han registrado como intentos (fase "post-holdout") y son análisis descriptivo.
+
 **Conclusión sectorial.**
 - Los modelos no ganan por apostar a sectores, sino por elegir acciones dentro de cada sector.
 - Neutralizar por sector mejora el Sharpe del descubrimiento, sobre todo entre las grandes, sin perder IC.
 - El momentum industrial no explica el alfa.
 - La reversión funciona mejor medida respecto al sector.
+- Entrenar un modelo por sector empeora frente al modelo común, también con hiperparámetros adaptados (rejilla compartida, rejilla por sector) o con encogimiento por Bayes empírico, que vuelve casi al modelo común: los patrones se comparten entre sectores.
 - Ninguno de estos resultados cambia las conclusiones del holdout.
 
 ## 9. Limitaciones, incidencias y declaraciones
@@ -505,3 +551,5 @@ Al contrario que Asness et al., las versiones relativas al sector no mejoran en 
 - La variante top 500 se ejecuta con `UNIVERSE=sp500` y escribe en `variants/sp500/`.
 - Sectores: `python 09_sectors.py` (infiere los sectores, común a ambos universos) y `UNIVERSE=sp500 python 09_sectors.py`.
 - Estrategia por sector: `python 10_sector_strategies.py` y `UNIVERSE=sp500 python 10_sector_strategies.py`.
+- Modelos entrenados por sector: `python 11_sector_training.py` y `UNIVERSE=sp500 python 11_sector_training.py`.
+- Hiperparámetros adaptados por sector: `UNIVERSE=sp500 python 12_sector_tuning.py` (completo) y `SKIP_LGBM=1 python 12_sector_tuning.py` (universo completo, solo variantes lineales).

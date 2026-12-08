@@ -1,0 +1,3365 @@
+{
+"A_ridge": {
+"1977": 0.1,
+"1978": 1.0,
+"1979": 0.3,
+"1980": 0.1,
+"1981": 1.0,
+"1982": 1.0,
+"1983": 3.0,
+"1984": 10.0,
+"1985": 1.0,
+"1986": 10.0,
+"1987": 10.0,
+"1988": 3.0,
+"1989": 3.0,
+"1990": 3.0,
+"1991": 10.0,
+"1992": 0.3,
+"1993": 3.0,
+"1994": 0.3,
+"1995": 0.1,
+"1996": 0.1,
+"1997": 0.1,
+"1998": 10.0,
+"1999": 10.0,
+"2000": 0.3,
+"2001": 0.3,
+"2002": 0.1,
+"2003": 1.0
+},
+"B_ridge": {
+"Manuf": {
+"1977": 0.1,
+"1978": 0.01,
+"1979": 10.0,
+"1980": 10.0,
+"1981": 100.0,
+"1982": 100.0,
+"1983": 1000.0,
+"1984": 1000.0,
+"1985": 1000.0,
+"1986": 1000.0,
+"1987": 1000.0,
+"1988": 100.0,
+"1989": 100.0,
+"1990": 1000.0,
+"1991": 100000.0,
+"1992": 100000.0,
+"1993": 1000.0,
+"1994": 1.0,
+"1995": 100.0,
+"1996": 1000.0,
+"1997": 100000.0,
+"1998": 10000.0,
+"1999": 10000.0,
+"2000": 1.0,
+"2001": 10000.0,
+"2002": 1000.0,
+"2003": 1000.0
+},
+"NoDur": {
+"1977": 0.01,
+"1978": 100.0,
+"1979": 100.0,
+"1980": 100.0,
+"1981": 1.0,
+"1982": 10.0,
+"1983": 1000.0,
+"1984": 1000.0,
+"1985": 1000.0,
+"1986": 1000.0,
+"1987": 100.0,
+"1988": 0.01,
+"1989": 10000.0,
+"1990": 100.0,
+"1991": 0.01,
+"1992": 0.1,
+"1993": 10000.0,
+"1994": 0.1,
+"1995": 0.01,
+"1996": 0.1,
+"1997": 1000.0,
+"1998": 10.0,
+"1999": 100.0,
+"2000": 100.0,
+"2001": 10.0,
+"2002": 0.01,
+"2003": 100.0
+},
+"Other": {
+"1977": 0.01,
+"1978": 100.0,
+"1979": 1.0,
+"1980": 10.0,
+"1981": 1000.0,
+"1982": 1000.0,
+"1983": 100000.0,
+"1984": 1000.0,
+"1985": 1.0,
+"1986": 100.0,
+"1987": 100.0,
+"1988": 100.0,
+"1989": 100.0,
+"1990": 0.01,
+"1991": 100000.0,
+"1992": 100000.0,
+"1993": 10000.0,
+"1994": 100.0,
+"1995": 100.0,
+"1996": 100.0,
+"1997": 10.0,
+"1998": 10.0,
+"1999": 1000.0,
+"2000": 100.0,
+"2001": 1.0,
+"2002": 10.0,
+"2003": 100.0
+},
+"Shops": {
+"1978": 1000.0,
+"1979": 100.0,
+"1980": 100.0,
+"1981": 100.0,
+"1982": 0.01,
+"1983": 1000.0,
+"1984": 0.01,
+"1985": 0.01,
+"1986": 1000.0,
+"1987": 1.0,
+"1988": 100.0,
+"1989": 10.0,
+"1990": 100.0,
+"1991": 100.0,
+"1992": 0.01,
+"1993": 0.01,
+"1994": 0.1,
+"1995": 0.01,
+"1996": 1.0,
+"1997": 10000.0,
+"1998": 100000.0,
+"1999": 10000.0,
+"2000": 10.0,
+"2001": 100.0,
+"2002": 100.0,
+"2003": 100.0
+},
+"Enrgy": {
+"1978": 10000.0,
+"1979": 1000.0,
+"1980": 0.1,
+"1981": 10.0,
+"1982": 100000.0,
+"1983": 0.01,
+"1984": 100.0,
+"1985": 100000.0,
+"1986": 100000.0,
+"1987": 100000.0,
+"1988": 100000.0,
+"1989": 1.0,
+"1990": 100.0,
+"1991": 100.0,
+"1992": 10.0,
+"1993": 10.0,
+"1994": 100.0,
+"1995": 1000.0,
+"1996": 100000.0,
+"1997": 0.01,
+"1998": 1000.0,
+"1999": 100000.0,
+"2000": 100.0,
+"2001": 10.0,
+"2002": 0.1,
+"2003": 1.0
+},
+"Hlth": {
+"1978": 0.01,
+"1979": 0.01,
+"1980": 0.1,
+"1981": 0.01,
+"1982": 1000.0,
+"1983": 0.1,
+"1984": 0.1,
+"1985": 0.01,
+"1986": 10.0,
+"1987": 100.0,
+"1988": 100.0,
+"1989": 100.0,
+"1990": 100.0,
+"1991": 100.0,
+"1992": 10000.0,
+"1993": 1000.0,
+"1994": 0.01,
+"1995": 10000.0,
+"1996": 0.01,
+"1997": 0.01,
+"1998": 100000.0,
+"1999": 100000.0,
+"2000": 100000.0,
+"2001": 100.0,
+"2002": 100.0,
+"2003": 0.1
+},
+"BusEq": {
+"1978": 10.0,
+"1979": 10000.0,
+"1980": 100.0,
+"1981": 1.0,
+"1982": 0.01,
+"1983": 1000.0,
+"1984": 10000.0,
+"1985": 100000.0,
+"1986": 1000.0,
+"1987": 100000.0,
+"1988": 100000.0,
+"1989": 100000.0,
+"1990": 100000.0,
+"1991": 1.0,
+"1992": 1000.0,
+"1993": 1000.0,
+"1994": 100.0,
+"1995": 0.1,
+"1996": 0.01,
+"1997": 10.0,
+"1998": 100000.0,
+"1999": 100000.0,
+"2000": 0.1,
+"2001": 0.01,
+"2002": 0.01,
+"2003": 100000.0
+},
+"Money": {
+"1979": 100.0,
+"1980": 100.0,
+"1981": 1.0,
+"1982": 1.0,
+"1983": 10.0,
+"1984": 0.01,
+"1985": 0.01,
+"1986": 10.0,
+"1987": 100.0
+},
+"Chems": {
+"1997": 1000.0
+}
+},
+"A_lgbm": {
+"1977": {
+"c": 0.1,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60
+}
+},
+"1978": {
+"c": 0.3,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 148,
+"Other": 60,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60,
+"BusEq": 98
+}
+},
+"1979": {
+"c": 1.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 78,
+"NoDur": 60,
+"Other": 106,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60,
+"BusEq": 60,
+"Money": 60
+}
+},
+"1980": {
+"c": 1.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 164,
+"NoDur": 61,
+"Other": 64,
+"Enrgy": 60,
+"Shops": 66,
+"Hlth": 122,
+"BusEq": 60,
+"Money": 60
+}
+},
+"1981": {
+"c": 0.3,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 92,
+"Enrgy": 60,
+"Shops": 110,
+"BusEq": 60,
+"Hlth": 80,
+"Money": 60
+}
+},
+"1982": {
+"c": 1.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 67,
+"NoDur": 153,
+"Other": 112,
+"Enrgy": 86,
+"Shops": 60,
+"BusEq": 60,
+"Hlth": 60,
+"Money": 61
+}
+},
+"1983": {
+"c": 1.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 96,
+"NoDur": 60,
+"Other": 76,
+"Enrgy": 60,
+"Shops": 60,
+"BusEq": 60,
+"Hlth": 60,
+"Money": 60
+}
+},
+"1984": {
+"c": 0.1,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 138,
+"NoDur": 60,
+"Other": 69,
+"Enrgy": 85,
+"Shops": 133,
+"BusEq": 60,
+"Hlth": 60,
+"Money": 60
+}
+},
+"1985": {
+"c": 3.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 250,
+"NoDur": 136,
+"Other": 278,
+"Enrgy": 60,
+"Shops": 60,
+"BusEq": 279,
+"Hlth": 332,
+"Money": 298
+}
+},
+"1986": {
+"c": 3.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 205,
+"NoDur": 196,
+"Other": 92,
+"Enrgy": 60,
+"Shops": 60,
+"BusEq": 88,
+"Hlth": 214,
+"Money": 188
+}
+},
+"1987": {
+"c": 10.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 286,
+"NoDur": 250,
+"Other": 316,
+"Enrgy": 60,
+"Shops": 133,
+"BusEq": 601,
+"Hlth": 60,
+"Money": 118
+}
+},
+"1988": {
+"c": 1.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 81,
+"Enrgy": 60,
+"Shops": 94,
+"BusEq": 60,
+"Hlth": 85
+}
+},
+"1989": {
+"c": 0.1,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Enrgy": 235,
+"Shops": 60,
+"BusEq": 60,
+"Hlth": 60
+}
+},
+"1990": {
+"c": 3.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 123,
+"NoDur": 156,
+"Other": 60,
+"Enrgy": 206,
+"Shops": 60,
+"BusEq": 60,
+"Hlth": 94
+}
+},
+"1991": {
+"c": 3.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Enrgy": 60,
+"Shops": 81,
+"BusEq": 60,
+"Hlth": 60
+}
+},
+"1992": {
+"c": 0.1,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Enrgy": 60,
+"Shops": 60,
+"BusEq": 60,
+"Hlth": 60
+}
+},
+"1993": {
+"c": 1.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Shops": 60,
+"BusEq": 60,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"1994": {
+"c": 0.1,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Shops": 60,
+"BusEq": 60,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"1995": {
+"c": 1.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"Shops": 60,
+"BusEq": 60,
+"Enrgy": 60,
+"Hlth": 76
+}
+},
+"1996": {
+"c": 0.1,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 110,
+"Other": 210,
+"NoDur": 194,
+"BusEq": 60,
+"Shops": 70,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"1997": {
+"c": 1.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 92,
+"Other": 67,
+"NoDur": 60,
+"BusEq": 60,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60,
+"Chems": 60
+}
+},
+"1998": {
+"c": 3.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 156,
+"Other": 60,
+"NoDur": 92,
+"BusEq": 60,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"1999": {
+"c": 0.1,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 133,
+"Other": 146,
+"NoDur": 218,
+"BusEq": 60,
+"Shops": 60,
+"Enrgy": 64,
+"Hlth": 60
+}
+},
+"2000": {
+"c": 1.0,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 60,
+"Other": 60,
+"NoDur": 98,
+"BusEq": 60,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"2001": {
+"c": 3.0,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"Other": 60,
+"NoDur": 60,
+"BusEq": 60,
+"Shops": 60,
+"Enrgy": 60,
+"Hlth": 60
+}
+},
+"2002": {
+"c": 0.1,
+"num_leaves": 31,
+"mcs_com\u00fan": 1000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 60,
+"Other": 60,
+"BusEq": 60,
+"Enrgy": 60,
+"Shops": 60,
+"Hlth": 60
+}
+},
+"2003": {
+"c": 0.3,
+"num_leaves": 7,
+"mcs_com\u00fan": 2000,
+"n_est": {
+"Manuf": 60,
+"NoDur": 109,
+"BusEq": 76,
+"Other": 93,
+"Enrgy": 60,
+"Shops": 60,
+"Hlth": 60
+}
+}
+},
+"B_lgbm": {
+"Manuf": {
+"1977": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 80
+},
+"1978": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1979": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 176
+},
+"1980": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 88
+},
+"1981": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1982": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 120
+},
+"1983": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 91
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 190
+},
+"1986": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 163
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 103
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1989": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 76
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 72
+},
+"1991": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 63
+},
+"1995": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1996": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 110
+},
+"1997": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1998": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 111
+},
+"1999": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 73
+},
+"2000": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+}
+},
+"NoDur": {
+"1977": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 111
+},
+"1979": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1980": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1982": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 78
+},
+"1983": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 118
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 67
+},
+"1987": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 138
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1989": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 78
+},
+"1991": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1996": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 126
+},
+"1997": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 248
+},
+"1998": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 276
+},
+"1999": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 586
+},
+"2000": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 92
+}
+},
+"Other": {
+"1977": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1979": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 118
+},
+"1980": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 86
+},
+"1982": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 111
+},
+"1983": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 105
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 69
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 234
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 278
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 109
+},
+"1989": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 62
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1991": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 79
+},
+"1994": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 106
+},
+"1996": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 256
+},
+"1997": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 174
+},
+"1998": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1999": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 202
+},
+"2000": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+}
+},
+"Shops": {
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1979": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1980": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 111
+},
+"1981": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 192
+},
+"1982": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1983": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 381
+},
+"1985": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 109
+},
+"1988": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 160
+},
+"1989": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 505
+},
+"1990": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1991": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1996": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1997": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 66
+},
+"1998": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1999": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2000": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 99
+},
+"2001": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 81
+}
+},
+"Enrgy": {
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 76
+},
+"1979": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1980": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 69
+},
+"1982": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 70
+},
+"1983": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 90
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1989": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 310
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 206
+},
+"1991": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1996": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1997": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 98
+},
+"1998": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1999": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2000": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 115
+},
+"2003": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+}
+},
+"Hlth": {
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1979": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1980": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1982": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 472
+},
+"1983": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1984": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 223
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1989": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 69
+},
+"1991": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 74
+},
+"1996": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1997": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1998": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1999": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2000": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+}
+},
+"BusEq": {
+"1978": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1979": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 99
+},
+"1980": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1982": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1983": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 63
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 380
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 591
+},
+"1986": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 410
+},
+"1987": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 603
+},
+"1988": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 86
+},
+"1989": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1990": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1991": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 60
+},
+"1992": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1993": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1994": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1995": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1996": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1997": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1998": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1999": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 69
+},
+"2000": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"2001": {
+"num_leaves": 7,
+"min_child_samples": 1000,
+"n_est": 86
+},
+"2002": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"2003": {
+"num_leaves": 31,
+"min_child_samples": 200,
+"n_est": 156
+}
+},
+"Money": {
+"1979": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1980": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+},
+"1981": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1982": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 64
+},
+"1983": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 60
+},
+"1984": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 142
+},
+"1985": {
+"num_leaves": 7,
+"min_child_samples": 50,
+"n_est": 132
+},
+"1986": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 104
+},
+"1987": {
+"num_leaves": 31,
+"min_child_samples": 50,
+"n_est": 130
+}
+},
+"Chems": {
+"1997": {
+"num_leaves": 7,
+"min_child_samples": 200,
+"n_est": 60
+}
+}
+},
+"C": {
+"C_wols": {
+"1977": {
+"tau2": 0.000222912112897317,
+"lambda": {
+"Manuf": 4221.618294694376,
+"NoDur": 4322.804525925964,
+"Other": 4870.605821571645
+},
+"n": {
+"Manuf": 7390,
+"NoDur": 5942,
+"Other": 4874
+}
+},
+"1978": {
+"tau2": 0.00011002845683212733,
+"lambda": {
+"Manuf": 8598.527415467486,
+"NoDur": 8709.456979515382,
+"Other": 9806.747334212949,
+"Shops": 8965.849096285547,
+"Enrgy": 8974.796033733257,
+"Hlth": 8417.824798452102,
+"BusEq": 9530.434090601637
+},
+"n": {
+"Manuf": 8779,
+"NoDur": 6974,
+"Other": 5740,
+"Shops": 2385,
+"Enrgy": 2295,
+"Hlth": 2241,
+"BusEq": 2220
+}
+},
+"1979": {
+"tau2": 0.0001836952341044459,
+"lambda": {
+"Manuf": 5182.936823886731,
+"NoDur": 5203.647667305681,
+"Other": 5868.172018718605,
+"Shops": 5335.690476533275,
+"Enrgy": 5394.858283986446,
+"Hlth": 5021.282474529768,
+"BusEq": 5676.288103584521,
+"Money": 5829.26369912773
+},
+"n": {
+"Manuf": 10109,
+"NoDur": 7995,
+"Other": 6474,
+"Shops": 2801,
+"Enrgy": 2735,
+"Hlth": 2620,
+"BusEq": 2611,
+"Money": 2287
+}
+},
+"1980": {
+"tau2": 0.00024415637000013745,
+"lambda": {
+"Manuf": 3906.8729309851715,
+"NoDur": 3870.324046303968,
+"Other": 4443.22163551029,
+"Enrgy": 4081.65441101424,
+"Shops": 4025.418022632235,
+"Hlth": 3858.2428851985437,
+"BusEq": 4243.871069957976,
+"Money": 4354.506526754956
+},
+"n": {
+"Manuf": 11413,
+"NoDur": 8953,
+"Other": 7131,
+"Enrgy": 3254,
+"Shops": 3155,
+"Hlth": 3050,
+"BusEq": 3047,
+"Money": 2660
+}
+},
+"1981": {
+"tau2": 0.0002264008959342031,
+"lambda": {
+"Manuf": 4199.2277187988675,
+"NoDur": 4177.466402258846,
+"Other": 4780.324974586976,
+"Enrgy": 4471.684463764997,
+"Shops": 4357.5801486445225,
+"BusEq": 4499.064184378982,
+"Hlth": 4171.954778831749,
+"Money": 4701.214300370233
+},
+"n": {
+"Manuf": 12814,
+"NoDur": 9833,
+"Other": 7970,
+"Enrgy": 3860,
+"Shops": 3558,
+"BusEq": 3515,
+"Hlth": 3439,
+"Money": 2887
+}
+},
+"1982": {
+"tau2": 0.00026561404541980947,
+"lambda": {
+"Manuf": 3555.3049236802976,
+"NoDur": 3544.9519532480754,
+"Other": 4048.313328520202,
+"Enrgy": 4035.3484208892382,
+"Shops": 3683.47505341097,
+"BusEq": 3888.65499215055,
+"Hlth": 3563.5066659071877,
+"Money": 3991.2464912685427
+},
+"n": {
+"Manuf": 13571,
+"NoDur": 10309,
+"Other": 8425,
+"Enrgy": 4482,
+"Shops": 3800,
+"BusEq": 3733,
+"Hlth": 3577,
+"Money": 2883
+}
+},
+"1983": {
+"tau2": 0.0002844068847600266,
+"lambda": {
+"Manuf": 3327.1418119599857,
+"NoDur": 3270.557588494749,
+"Other": 3764.2744972387063,
+"Enrgy": 3849.70386929487,
+"Shops": 3401.1010040333063,
+"BusEq": 3643.2709771629643,
+"Hlth": 3324.5622215903322,
+"Money": 3667.6855103288367
+},
+"n": {
+"Manuf": 13595,
+"NoDur": 10262,
+"Other": 8392,
+"Enrgy": 4904,
+"Shops": 3945,
+"BusEq": 3733,
+"Hlth": 3486,
+"Money": 2703
+}
+},
+"1984": {
+"tau2": 0.00025037179776836904,
+"lambda": {
+"Manuf": 3799.0922647799707,
+"NoDur": 3689.640736252055,
+"Other": 4237.907123943056,
+"Enrgy": 4344.934347662951,
+"Shops": 3877.446482172253,
+"BusEq": 4183.011855640188,
+"Hlth": 3785.895579417651,
+"Money": 4097.904483063419
+},
+"n": {
+"Manuf": 13549,
+"NoDur": 10152,
+"Other": 8195,
+"Enrgy": 5191,
+"Shops": 4137,
+"BusEq": 3818,
+"Hlth": 3319,
+"Money": 2486
+}
+},
+"1985": {
+"tau2": 0.000209381409332275,
+"lambda": {
+"Manuf": 4525.4862895222495,
+"NoDur": 4396.799030961915,
+"Other": 5038.828050307204,
+"Enrgy": 5284.360864918282,
+"Shops": 4631.417701152934,
+"BusEq": 5052.3575010881505,
+"Hlth": 4486.1457475379375,
+"Money": 4848.946746335694
+},
+"n": {
+"Manuf": 13583,
+"NoDur": 9936,
+"Other": 7983,
+"Enrgy": 5424,
+"Shops": 4283,
+"BusEq": 3943,
+"Hlth": 3255,
+"Money": 2337
+}
+},
+"1986": {
+"tau2": 0.00019657636506940137,
+"lambda": {
+"Manuf": 4801.8572463957635,
+"NoDur": 4688.471140036905,
+"Other": 5337.964706567437,
+"Enrgy": 5639.336958667634,
+"Shops": 4972.205798534985,
+"BusEq": 5477.104908655447,
+"Hlth": 4771.611067454104,
+"Money": 5131.270168703259
+},
+"n": {
+"Manuf": 13749,
+"NoDur": 9819,
+"Other": 8087,
+"Enrgy": 5530,
+"Shops": 4466,
+"BusEq": 4077,
+"Hlth": 3192,
+"Money": 2152
+}
+},
+"1987": {
+"tau2": 0.0002883867390174632,
+"lambda": {
+"Manuf": 3266.7034082168184,
+"NoDur": 3179.8143496463567,
+"Other": 3643.31083777112,
+"Enrgy": 3869.0396452863356,
+"Shops": 3366.9453177567825,
+"BusEq": 3767.038605798016,
+"Hlth": 3223.3389852073997,
+"Money": 3437.8529541292623
+},
+"n": {
+"Manuf": 13784,
+"NoDur": 9827,
+"Other": 8197,
+"Enrgy": 5573,
+"Shops": 4618,
+"BusEq": 4164,
+"Hlth": 3133,
+"Money": 2005
+}
+},
+"1988": {
+"tau2": 0.0002997071082699572,
+"lambda": {
+"Manuf": 3145.627973815061,
+"NoDur": 3069.7979997357643,
+"Other": 3493.586138346925,
+"Enrgy": 3729.981198283195,
+"Shops": 3259.5146258742475,
+"BusEq": 3625.7489258149703,
+"Hlth": 3050.9010126624125
+},
+"n": {
+"Manuf": 13832,
+"NoDur": 9764,
+"Other": 8357,
+"Enrgy": 5514,
+"Shops": 4693,
+"BusEq": 4313,
+"Hlth": 3056
+}
+},
+"1989": {
+"tau2": 0.00018964620075051622,
+"lambda": {
+"Manuf": 4947.555904289052,
+"NoDur": 4904.155181286821,
+"Other": 5506.19867561446,
+"Enrgy": 5887.305015339684,
+"Shops": 5225.731901239355,
+"BusEq": 5707.380928865694,
+"Hlth": 4863.964442024251
+},
+"n": {
+"Manuf": 14198,
+"NoDur": 9709,
+"Other": 8511,
+"Enrgy": 5544,
+"Shops": 4746,
+"BusEq": 4359,
+"Hlth": 3011
+}
+},
+"1990": {
+"tau2": 0.00017574530996676652,
+"lambda": {
+"Manuf": 5347.085422447025,
+"NoDur": 5331.218400314423,
+"Other": 5872.848473253508,
+"Enrgy": 6204.891014632537,
+"Shops": 5601.325904942666,
+"BusEq": 6247.062154789839,
+"Hlth": 5198.691587432238
+},
+"n": {
+"Manuf": 14438,
+"NoDur": 9574,
+"Other": 8670,
+"Enrgy": 5483,
+"Shops": 4862,
+"BusEq": 4467,
+"Hlth": 2954
+}
+},
+"1991": {
+"tau2": 0.00026066640860722466,
+"lambda": {
+"Manuf": 3634.69610508468,
+"NoDur": 3566.035183578468,
+"Other": 3946.0085383191836,
+"Enrgy": 4112.616731309193,
+"Shops": 3766.2093995597634,
+"BusEq": 4301.01942401748,
+"Hlth": 3449.570942146759
+},
+"n": {
+"Manuf": 14584,
+"NoDur": 9431,
+"Other": 8651,
+"Enrgy": 5357,
+"Shops": 4901,
+"BusEq": 4486,
+"Hlth": 2996
+}
+},
+"1992": {
+"tau2": 0.00021021776515006563,
+"lambda": {
+"Manuf": 4514.221273086343,
+"NoDur": 4450.0772632365615,
+"Other": 4867.460963857515,
+"Enrgy": 4927.484757569865,
+"Shops": 4751.291283918171,
+"BusEq": 5378.677791026233,
+"Hlth": 4323.976404893607
+},
+"n": {
+"Manuf": 14611,
+"NoDur": 9246,
+"Other": 8557,
+"Enrgy": 5041,
+"Shops": 4997,
+"BusEq": 4608,
+"Hlth": 3140
+}
+},
+"1993": {
+"tau2": 0.00032576294350524626,
+"lambda": {
+"Manuf": 2902.624895845789,
+"NoDur": 2883.884654388768,
+"Other": 3126.288984729758,
+"Shops": 3070.906626486539,
+"BusEq": 3477.7086390429026,
+"Enrgy": 3117.129189921414,
+"Hlth": 2872.878084834349
+},
+"n": {
+"Manuf": 14528,
+"NoDur": 8923,
+"Other": 8452,
+"Shops": 5069,
+"BusEq": 4788,
+"Enrgy": 4730,
+"Hlth": 3367
+}
+},
+"1994": {
+"tau2": 0.0004294765527504189,
+"lambda": {
+"Manuf": 2195.5719477074344,
+"NoDur": 2180.731725402365,
+"Other": 2361.22389296624,
+"Shops": 2338.2385912531604,
+"BusEq": 2640.8179471118356,
+"Enrgy": 2320.4378345423142,
+"Hlth": 2221.089816269974
+},
+"n": {
+"Manuf": 14369,
+"NoDur": 8806,
+"Other": 8449,
+"Shops": 5096,
+"BusEq": 4942,
+"Enrgy": 4559,
+"Hlth": 3656
+}
+},
+"1995": {
+"tau2": 0.0002919546181465317,
+"lambda": {
+"Manuf": 3235.0536472777753,
+"NoDur": 3205.8994840929454,
+"Other": 3458.067402631885,
+"Shops": 3458.62990543696,
+"BusEq": 3943.267612754322,
+"Enrgy": 3300.792496919688,
+"Hlth": 3333.183864511961
+},
+"n": {
+"Manuf": 14169,
+"NoDur": 8741,
+"Other": 8588,
+"Shops": 5037,
+"BusEq": 4990,
+"Enrgy": 4406,
+"Hlth": 3874
+}
+},
+"1996": {
+"tau2": 0.0002841994203277293,
+"lambda": {
+"Manuf": 3312.163748611352,
+"Other": 3529.821000471293,
+"NoDur": 3255.823038982178,
+"BusEq": 4117.290442788849,
+"Shops": 3581.7244755861766,
+"Enrgy": 3316.917470511418,
+"Hlth": 3457.5150610986266
+},
+"n": {
+"Manuf": 13808,
+"Other": 8603,
+"NoDur": 8498,
+"BusEq": 5131,
+"Shops": 4929,
+"Enrgy": 4372,
+"Hlth": 4043
+}
+},
+"1997": {
+"tau2": 0.00021532072533850667,
+"lambda": {
+"Manuf": 4338.4199279082195,
+"Other": 4601.11566055579,
+"NoDur": 4275.78704779706,
+"BusEq": 5604.661998384617,
+"Shops": 4774.858865636424,
+"Enrgy": 4259.789342577273,
+"Hlth": 4608.8363689348635,
+"Chems": 3778.0986514403467
+},
+"n": {
+"Manuf": 13554,
+"Other": 8619,
+"NoDur": 8204,
+"BusEq": 5401,
+"Shops": 4758,
+"Enrgy": 4408,
+"Hlth": 4170,
+"Chems": 2001
+}
+},
+"1998": {
+"tau2": 0.0001550901930136869,
+"lambda": {
+"Manuf": 5928.910489758223,
+"Other": 6360.652732468413,
+"NoDur": 5947.0528678518,
+"BusEq": 7911.4854877818625,
+"Shops": 6640.659630891325,
+"Enrgy": 5917.596157065867,
+"Hlth": 6469.492239592618
+},
+"n": {
+"Manuf": 13195,
+"Other": 8494,
+"NoDur": 8009,
+"BusEq": 5650,
+"Shops": 4683,
+"Enrgy": 4578,
+"Hlth": 4281
+}
+},
+"1999": {
+"tau2": 0.00019405265259514066,
+"lambda": {
+"Manuf": 4688.73697031323,
+"Other": 5053.168964573248,
+"NoDur": 4675.359117406445,
+"BusEq": 6443.004008582056,
+"Shops": 5272.096608738699,
+"Enrgy": 4731.770404350758,
+"Hlth": 5140.32373371393
+},
+"n": {
+"Manuf": 12668,
+"Other": 8395,
+"NoDur": 7825,
+"BusEq": 5912,
+"Shops": 4691,
+"Enrgy": 4610,
+"Hlth": 4329
+}
+},
+"2000": {
+"tau2": 0.00022693005007835558,
+"lambda": {
+"Manuf": 3982.3245830426063,
+"Other": 4313.577860037719,
+"NoDur": 3992.663931329354,
+"BusEq": 5534.068500419454,
+"Shops": 4539.164415793589,
+"Enrgy": 4060.042857475442,
+"Hlth": 4381.438074214859
+},
+"n": {
+"Manuf": 12367,
+"Other": 8249,
+"NoDur": 7907,
+"BusEq": 6094,
+"Shops": 4663,
+"Enrgy": 4585,
+"Hlth": 4248
+}
+},
+"2001": {
+"tau2": 0.0001340804421605808,
+"lambda": {
+"Manuf": 6651.813476604354,
+"Other": 7261.428791270749,
+"NoDur": 6786.860482448983,
+"BusEq": 9485.840892223661,
+"Shops": 7702.870887978065,
+"Enrgy": 6592.3584344338915,
+"Hlth": 7486.0825827311455
+},
+"n": {
+"Manuf": 11837,
+"Other": 7990,
+"NoDur": 7883,
+"BusEq": 6642,
+"Shops": 4660,
+"Enrgy": 4628,
+"Hlth": 4144
+}
+},
+"2002": {
+"tau2": 0.00014007552135940137,
+"lambda": {
+"Manuf": 6292.965216389872,
+"NoDur": 6491.07102290544,
+"Other": 6931.605747123017,
+"BusEq": 9256.971211131888,
+"Enrgy": 6307.524649055871,
+"Shops": 7263.244234246039,
+"Hlth": 7107.052434228442
+},
+"n": {
+"Manuf": 11449,
+"NoDur": 7954,
+"Other": 7634,
+"BusEq": 7110,
+"Enrgy": 4738,
+"Shops": 4545,
+"Hlth": 4042
+}
+},
+"2003": {
+"tau2": 6.343315418280503e-05,
+"lambda": {
+"Manuf": 13864.76585461328,
+"NoDur": 14141.62290232752,
+"BusEq": 20755.11442625465,
+"Other": 15263.334487061618,
+"Enrgy": 13721.297995504538,
+"Shops": 15963.834607278535,
+"Hlth": 15466.901008254956
+},
+"n": {
+"Manuf": 11182,
+"NoDur": 8243,
+"BusEq": 7440,
+"Other": 7397,
+"Enrgy": 4758,
+"Shops": 4371,
+"Hlth": 3836
+}
+},
+"2004": {
+"tau2": 3.7106302936472206e-05,
+"lambda": {
+"Manuf": 23700.280085284267,
+"NoDur": 24087.303884353834,
+"BusEq": 35604.16362760078,
+"Other": 26022.770773447508,
+"Enrgy": 23561.52729820289,
+"Shops": 27142.967654757518,
+"Hlth": 26189.278587134493
+},
+"n": {
+"Manuf": 10929,
+"NoDur": 8297,
+"BusEq": 7848,
+"Other": 7236,
+"Enrgy": 4778,
+"Shops": 4256,
+"Hlth": 3667
+}
+},
+"2005": {
+"tau2": 5.016409986067415e-06,
+"lambda": {
+"Manuf": 173640.01915777894,
+"BusEq": 263062.26845106314,
+"NoDur": 175700.13003571334,
+"Other": 191182.94781317623,
+"Enrgy": 177397.5427503437,
+"Shops": 200115.58095545307,
+"Hlth": 189708.2483479482
+},
+"n": {
+"Manuf": 10488,
+"BusEq": 8426,
+"NoDur": 8384,
+"Other": 7001,
+"Enrgy": 4884,
+"Shops": 4159,
+"Hlth": 3547
+}
+},
+"2006": {
+"tau2": 0.0,
+"lambda": {
+"Manuf": Infinity,
+"BusEq": Infinity,
+"NoDur": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Shops": Infinity,
+"Hlth": Infinity
+},
+"n": {
+"Manuf": 10028,
+"BusEq": 8780,
+"NoDur": 8494,
+"Other": 6828,
+"Enrgy": 5041,
+"Shops": 4063,
+"Hlth": 3511
+}
+},
+"2007": {
+"tau2": 1.647760545019154e-06,
+"lambda": {
+"Manuf": 525170.9649159982,
+"BusEq": 769693.2104441801,
+"NoDur": 524151.3953394185,
+"Other": 596776.7751266162,
+"Enrgy": 583621.3778841376,
+"Shops": 598978.5304879999,
+"Hlth": 576669.7724676286
+},
+"n": {
+"Manuf": 9654,
+"BusEq": 9050,
+"NoDur": 8623,
+"Other": 6611,
+"Enrgy": 5118,
+"Shops": 4031,
+"Hlth": 3581
+}
+},
+"2008": {
+"tau2": 6.014476355604989e-05,
+"lambda": {
+"Manuf": 14562.837317746675,
+"BusEq": 20839.269974450974,
+"NoDur": 14229.748700711109,
+"Other": 16472.725413329277,
+"Enrgy": 16148.655703592436,
+"Shops": 16377.739070415457,
+"Hlth": 15628.470500427979
+},
+"n": {
+"Manuf": 9463,
+"BusEq": 9241,
+"NoDur": 8690,
+"Other": 6404,
+"Enrgy": 5172,
+"Shops": 3929,
+"Hlth": 3720
+}
+},
+"2009": {
+"tau2": 1.0800910505614608e-05,
+"lambda": {
+"Manuf": 82023.91518601683,
+"BusEq": 113561.04025270576,
+"NoDur": 79187.06630019532,
+"Other": 93528.20437215394,
+"Enrgy": 92653.41652424193,
+"Shops": 90144.82899509657,
+"Hlth": 85905.12020112808
+},
+"n": {
+"Manuf": 9322,
+"BusEq": 9273,
+"NoDur": 8762,
+"Other": 6393,
+"Enrgy": 5430,
+"Shops": 3883,
+"Hlth": 3857
+}
+},
+"2010": {
+"tau2": 0.0,
+"lambda": {
+"BusEq": Infinity,
+"Manuf": Infinity,
+"NoDur": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"BusEq": 9266,
+"Manuf": 9006,
+"NoDur": 8960,
+"Other": 6506,
+"Enrgy": 5669,
+"Hlth": 4031,
+"Shops": 3857,
+"Money": 2082
+}
+},
+"2011": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"BusEq": Infinity,
+"Manuf": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 9295,
+"BusEq": 8936,
+"Manuf": 8831,
+"Other": 6671,
+"Enrgy": 5861,
+"Hlth": 4200,
+"Shops": 3865,
+"Money": 2153
+}
+},
+"2012": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"BusEq": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 9457,
+"Manuf": 8671,
+"BusEq": 8558,
+"Other": 6853,
+"Enrgy": 6033,
+"Hlth": 4393,
+"Shops": 3917,
+"Money": 2172
+}
+},
+"2013": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"BusEq": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 9574,
+"Manuf": 8623,
+"BusEq": 8255,
+"Other": 6902,
+"Enrgy": 6259,
+"Hlth": 4590,
+"Shops": 3999,
+"Money": 2187
+}
+},
+"2014": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"BusEq": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 9806,
+"Manuf": 8719,
+"BusEq": 7891,
+"Other": 7030,
+"Enrgy": 6331,
+"Hlth": 4765,
+"Shops": 4001,
+"Money": 2275
+}
+},
+"2015": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"BusEq": Infinity,
+"Other": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 9951,
+"Manuf": 9103,
+"BusEq": 7396,
+"Other": 7110,
+"Enrgy": 6245,
+"Hlth": 4923,
+"Shops": 4031,
+"Money": 2386
+}
+},
+"2016": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"Other": Infinity,
+"BusEq": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 10156,
+"Manuf": 9515,
+"Other": 7114,
+"BusEq": 7030,
+"Enrgy": 6093,
+"Hlth": 5027,
+"Shops": 4103,
+"Money": 2391
+}
+}
+},
+"C_ridge": {
+"1977": {
+"tau2": 0.008936130589666701,
+"lambda": {
+"Manuf": 104.66841767918194,
+"NoDur": 106.84648940359811,
+"Other": 121.44605387817231
+},
+"n": {
+"Manuf": 7390,
+"NoDur": 5942,
+"Other": 4874
+}
+},
+"1978": {
+"tau2": 0.006744674113009497,
+"lambda": {
+"Manuf": 139.4389685806469,
+"NoDur": 141.39209631747462,
+"Other": 159.72293751755453,
+"Shops": 146.44854717081134,
+"Enrgy": 144.06164490039703,
+"Hlth": 134.93131144017408,
+"BusEq": 154.0208720163082
+},
+"n": {
+"Manuf": 8779,
+"NoDur": 6974,
+"Other": 5740,
+"Shops": 2385,
+"Enrgy": 2295,
+"Hlth": 2241,
+"BusEq": 2220
+}
+},
+"1979": {
+"tau2": 0.010168706803637906,
+"lambda": {
+"Manuf": 93.06903904942833,
+"NoDur": 93.64592031355807,
+"Other": 105.60130307137564,
+"Shops": 96.36974263109039,
+"Enrgy": 95.75986037284015,
+"Hlth": 88.75906807524058,
+"BusEq": 102.02308348574643,
+"Money": 103.93611859107892
+},
+"n": {
+"Manuf": 10109,
+"NoDur": 7995,
+"Other": 6474,
+"Shops": 2801,
+"Enrgy": 2735,
+"Hlth": 2620,
+"BusEq": 2611,
+"Money": 2287
+}
+},
+"1980": {
+"tau2": 0.00642481060305259,
+"lambda": {
+"Manuf": 147.7492517465579,
+"NoDur": 146.6475193423646,
+"Other": 168.2363438782939,
+"Enrgy": 152.1666798100316,
+"Shops": 152.64418072719147,
+"Hlth": 143.6918074788801,
+"BusEq": 160.73983707601408,
+"Money": 163.59086030470317
+},
+"n": {
+"Manuf": 11413,
+"NoDur": 8953,
+"Other": 7131,
+"Enrgy": 3254,
+"Shops": 3155,
+"Hlth": 3050,
+"BusEq": 3047,
+"Money": 2660
+}
+},
+"1981": {
+"tau2": 0.011284019691020143,
+"lambda": {
+"Manuf": 83.93859624962646,
+"NoDur": 83.48517891740921,
+"Other": 95.65951510436068,
+"Enrgy": 87.88934350909028,
+"Shops": 86.96479727750932,
+"BusEq": 90.03757500560742,
+"Hlth": 82.30016681338954,
+"Money": 92.78203020767315
+},
+"n": {
+"Manuf": 12814,
+"NoDur": 9833,
+"Other": 7970,
+"Enrgy": 3860,
+"Shops": 3558,
+"BusEq": 3515,
+"Hlth": 3439,
+"Money": 2887
+}
+},
+"1982": {
+"tau2": 0.01075659226471632,
+"lambda": {
+"Manuf": 87.30361697073575,
+"NoDur": 87.27260470952449,
+"Other": 99.45013427699196,
+"Enrgy": 97.08079471861296,
+"Shops": 90.57378613504955,
+"BusEq": 95.86564282422971,
+"Hlth": 86.47133955400051,
+"Money": 97.28881478488434
+},
+"n": {
+"Manuf": 13571,
+"NoDur": 10309,
+"Other": 8425,
+"Enrgy": 4482,
+"Shops": 3800,
+"BusEq": 3733,
+"Hlth": 3577,
+"Money": 2883
+}
+},
+"1983": {
+"tau2": 0.008716099549494961,
+"lambda": {
+"Manuf": 108.07524959635414,
+"NoDur": 106.19354744055585,
+"Other": 122.14871416933354,
+"Enrgy": 121.4925590484701,
+"Shops": 110.4826188004562,
+"BusEq": 118.37530102245371,
+"Hlth": 106.84432518921206,
+"Money": 118.22177063074386
+},
+"n": {
+"Manuf": 13595,
+"NoDur": 10262,
+"Other": 8392,
+"Enrgy": 4904,
+"Shops": 3945,
+"BusEq": 3733,
+"Hlth": 3486,
+"Money": 2703
+}
+},
+"1984": {
+"tau2": 0.017259320532132437,
+"lambda": {
+"Manuf": 54.834648749382154,
+"NoDur": 53.319804104696594,
+"Other": 61.12354226423673,
+"Enrgy": 61.17751407220334,
+"Shops": 55.902250190086,
+"BusEq": 59.91167641839258,
+"Hlth": 54.053358504515444,
+"Money": 58.741347922699646
+},
+"n": {
+"Manuf": 13549,
+"NoDur": 10152,
+"Other": 8195,
+"Enrgy": 5191,
+"Shops": 4137,
+"BusEq": 3818,
+"Hlth": 3319,
+"Money": 2486
+}
+},
+"1985": {
+"tau2": 0.02616611065630091,
+"lambda": {
+"Manuf": 36.01122390430597,
+"NoDur": 35.02681269600136,
+"Other": 40.113858995792604,
+"Enrgy": 40.87606849923166,
+"Shops": 36.757077156654674,
+"BusEq": 39.96091086720896,
+"Hlth": 35.27384730814539,
+"Money": 38.24585488908743
+},
+"n": {
+"Manuf": 13583,
+"NoDur": 9936,
+"Other": 7983,
+"Enrgy": 5424,
+"Shops": 4283,
+"BusEq": 3943,
+"Hlth": 3255,
+"Money": 2337
+}
+},
+"1986": {
+"tau2": 0.02064004204908984,
+"lambda": {
+"Manuf": 45.48563871426726,
+"NoDur": 44.41906387053869,
+"Other": 50.58732793172876,
+"Enrgy": 52.34819077368986,
+"Shops": 46.859663406785195,
+"BusEq": 51.55783662920517,
+"Hlth": 44.80118417159286,
+"Money": 47.9352672426075
+},
+"n": {
+"Manuf": 13749,
+"NoDur": 9819,
+"Other": 8087,
+"Enrgy": 5530,
+"Shops": 4466,
+"BusEq": 4077,
+"Hlth": 3192,
+"Money": 2152
+}
+},
+"1987": {
+"tau2": 0.018423912740033646,
+"lambda": {
+"Manuf": 50.900925826922474,
+"NoDur": 49.53906846115689,
+"Other": 56.66191159819443,
+"Enrgy": 59.278177075689136,
+"Shops": 52.30050857242351,
+"BusEq": 58.30997245618469,
+"Hlth": 49.87458624702099,
+"Money": 53.03347097994889
+},
+"n": {
+"Manuf": 13784,
+"NoDur": 9827,
+"Other": 8197,
+"Enrgy": 5573,
+"Shops": 4618,
+"BusEq": 4164,
+"Hlth": 3133,
+"Money": 2005
+}
+},
+"1988": {
+"tau2": 0.020905443169131482,
+"lambda": {
+"Manuf": 44.94682739895883,
+"NoDur": 43.75920108819091,
+"Other": 49.73935666392585,
+"Enrgy": 52.20267066423742,
+"Shops": 46.36195892046867,
+"BusEq": 51.59956968309166,
+"Hlth": 43.075972572050375
+},
+"n": {
+"Manuf": 13832,
+"NoDur": 9764,
+"Other": 8357,
+"Enrgy": 5514,
+"Shops": 4693,
+"BusEq": 4313,
+"Hlth": 3056
+}
+},
+"1989": {
+"tau2": 0.019099037853005513,
+"lambda": {
+"Manuf": 48.94874345089857,
+"NoDur": 48.40834671688711,
+"Other": 54.27678368240702,
+"Enrgy": 56.73656063643439,
+"Shops": 51.37659741436244,
+"BusEq": 56.39257592932182,
+"Hlth": 47.811988238126666
+},
+"n": {
+"Manuf": 14198,
+"NoDur": 9709,
+"Other": 8511,
+"Enrgy": 5544,
+"Shops": 4746,
+"BusEq": 4359,
+"Hlth": 3011
+}
+},
+"1990": {
+"tau2": 0.0028988034212872396,
+"lambda": {
+"Manuf": 323.1249853000986,
+"NoDur": 320.47455195979063,
+"Other": 353.92490906986944,
+"Enrgy": 366.93486004477967,
+"Shops": 336.2275045678238,
+"BusEq": 377.5099089591288,
+"Hlth": 311.9063207752601
+},
+"n": {
+"Manuf": 14438,
+"NoDur": 9574,
+"Other": 8670,
+"Enrgy": 5483,
+"Shops": 4862,
+"BusEq": 4467,
+"Hlth": 2954
+}
+},
+"1991": {
+"tau2": 0.007775046979947867,
+"lambda": {
+"Manuf": 121.4653735383307,
+"NoDur": 118.36027640102405,
+"Other": 131.34549855697975,
+"Enrgy": 132.21941056235192,
+"Shops": 124.74539622702888,
+"BusEq": 143.4045157310916,
+"Hlth": 114.5610322592391
+},
+"n": {
+"Manuf": 14584,
+"NoDur": 9431,
+"Other": 8651,
+"Enrgy": 5357,
+"Shops": 4901,
+"BusEq": 4486,
+"Hlth": 2996
+}
+},
+"1992": {
+"tau2": 0.002691147204963055,
+"lambda": {
+"Manuf": 351.94577375315123,
+"NoDur": 345.6275383845997,
+"Other": 378.08462916062916,
+"Enrgy": 372.17336788422335,
+"Shops": 368.29710302897615,
+"BusEq": 418.6138299738201,
+"Hlth": 337.49543271772524
+},
+"n": {
+"Manuf": 14611,
+"NoDur": 9246,
+"Other": 8557,
+"Enrgy": 5041,
+"Shops": 4997,
+"BusEq": 4608,
+"Hlth": 3140
+}
+},
+"1993": {
+"tau2": 0.0020614663649183296,
+"lambda": {
+"Manuf": 457.5179069563976,
+"NoDur": 453.1449625035381,
+"Other": 491.7001573790014,
+"Shops": 481.16068054580984,
+"BusEq": 548.166714600021,
+"Enrgy": 479.98625742173164,
+"Hlth": 452.38471540505066
+},
+"n": {
+"Manuf": 14528,
+"NoDur": 8923,
+"Other": 8452,
+"Shops": 5069,
+"BusEq": 4788,
+"Enrgy": 4730,
+"Hlth": 3367
+}
+},
+"1994": {
+"tau2": 0.0001745737239558752,
+"lambda": {
+"Manuf": 5393.037446721273,
+"NoDur": 5338.095654490633,
+"Other": 5787.368632823867,
+"Shops": 5712.3709788613805,
+"BusEq": 6490.9446506425475,
+"Enrgy": 5580.807474738275,
+"Hlth": 5405.804199360495
+},
+"n": {
+"Manuf": 14369,
+"NoDur": 8806,
+"Other": 8449,
+"Shops": 5096,
+"BusEq": 4942,
+"Enrgy": 4559,
+"Hlth": 3656
+}
+},
+"1995": {
+"tau2": 0.002318876562129965,
+"lambda": {
+"Manuf": 406.5969874384349,
+"NoDur": 401.72215643035344,
+"Other": 434.41636377856406,
+"Shops": 432.6175771450749,
+"BusEq": 496.93537433509726,
+"Enrgy": 407.03643914468967,
+"Hlth": 413.7264189049696
+},
+"n": {
+"Manuf": 14169,
+"NoDur": 8741,
+"Other": 8588,
+"Shops": 5037,
+"BusEq": 4990,
+"Enrgy": 4406,
+"Hlth": 3874
+}
+},
+"1996": {
+"tau2": 0.003602316806112508,
+"lambda": {
+"Manuf": 261.03539986022344,
+"Other": 277.8045941160499,
+"NoDur": 255.3059526300091,
+"BusEq": 324.5794441815343,
+"Shops": 281.2365444178527,
+"Enrgy": 257.2976100061299,
+"Hlth": 269.3951686168535
+},
+"n": {
+"Manuf": 13808,
+"Other": 8603,
+"NoDur": 8498,
+"BusEq": 5131,
+"Shops": 4929,
+"Enrgy": 4372,
+"Hlth": 4043
+}
+},
+"1997": {
+"tau2": 0.0019344684284167551,
+"lambda": {
+"Manuf": 482.1849642262396,
+"Other": 510.6531108016399,
+"NoDur": 473.6763683407419,
+"BusEq": 623.9031128293325,
+"Shops": 528.9607245131456,
+"Enrgy": 462.6226450360195,
+"Hlth": 505.63942651914346,
+"Chems": 420.2549601608227
+},
+"n": {
+"Manuf": 13554,
+"Other": 8619,
+"NoDur": 8204,
+"BusEq": 5401,
+"Shops": 4758,
+"Enrgy": 4408,
+"Hlth": 4170,
+"Chems": 2001
+}
+},
+"1998": {
+"tau2": 0.010148465485950803,
+"lambda": {
+"Manuf": 90.39895333809878,
+"Other": 96.67722230809703,
+"NoDur": 90.32393182199469,
+"BusEq": 120.95280294147007,
+"Shops": 101.17699582005733,
+"Enrgy": 88.37966615945106,
+"Hlth": 97.9378902829722
+},
+"n": {
+"Manuf": 13195,
+"Other": 8494,
+"NoDur": 8009,
+"BusEq": 5650,
+"Shops": 4683,
+"Enrgy": 4578,
+"Hlth": 4281
+}
+},
+"1999": {
+"tau2": 0.00716324110020233,
+"lambda": {
+"Manuf": 126.44087910630012,
+"Other": 136.18934828464265,
+"NoDur": 125.90997044387561,
+"BusEq": 174.14003571486847,
+"Shops": 142.71956440267132,
+"Enrgy": 125.09489733522715,
+"Hlth": 137.98060872164308
+},
+"n": {
+"Manuf": 12668,
+"Other": 8395,
+"NoDur": 7825,
+"BusEq": 5912,
+"Shops": 4691,
+"Enrgy": 4610,
+"Hlth": 4329
+}
+},
+"2000": {
+"tau2": 0.009477413128631606,
+"lambda": {
+"Manuf": 94.85484703582472,
+"Other": 102.71316466197965,
+"NoDur": 95.19941592551896,
+"BusEq": 131.99052615853157,
+"Shops": 108.58567730621108,
+"Enrgy": 94.97728624796086,
+"Hlth": 104.00552717547575
+},
+"n": {
+"Manuf": 12367,
+"Other": 8249,
+"NoDur": 7907,
+"BusEq": 6094,
+"Shops": 4663,
+"Enrgy": 4585,
+"Hlth": 4248
+}
+},
+"2001": {
+"tau2": 0.008262274978256181,
+"lambda": {
+"Manuf": 107.36054448209974,
+"Other": 117.18646469641132,
+"NoDur": 109.79738170851246,
+"BusEq": 153.0782423051249,
+"Shops": 125.0250024947393,
+"Enrgy": 104.99310622093448,
+"Hlth": 120.30751462976454
+},
+"n": {
+"Manuf": 11837,
+"Other": 7990,
+"NoDur": 7883,
+"BusEq": 6642,
+"Shops": 4660,
+"Enrgy": 4628,
+"Hlth": 4144
+}
+},
+"2002": {
+"tau2": 0.007770035631869964,
+"lambda": {
+"Manuf": 112.7551848200588,
+"NoDur": 116.36090815194667,
+"Other": 124.44021351669419,
+"BusEq": 165.621804771008,
+"Enrgy": 111.4501763425276,
+"Shops": 130.89571442598256,
+"Hlth": 126.66097788358725
+},
+"n": {
+"Manuf": 11449,
+"NoDur": 7954,
+"Other": 7634,
+"BusEq": 7110,
+"Enrgy": 4738,
+"Shops": 4545,
+"Hlth": 4042
+}
+},
+"2003": {
+"tau2": 0.004849634753843996,
+"lambda": {
+"Manuf": 180.55954682920267,
+"NoDur": 183.95080400868412,
+"BusEq": 269.90787073981807,
+"Other": 198.682173859902,
+"Enrgy": 177.14772463416807,
+"Shops": 208.19553166006236,
+"Hlth": 200.80195333310016
+},
+"n": {
+"Manuf": 11182,
+"NoDur": 8243,
+"BusEq": 7440,
+"Other": 7397,
+"Enrgy": 4758,
+"Shops": 4371,
+"Hlth": 3836
+}
+},
+"2004": {
+"tau2": 0.005465518824608422,
+"lambda": {
+"Manuf": 160.15815719281798,
+"NoDur": 162.46306942680124,
+"BusEq": 239.8702575436036,
+"Other": 176.0515905832036,
+"Enrgy": 158.02691752297687,
+"Shops": 183.89737093239688,
+"Hlth": 176.47656137118145
+},
+"n": {
+"Manuf": 10929,
+"NoDur": 8297,
+"BusEq": 7848,
+"Other": 7236,
+"Enrgy": 4778,
+"Shops": 4256,
+"Hlth": 3667
+}
+},
+"2005": {
+"tau2": 0.010879994367627838,
+"lambda": {
+"Manuf": 79.68962249925004,
+"BusEq": 120.5517410046795,
+"NoDur": 80.66776581559668,
+"Other": 87.93178935235743,
+"Enrgy": 80.86050075634608,
+"Shops": 92.06734461436774,
+"Hlth": 86.83607977833984
+},
+"n": {
+"Manuf": 10488,
+"BusEq": 8426,
+"NoDur": 8384,
+"Other": 7001,
+"Enrgy": 4884,
+"Shops": 4159,
+"Hlth": 3547
+}
+},
+"2006": {
+"tau2": 0.020347218776377376,
+"lambda": {
+"Manuf": 42.414444146315404,
+"BusEq": 63.15942999592028,
+"NoDur": 42.92149158128107,
+"Other": 47.376415606295865,
+"Enrgy": 44.62323272687078,
+"Shops": 48.67127645001093,
+"Hlth": 46.182320894398224
+},
+"n": {
+"Manuf": 10028,
+"BusEq": 8780,
+"NoDur": 8494,
+"Other": 6828,
+"Enrgy": 5041,
+"Shops": 4063,
+"Hlth": 3511
+}
+},
+"2007": {
+"tau2": 0.023709004261374362,
+"lambda": {
+"Manuf": 36.36803641335533,
+"BusEq": 53.23371249566808,
+"NoDur": 36.40362283483545,
+"Other": 41.363906159109746,
+"Enrgy": 39.64734672212248,
+"Shops": 41.45103295710186,
+"Hlth": 39.697115939695365
+},
+"n": {
+"Manuf": 9654,
+"BusEq": 9050,
+"NoDur": 8623,
+"Other": 6611,
+"Enrgy": 5118,
+"Shops": 4031,
+"Hlth": 3581
+}
+},
+"2008": {
+"tau2": 0.023575647643007642,
+"lambda": {
+"Manuf": 37.040477770801765,
+"BusEq": 52.89744941111383,
+"NoDur": 36.29812611724393,
+"Other": 41.82785613273284,
+"Enrgy": 40.55940644476423,
+"Shops": 41.67759975912759,
+"Hlth": 39.409095698474445
+},
+"n": {
+"Manuf": 9463,
+"BusEq": 9241,
+"NoDur": 8690,
+"Other": 6404,
+"Enrgy": 5172,
+"Shops": 3929,
+"Hlth": 3720
+}
+},
+"2009": {
+"tau2": 0.023129036291803674,
+"lambda": {
+"Manuf": 38.25103844208954,
+"BusEq": 52.854807403487555,
+"NoDur": 36.980519834354155,
+"Other": 43.44768448694644,
+"Enrgy": 42.47730884268422,
+"Shops": 41.96604744090279,
+"Hlth": 39.83757613682788
+},
+"n": {
+"Manuf": 9322,
+"BusEq": 9273,
+"NoDur": 8762,
+"Other": 6393,
+"Enrgy": 5430,
+"Shops": 3883,
+"Hlth": 3857
+}
+},
+"2010": {
+"tau2": 0.015044234176569766,
+"lambda": {
+"BusEq": 79.69417401893475,
+"Manuf": 59.26766820234688,
+"NoDur": 56.85053987619423,
+"Other": 67.43280419167985,
+"Enrgy": 66.67910620109299,
+"Hlth": 60.579609887358245,
+"Shops": 63.35311355817598,
+"Money": 66.75146870758442
+},
+"n": {
+"BusEq": 9266,
+"Manuf": 9006,
+"NoDur": 8960,
+"Other": 6506,
+"Enrgy": 5669,
+"Hlth": 4031,
+"Shops": 3857,
+"Money": 2082
+}
+},
+"2011": {
+"tau2": 0.019819207434259953,
+"lambda": {
+"NoDur": 43.35775487747737,
+"BusEq": 59.063833928507286,
+"Manuf": 45.517735445822005,
+"Other": 51.92480211862192,
+"Enrgy": 51.818351149118136,
+"Hlth": 45.67728656277962,
+"Shops": 47.6900821470869,
+"Money": 51.89846933008885
+},
+"n": {
+"NoDur": 9295,
+"BusEq": 8936,
+"Manuf": 8831,
+"Other": 6671,
+"Enrgy": 5861,
+"Hlth": 4200,
+"Shops": 3865,
+"Money": 2153
+}
+},
+"2012": {
+"tau2": 0.005988334466168362,
+"lambda": {
+"NoDur": 143.789696331838,
+"Manuf": 154.09318847315134,
+"BusEq": 190.12587637094418,
+"Other": 173.5267148143887,
+"Enrgy": 174.49476395696115,
+"Hlth": 151.07367776849787,
+"Shops": 158.78956368420415,
+"Money": 173.38541207905797
+},
+"n": {
+"NoDur": 9457,
+"Manuf": 8671,
+"BusEq": 8558,
+"Other": 6853,
+"Enrgy": 6033,
+"Hlth": 4393,
+"Shops": 3917,
+"Money": 2172
+}
+},
+"2013": {
+"tau2": 0.006001309373237722,
+"lambda": {
+"NoDur": 144.90471300670723,
+"Manuf": 154.21461405299542,
+"BusEq": 184.3582171888513,
+"Other": 176.89549186638496,
+"Enrgy": 178.56933362120574,
+"Hlth": 150.7471530486647,
+"Shops": 158.36740213207858,
+"Money": 173.26734030309512
+},
+"n": {
+"NoDur": 9574,
+"Manuf": 8623,
+"BusEq": 8255,
+"Other": 6902,
+"Enrgy": 6259,
+"Hlth": 4590,
+"Shops": 3999,
+"Money": 2187
+}
+},
+"2014": {
+"tau2": 0.0069122376335907475,
+"lambda": {
+"NoDur": 126.67642927541893,
+"Manuf": 135.39179801960407,
+"BusEq": 156.36572501154933,
+"Other": 157.2465792556897,
+"Enrgy": 154.9419955582588,
+"Hlth": 130.22524625986114,
+"Shops": 134.35633905661322,
+"Money": 153.02907178047016
+},
+"n": {
+"NoDur": 9806,
+"Manuf": 8719,
+"BusEq": 7891,
+"Other": 7030,
+"Enrgy": 6331,
+"Hlth": 4765,
+"Shops": 4001,
+"Money": 2275
+}
+},
+"2015": {
+"tau2": 0.004449449879492955,
+"lambda": {
+"NoDur": 198.7859317766361,
+"Manuf": 213.1369278223875,
+"BusEq": 235.91887263398388,
+"Other": 248.89648556840206,
+"Enrgy": 244.52185084604076,
+"Hlth": 202.37289915084003,
+"Shops": 208.1189689646434,
+"Money": 241.67730983893955
+},
+"n": {
+"NoDur": 9951,
+"Manuf": 9103,
+"BusEq": 7396,
+"Other": 7110,
+"Enrgy": 6245,
+"Hlth": 4923,
+"Shops": 4031,
+"Money": 2386
+}
+},
+"2016": {
+"tau2": 0.0,
+"lambda": {
+"NoDur": Infinity,
+"Manuf": Infinity,
+"Other": Infinity,
+"BusEq": Infinity,
+"Enrgy": Infinity,
+"Hlth": Infinity,
+"Shops": Infinity,
+"Money": Infinity
+},
+"n": {
+"NoDur": 10156,
+"Manuf": 9515,
+"Other": 7114,
+"BusEq": 7030,
+"Enrgy": 6093,
+"Hlth": 5027,
+"Shops": 4103,
+"Money": 2391
+}
+}
+}
+}
+}

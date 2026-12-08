@@ -233,6 +233,55 @@ En cada sector la estrategia se aplica por separado: IC de Spearman dentro del s
 
 Tablas: `results/p8_estrategia_por_sector.csv` y `results/p8_cartera_global_sectores.csv`.
 
+### 5 quater. Modelos entrenados por sector (2018–2021)
+
+`p9_sector_training.py`. Para cada sector se entrena solo con sus acciones, con los hiperparámetros congelados: hasta 2016 con CPZ sp500 y el sector inferido, desde 2017 con el piloto y el sector SIC (los mismos 12 sectores, pero dos clasificaciones distintas). Se hacen las dos versiones, entrenamiento único y reentrenamiento anual, y se comparan con el modelo común sobre las mismas filas.
+
+| Entrenamiento | Modelo | IC común → por sector | ΔIC (t) | Sharpe neto (neutral por sector) común → por sector |
+|---|---|---|---|---|
+| Único | Principal (OLS compuestos) | 0,006 → 0,010 | +0,005 (0,4) | −0,15 → −0,24 |
+| Único | Ridge‑46 | 0,014 → 0,000 | −0,013 (−1,5) | −0,06 → −0,27 |
+| Único | LightGBM‑46 | 0,014 → 0,016 | +0,002 (0,2) | −0,27 → −0,11 |
+| Anual | Principal | 0,018 → 0,023 | +0,005 (0,4) | 0,10 → 0,05 |
+| Anual | Ridge‑46 | 0,013 → 0,015 | +0,002 (0,2) | −0,16 → −0,03 |
+| Anual | LightGBM‑46 | 0,014 → 0,014 | 0,000 (0,0) | −0,25 → −0,01 |
+
+- **Entrenar por sector no cambia nada en el piloto:** ninguna diferencia es significativa (|t| ≤ 1,5) y el Sharpe neto sigue en torno a 0.
+- Por sector no hay ningún patrón estable. Los ΔIC con |t| > 1,5 cambian de signo según el modelo y la versión: Money y Utilities salen a favor del modelo por sector, Durbl en contra.
+- LightGBM por sector da predicciones constantes en los sectores pequeños (Chems, Durbl, Hlth, Money, Shops, Telcm, Utils), porque el hiperparámetro congelado exige 1.000 observaciones por hoja. Esos sectores quedan fuera de su IC.
+- Coincide con lo observado en CPZ 1977–2016 (`INFORME_2A.md`, 8 ter, punto 7), donde entrenar por sector empeora de forma significativa: con menos datos por modelo, los patrones comunes a todos los sectores se estiman peor.
+
+Tablas: `results/p9_entrenamiento_por_sector.csv` y `results/p9_entrenamiento_por_sector_detalle.csv`.
+
+### 5 quinquies. Modelos por sector con hiperparámetros adaptados (2018–2021)
+
+`p10_sector_tuning.py`. Se aplican las variantes de `src/12_sector_tuning.py` con lo congelado en el descubrimiento de la variante sp500:
+- **A.** Factor de escala compartido: ridge c = 0,1; LightGBM c = 0,1 y num_leaves 31.
+- **B.** Rejilla por sector, con el valor modal de cada sector.
+- **C.** Bayes empírico, estimado cada año sin elección.
+
+ΔIC dentro del sector frente al modelo común (t):
+
+| Entrenamiento | Modelo | Común (IC) | Por sector, hiperp. comunes | A | B | C (Bayes empírico) |
+|---|---|---|---|---|---|---|
+| Único | Principal (OLS compuestos) | 0,006 | +0,005 (0,4) | — | — | +0,007 (2,3) |
+| Único | Ridge‑46 | 0,014 | −0,013 (−1,5) | −0,014 (−1,2) | −0,015 (−1,6) | −0,014 (−1,3) |
+| Único | LightGBM‑46 | 0,014 | +0,002 (0,2) | 0,000 (0,0) | −0,003 (−0,2) | — |
+| Anual | Principal | 0,018 | +0,005 (0,4) | — | — | +0,009 (1,9) |
+| Anual | Ridge‑46 | 0,013 | +0,002 (0,2) | +0,006 (0,4) | +0,004 (0,4) | +0,008 (0,7) |
+| Anual | LightGBM‑46 | 0,014 | 0,000 (0,0) | +0,003 (0,2) | −0,001 (−0,1) | — |
+
+- **Ninguna variante produce una cartera con valor.** El Sharpe neto de la cartera neutral por sector queda entre −0,96 y 0,32. Ningún α es positivo y significativo; el único significativo es negativo (LightGBM con rejilla por sector, reentreno anual, t −2,2).
+- **Bayes empírico sobre los compuestos** mejora ligeramente el IC del principal (+0,007 a +0,009, t 1,9–2,3; Sharpe neto 0,12 y 0,32 frente a −0,15 y 0,10), pero:
+  - es 1 de 18 comparaciones;
+  - el IC resultante (0,012–0,027) sigue sin ser significativo de forma robusta;
+  - en CPZ 1977–2016 esta misma variante no mejora al común (ΔIC ≈ 0).
+  
+  No es evidencia de una mejora real.
+- Con las tres variantes el resultado coincide con CPZ: dejar que cada sector tenga su propio modelo, incluso con hiperparámetros adaptados, no mejora al modelo común.
+
+Tabla: `results/p10_sector_hiperparametros.csv`.
+
 ## 6. Conclusiones
 
 1. **Viabilidad de datos.** Con datos gratuitos (AlgoSeek para precios y EDGAR para fundamentales) se reconstruyen 45 de las 46 características. Además se hace de forma **más limpia que CPZ en lo contable**: point-in-time, con la fecha real de presentación. El coste está en el enlace ticker → CIK, que necesita revisión manual en ~5 % de los valores (reutilización de tickers, holdings).
@@ -270,6 +319,8 @@ pilot/src/p5_blind_test.py       # modelos congelados (sp500) y test ciego 2018-
 pilot/src/p6_validation.py       # validación frente a factores publicados
 pilot/src/p7_walkforward.py      # robustez: reentrenamiento anual con datos del piloto
 pilot/src/p8_sectors.py          # resultados por sector (SIC de EDGAR -> FF12)
+pilot/src/p9_sector_training.py  # modelos entrenados por sector frente al modelo común
+pilot/src/p10_sector_tuning.py   # modelos por sector con hiperparámetros adaptados (A, B, C)
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.
