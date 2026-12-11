@@ -1,0 +1,20 @@
+{
+ "lgbm_reg": {
+  "num_leaves": 31,
+  "min_child_samples": 1000,
+  "n_estimators": 480,
+  "lr": 0.03
+ },
+ "lgbm_xendcg": {
+  "num_leaves": 31,
+  "min_child_samples": 1000,
+  "n_estimators": 360,
+  "lr": 0.03
+ },
+ "lgbm_lambdarank": {
+  "num_leaves": 31,
+  "min_child_samples": 1000,
+  "n_estimators": 240,
+  "lr": 0.1
+ }
+}

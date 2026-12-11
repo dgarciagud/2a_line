@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-10",
+  "nota": "Fijado antes de calcular ningún resultado de este experimento. El holdout 2004-2016 ya fue consultado en otros análisis (incluida una comprobación por tramos de tamaño): solo el piloto 2018-2021 es casi ciego para esta especificación.",
+  "universo_operable": "cada mes, las 600 mayores por LME (proxy de la lista de ~600-800 acciones de Darwinex); piloto: miembros del S&P 500 (AlgoSeek)",
+  "entrenamiento": "universo CPZ completo, walk-forward anual, ventana 10 años, purga 1 mes, validación interna últimos 2 años",
+  "seleccion_hiperparametros": "IC de Spearman en la validación interna calculado SOLO sobre las 600 mayores; descubrimiento: por año; holdout y piloto: valores modales del descubrimiento congelados",
+  "features": {
+    "rango_universo": "rangos CPZ originales (todo el universo); requiere datos del universo amplio en producción",
+    "rango_600": "las mismas características re-rankeadas dentro de las 600 mayores; es la única versión aplicable en el piloto y con solo datos de Darwinex"
+  },
+  "modelos": {
+    "ols46": "OLS agrupada ponderada, 46 características",
+    "lgbm_reg": "LightGBM regresión sobre y_rank; rejilla num_leaves/min_child_samples {(7,2000),(31,1000)}; nº árboles en {100,...,1500} por IC de validación; lr 0.03",
+    "lgbm_xendcg": "LightGBM rank_xendcg, consulta = mes, etiquetas = deciles del retorno (0-9); simétrico: modelo de subida (q) y de bajada (9-q), puntuación = rango(subida) - rango(bajada); misma rejilla y selección de árboles",
+    "lgbm_lambdarank": "LightGBM lambdarank simétrico igual que xendcg, label_gain lineal 0..9, lambdarank_truncation_level 100, configuración fija (31,1000), lr 0.1, nº árboles en {50,...,500} por IC de validación (por coste computacional)"
+  },
+  "carteras": {
+    "deciles": "long decil superior / short decil inferior dentro de las 600, equiponderado, mensual",
+    "bandas": "entra al decil extremo, sale al salir del quintil extremo; equiponderado entre las mantenidas"
+  },
+  "costes": {
+    "transaccion_pb_por_unidad_turnover": {"optimista": 5, "base": 8, "pesimista": 15},
+    "explicacion_base": "comisión Darwinex ~0,02 USD/acción (≈3 pb a 60 USD) + medio spread ≈3-5 pb en grandes; pendiente de confirmar con la tabla oficial",
+    "financiacion_CFD_margen_anual_por_pata": {"cero": 0.0, "base": 1.5, "pesimista": 3.0},
+    "explicacion_financiacion": "largo paga rf+m, corto recibe rf-m; en una cartera long-short 1+1 el coste neto es 2m/12 al mes; tasas reales pendientes de la tabla de swaps de Darwinex"
+  },
+  "metrica_principal": "Sharpe neto anual (escenario base) de la cartera con bandas; secundarias: IC dentro de las 600, alfa FF5+UMD",
+  "regla_de_decision": "el modelo elegido es el de mayor Sharpe neto base en el descubrimiento 1977-2003; holdout y piloto se informan para todos los modelos sin cambiar la elección",
+  "comparacion_lambdarank": "lgbm_xendcg y lgbm_lambdarank frente a lgbm_reg: diferencia de IC y de Sharpe neto con t; una comparación por objetivo"
+}

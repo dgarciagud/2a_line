@@ -282,6 +282,21 @@ Tablas: `results/p9_entrenamiento_por_sector.csv` y `results/p9_entrenamiento_po
 
 Tabla: `results/p10_sector_hiperparametros.csv`.
 
+### 5 sexies. Experimento Darwinex en el S&P 500 real (2018–2021)
+
+`p11_darwinex.py`, diseño en `data/processed/darwinex/preregistro.json` del proyecto principal (sección 8 quater de `INFORME_2A.md`). Los modelos se entrenan una vez con el universo CPZ completo (2007–2016) y los hiperparámetros congelados del descubrimiento, y se aplican a las características rankeadas dentro del S&P 500. Cartera con bandas (entra en el decil, sale del quintil). Costes base: 8 pb por unidad de turnover y financiación CFD del 1,5 % anual por pata.
+
+| Modelo | IC (t) | % meses IC>0 | Sharpe bruto | Sharpe neto (5 pb, sin financiación) | Sharpe neto base | Sharpe neto pesimista | α FF5+UMD base %/mes (t) |
+|---|---|---|---|---|---|---|---|
+| OLS‑46 | 0,024 (1,2) | 65 % | 0,32 | 0,26 | 0,01 | −0,29 | −0,49 (−1,2) |
+| LightGBM regresión | 0,019 (1,2) | 58 % | 0,32 | 0,24 | −0,07 | −0,44 | −0,34 (−0,9) |
+| **LightGBM `rank_xendcg`** (elegido en el descubrimiento) | **0,034 (2,7)** | 67 % | **1,42** | 1,21 | **0,56** | −0,26 | 0,14 (0,6) |
+| LightGBM `lambdarank` | 0,018 (1,0) | 56 % | 0,03 | −0,07 | −0,39 | −0,79 | −0,50 (−1,2) |
+
+- **Único IC significativo.** El modelo elegido por la regla prerregistrada es el único de todo el piloto con IC significativo (t 2,7). Su ventaja sobre la regresión viene sobre todo de una volatilidad menor (5,8 % frente a 12 % anual). La diferencia de retorno medio no es significativa (t 0,7).
+- **Comisión.** La comisión implícita de Darwinex (0,02 USD/acción) es de 2,3 pb de mediana con los precios reales, por debajo del escenario base.
+- **Financiación.** Lo que decide el resultado neto es la financiación del CFD: sin ella el Sharpe neto es 1,21; con un 3 % anual por pata se vuelve negativo.
+
 ## 6. Conclusiones
 
 1. **Viabilidad de datos.** Con datos gratuitos (AlgoSeek para precios y EDGAR para fundamentales) se reconstruyen 45 de las 46 características. Además se hace de forma **más limpia que CPZ en lo contable**: point-in-time, con la fecha real de presentación. El coste está en el enlace ticker → CIK, que necesita revisión manual en ~5 % de los valores (reutilización de tickers, holdings).
@@ -321,6 +336,7 @@ pilot/src/p7_walkforward.py      # robustez: reentrenamiento anual con datos del
 pilot/src/p8_sectors.py          # resultados por sector (SIC de EDGAR -> FF12)
 pilot/src/p9_sector_training.py  # modelos entrenados por sector frente al modelo común
 pilot/src/p10_sector_tuning.py   # modelos por sector con hiperparámetros adaptados (A, B, C)
+pilot/src/p11_darwinex.py       # experimento Darwinex: rank_xendcg/lambdarank, bandas y costes CFD
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.

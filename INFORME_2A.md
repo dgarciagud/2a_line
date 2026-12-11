@@ -527,6 +527,46 @@ La columna "Común" da el IC dentro del sector del modelo común; las demás, Δ
 - Entrenar un modelo por sector empeora frente al modelo común, también con hiperparámetros adaptados (rejilla compartida, rejilla por sector) o con encogimiento por Bayes empírico, que vuelve casi al modelo común: los patrones se comparten entre sectores.
 - Ninguno de estos resultados cambia las conclusiones del holdout.
 
+## 8 quater. Experimento Darwinex: 600 mayores, costes CFD y LambdaRank
+
+`src/13_darwinex.py`, prerregistro en `data/processed/darwinex/preregistro.json` (fijado antes de calcular resultados), tablas `f13_darwinex.csv` y `f13_darwinex_vs_regresion.csv`. Piloto: `pilot/src/p11_darwinex.py`.
+
+**Diseño.**
+- Universo operable: cada mes, las 600 mayores por LME, como proxy de la lista de Darwinex. En el piloto, los miembros del S&P 500.
+- Entrenamiento con el universo CPZ completo, walk-forward anual como en el resto del trabajo. Los hiperparámetros se eligen por el IC de la validación interna sobre las 600 mayores y se congelan en el holdout.
+- Dos versiones de las características: rangos de todo el universo, o re-rankeadas dentro de las 600. La segunda es la única aplicable con datos solo del universo operable y en el piloto.
+- Modelos:
+  - OLS‑46.
+  - LightGBM de regresión.
+  - LightGBM `rank_xendcg`: consulta = mes, etiquetas = deciles del retorno, dos modelos simétricos (subida y bajada).
+  - LightGBM `lambdarank` simétrico: ganancia lineal y truncación en 100 posiciones; con truncación completa era inviable en tiempo.
+- Cartera long-short equiponderada con bandas: entra en el decil extremo y sale al dejar el quintil extremo.
+- Costes:
+  - Transacción de 5, 8 o 15 pb por unidad de turnover. La comisión implícita de 0,02 USD/acción con los precios reales del piloto es de 2,3 pb de mediana.
+  - Financiación CFD de 0 %, 1,5 % o 3 % anual por pata. El escenario base es 8 pb + 1,5 %.
+
+**Regla de decisión (prerregistrada):** se elige el modelo con mayor Sharpe neto base en el descubrimiento. Resulta ser **`rank_xendcg` con características re-rankeadas en las 600**.
+
+| Modelo (rango 600) | Desc. 77–03: IC (t) | Desc.: Sharpe bruto / neto base | Holdout 04–16: IC (t) | Holdout: Sharpe bruto / neto base | Piloto 18–21: IC (t) | Piloto: Sharpe bruto / neto base |
+|---|---|---|---|---|---|---|
+| OLS‑46 | 0,060 (9,5) | 1,24 / 0,89 | 0,013 (1,4) | −0,02 / −0,37 | 0,024 (1,2) | 0,32 / 0,01 |
+| LightGBM regresión | 0,064 (10,3) | 1,20 / 0,91 | 0,027 (3,0) | 0,48 / 0,14 | 0,019 (1,2) | 0,32 / −0,07 |
+| **LightGBM `rank_xendcg`** | 0,067 (15,0) | **2,39 / 1,83** | 0,024 (3,6) | **0,78 / 0,14** | **0,034 (2,7)** | **1,42 / 0,56** |
+| LightGBM `lambdarank` | 0,064 (11,2) | 1,43 / 1,07 | 0,018 (2,2) | 0,26 / −0,14 | 0,018 (1,0) | 0,03 / −0,39 |
+
+**Lectura.**
+- **El objetivo de ranking no mejora el IC** frente a la regresión. Con rango 600, ΔIC de xendcg = +0,002 (t 0,6) en el descubrimiento y −0,003 (t −0,5) en el holdout; lambdarank queda por debajo.
+- **xendcg reduce a la mitad la volatilidad del long-short**, con un retorno medio similar. En el descubrimiento la volatilidad anual es 8,9 % frente a 16,7 %; en el holdout, 7,7 % frente a 13,3 %; en el piloto, 5,8 % frente a 12 %. Por eso su Sharpe bruto casi duplica al de la regresión en los tres periodos, aunque la diferencia de retorno medio no es significativa (t 0,5, −0,3 y 0,7). Es coherente con lo que se esperaba: el objetivo de ranking ordena mejor los extremos que forman la cartera.
+- **Los costes deciden.** Con bandas, el turnover sigue siendo de 1,6–2,1 al mes. La financiación base del CFD (2 × 1,5 % anual) cuesta unos 0,25 %/mes, la mitad del retorno bruto del holdout (0,50 %/mes). En el holdout, el mejor modelo pasa de Sharpe 0,63 sin financiación a 0,14 en el escenario base y a −0,46 en el pesimista. Ningún α frente a FF5+UMD es significativo en el holdout ni en el piloto (t ≤ 1,0).
+- **Re-rankear dentro de las 600 no pierde nada**, incluso mejora en el holdout. Basta con datos del universo operable.
+- **LambdaRank no aporta.** Con truncación en 100 posiciones (sobre 2.000–2.700 acciones de entrenamiento) optimiza sobre todo la cola de las pequeñas. Además es entre 4 y 5 veces más caro de entrenar.
+- **Cautelas.**
+  - El holdout ya estaba consultado. El piloto (48 meses) es el único test casi ciego, y en él xendcg es el único modelo con IC significativo (t 2,7), con Sharpe neto base 0,56.
+  - La deriva de los pesos entre meses se ignora en el turnover.
+  - Las tasas de financiación de Darwinex no se han podido confirmar: se tratan como escenarios.
+
+**Conclusión para Darwinex.** Con LightGBM `rank_xendcg` sobre las 600 mayores hay señal bruta modesta pero persistente. El escenario base deja un Sharpe neto de 0,1–0,6, sin α significativo. Que sea operable depende sobre todo de la financiación de los CFD y del turnover, no del modelo. Los siguientes pasos serían reducir el turnover (horizontes más largos, penalización explícita de costes) y confirmar las tasas de swap reales.
+
 ## 9. Limitaciones, incidencias y declaraciones
 
 1. **Incidencia de alineación temporal (v1), corregida y declarada.**
@@ -553,3 +593,4 @@ La columna "Común" da el IC dentro del sector del modelo común; las demás, Δ
 - Estrategia por sector: `python 10_sector_strategies.py` y `UNIVERSE=sp500 python 10_sector_strategies.py`.
 - Modelos entrenados por sector: `python 11_sector_training.py` y `UNIVERSE=sp500 python 11_sector_training.py`.
 - Hiperparámetros adaptados por sector: `UNIVERSE=sp500 python 12_sector_tuning.py` (completo) y `SKIP_LGBM=1 python 12_sector_tuning.py` (universo completo, solo variantes lineales).
+- Experimento Darwinex (600 mayores, costes CFD, LambdaRank): `STAGE=disc python 13_darwinex.py`, después `STAGE=hold` y `STAGE=eval`; piloto: `python pilot/src/p11_darwinex.py`.

@@ -36,6 +36,7 @@ python 09_sectors.py         # Sectores inferidos (reenlace de ids + comovimient
 python 10_sector_strategies.py  # Estrategia aplicada dentro de cada sector (IC y long-short por quintiles)
 python 11_sector_training.py   # Entrenamiento separado por sector frente al modelo común
 SKIP_LGBM=1 python 12_sector_tuning.py  # Modelos por sector con hiperparámetros adaptados (A escala, B rejilla, C Bayes empírico)
+STAGE=disc python 13_darwinex.py; STAGE=hold python 13_darwinex.py; STAGE=eval python 13_darwinex.py  # Experimento Darwinex (600 mayores, costes CFD, LambdaRank)
 ```
 
 `src/common.py` contiene utilidades (Newey-West, BH, DSR, PBO-CSCV, registro de intentos);
