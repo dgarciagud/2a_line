@@ -297,6 +297,173 @@ Tabla: `results/p10_sector_hiperparametros.csv`.
 - **Comisión.** La comisión implícita de Darwinex (0,02 USD/acción) es de 2,3 pb de mediana con los precios reales, por debajo del escenario base.
 - **Financiación.** Lo que decide el resultado neto es la financiación del CFD: sin ella el Sharpe neto es 1,21; con un 3 % anual por pata se vuelve negativo.
 
+### 5 septies. Cribado univariante en el periodo más reciente (2018–2021)
+
+`p12_screening.py`, tabla `results/p12_cribado_reciente.csv`. Se repite la fase 1 sobre los miembros reales del S&P 500 (48 meses), con cada característica solo donde existe (sin imputar). Al IC de Spearman se añaden dos IC de Pearson:
+- **sobre valores**: característica y retorno winsorizados al 1 %/99 % en cada mes;
+- **rango-retorno**: rango de la característica frente al retorno sin transformar, comparable con CPZ.
+
+Quedan fuera LT_Rev (sin datos) y r36_13 (solo 2020–2021).
+
+| Característica (signo esperado) | Spearman IC (t) | Pearson valores IC (t) | Pearson rango IC (t) | Top 500 CPZ 1967–2003: Spearman IC (t) | Top 500 CPZ 2004–2016: Spearman IC (t) |
+|---|---|---|---|---|---|
+| RNA (+) | **0,036 (2,1)** | 0,025 (1,7) | 0,032 (1,9) | 0,008 (1,3) | 0,008 (1,0) |
+| AT (−) | −0,032 (−1,9) | −0,025 (−1,5) | −0,027 (−1,7) | 0,000 (0,0) | −0,009 (−1,3) |
+| C (+) | 0,028 (1,8) | 0,025 (1,8) | 0,029 (1,9) | 0,007 (1,2) | 0,005 (0,5) |
+| OP (+) | 0,025 (1,7) | 0,002 (0,3) | 0,023 (1,6) | 0,014 (2,4) | 0,017 (2,2) |
+| ATO (+) | 0,025 (1,7) | 0,015 (1,5) | 0,025 (1,8) | 0,008 (1,3) | 0,009 (1,1) |
+| PROF (+) | 0,023 (1,7) | −0,000 (0,0) | 0,020 (1,6) | 0,018 (2,6) | 0,020 (1,8) |
+| ST_REV (−) | −0,034 (−1,5) | −0,039 (−1,8) | −0,035 (−1,7) | −0,041 (−6,2) | −0,009 (−0,8) |
+| SUV (+) | 0,011 (1,2) | 0,013 (1,5) | 0,015 (1,7) | 0,022 (6,5) | 0,001 (0,2) |
+| r12_2 (+) | −0,022 (−0,8) | −0,026 (−0,9) | −0,025 (−0,9) | 0,041 (4,8) | 0,015 (1,1) |
+| BEME (+) | −0,044 (−1,5) | −0,030 (−1,1) | −0,034 (−1,2) | 0,010 (1,3) | −0,003 (−0,3) |
+
+- **Solo RNA pasa el cribado** (t ≥ 2 con el signo esperado), y ninguna característica sobrevive a BH. En el descubrimiento del top 500 pasaban 21. En su holdout 2004–2016 solo OP llega a t ≥ 2.
+- **Signo.** 26 de 44 características tienen el signo esperado, poco más que por azar (22). 24 de 44 coinciden en signo con el descubrimiento. La correlación entre los IC del piloto y los del descubrimiento entre características es −0,10, y 0,02 con el holdout: el ranking de qué funciona no se mantiene.
+- **Lo que queda con t ≥ 1,65 es rentabilidad y eficiencia**: RNA, OP, PROF, ATO, C y AT. Son señales contables. Momentum y value van al revés en 2018–2021 y la reversión pierde fuerza.
+- **Pearson frente a Spearman.**
+  - Con la característica en rango, Pearson y Spearman casi coinciden: los IC de las 44 características tienen una correlación de 0,97.
+  - Sobre valores la correlación baja a 0,83. Las señales de rentabilidad (OP, PROF, ROE, CF, DPI2A) pierden casi todo el IC en la versión de valores: lo que predice es la posición relativa de la empresa, no la magnitud de la ratio, que está dominada por extremos contables.
+  - Reversión, SUV y beta conservan o ganan algo en Pearson: en ellas la magnitud también informa.
+- **Potencia.** Con 48 meses, el error estándar del IC es de 0,015–0,03. Solo se detectarían IC ≥ 0,03–0,05: la mayoría de las señales del descubrimiento (0,01–0,04) no podrían distinguirse de cero aunque siguieran vigentes.
+
+### 5 octies. Sharpe de cada característica como factor long-short (2018–2021)
+
+`p13_factor_sharpe.py`, tabla `results/p13_sharpe_factores.csv`. Miembros del S&P 500, cartera equiponderada orientada según la hipótesis (signo 0 → +), cada característica solo donde existe. Neto = 8 pb por unidad de turnover + financiación CFD 2 × 1,5 % anual. Turnover = suma de |cambio de pesos| al mes (cada pata suma 1; máximo 4). Última columna: top 500 de CPZ, 2004–2016.
+
+| Característica (signo) | Q5−Q1 bruto | Q5−Q1 neto | D10−D1 bruto | D10−D1 neto | Turnover Q5−Q1 / D10−D1 | Q5−Q1 bruto 2004–16 |
+|---|---|---|---|---|---|---|
+| RNA (+) | 1,00 | 0,67 | 0,50 | 0,26 | 0,13 / 0,19 | 0,27 |
+| OP (+) | 0,93 | 0,56 | 0,89 | 0,61 | 0,11 / 0,16 | 0,64 |
+| C (+) | 0,92 | 0,57 | 0,65 | 0,41 | 0,11 / 0,13 | 0,25 |
+| ATO (+) | 0,89 | 0,49 | 0,70 | 0,41 | 0,08 / 0,10 | 0,28 |
+| CTO (+) | 0,86 | 0,49 | 0,53 | 0,26 | 0,06 / 0,08 | 0,25 |
+| PROF (+) | 0,85 | 0,40 | 0,61 | 0,28 | 0,11 / 0,13 | 0,47 |
+| AT (−) | 0,69 | 0,35 | 0,56 | 0,29 | 0,05 / 0,07 | 0,19 |
+| ST_REV (−) | 0,50 | 0,12 | 0,44 | 0,16 | 3,21 / 3,55 | 0,04 |
+| OL (+) | 0,47 | 0,09 | 0,46 | 0,16 | 0,07 / 0,09 | 0,15 |
+| CF (+) | 0,46 | 0,04 | 0,58 | 0,25 | 0,20 / 0,23 | 0,37 |
+| SUV (+) | 0,46 | −0,31 | 0,51 | −0,09 | 2,98 / 3,39 | −0,01 |
+| NI (−) | 0,45 | 0,07 | 0,62 | 0,23 | 0,16 / 0,22 | 0,41 |
+| ROE (+) | 0,44 | 0,12 | 0,21 | −0,01 | 0,16 / 0,21 | 0,30 |
+| ROA (+) | 0,43 | 0,21 | 0,49 | 0,30 | 0,14 / 0,19 | 0,20 |
+| PM (+) | 0,36 | 0,02 | 0,33 | 0,06 | 0,12 / 0,16 | 0,02 |
+| Spread (+) | 0,27 | −0,12 | 0,41 | 0,08 | 2,44 / 2,85 | −0,00 |
+| PCM (+) | 0,23 | −0,06 | 0,25 | −0,01 | 0,07 / 0,10 | 0,09 |
+| FC2Y (+) | 0,21 | −0,12 | −0,00 | −0,21 | 0,07 / 0,07 | 0,08 |
+| r2_1 (0) | 0,13 | −0,30 | −0,19 | −0,58 | 3,22 / 3,56 | 0,05 |
+| OA (−) | 0,08 | −0,40 | −0,05 | −0,39 | 0,26 / 0,30 | 0,07 |
+| NOA (−) | −0,03 | −0,47 | −0,06 | −0,37 | 0,11 / 0,16 | 0,41 |
+| LME (−) | −0,04 | −0,23 | −0,00 | −0,16 | 0,19 / 0,25 | 0,37 |
+| D2A (0) | −0,09 | −0,53 | 0,35 | 0,08 | 0,07 / 0,07 | −0,19 |
+| SGA2S (+) | −0,10 | −0,45 | −0,33 | −0,58 | 0,07 / 0,07 | 0,06 |
+| IdioVol (−) | −0,16 | −0,33 | −0,26 | −0,39 | 0,34 / 0,42 | 0,14 |
+| Resid_Var (−) | −0,17 | −0,52 | −0,23 | −0,51 | 2,32 / 2,80 | 0,15 |
+| Rel2High (+) | −0,18 | −0,37 | −0,27 | −0,42 | 1,49 / 1,94 | 0,05 |
+| Variance (−) | −0,25 | −0,48 | −0,29 | −0,49 | 2,01 / 2,50 | 0,02 |
+| AC (−) | −0,25 | −0,89 | −0,10 | −0,58 | 0,28 / 0,30 | 0,07 |
+| Investment (−) | −0,27 | −0,68 | 0,09 | −0,23 | 0,26 / 0,29 | −0,16 |
+| CF2P (+) | −0,31 | −0,51 | −0,12 | −0,30 | 0,21 / 0,27 | 0,26 |
+| LTurnover (−) | −0,32 | −0,54 | −0,29 | −0,47 | 1,12 / 1,30 | −0,04 |
+| r12_2 (+) | −0,32 | −0,51 | −0,26 | −0,42 | 0,91 / 1,13 | 0,10 |
+| E2P (+) | −0,33 | −0,61 | −0,03 | −0,30 | 0,21 / 0,27 | 0,47 |
+| D2P (+) | −0,38 | −0,69 | −0,50 | −0,77 | 0,13 / 0,17 | 0,43 |
+| Beta (−) | −0,39 | −0,53 | −0,44 | −0,56 | 0,33 / 0,42 | 0,09 |
+| MktBeta (−) | −0,39 | −0,53 | −0,45 | −0,55 | 0,31 / 0,38 | 0,06 |
+| S2P (+) | −0,45 | −0,69 | −0,32 | −0,54 | 0,09 / 0,13 | 0,28 |
+| r12_7 (+) | −0,51 | −0,72 | −0,44 | −0,61 | 1,25 / 1,50 | 0,05 |
+| Lev (0) | −0,56 | −1,13 | −0,31 | −0,74 | 0,07 / 0,08 | 0,46 |
+| Q (−) | −0,57 | −0,74 | −0,58 | −0,72 | 0,10 / 0,15 | 0,13 |
+| A2ME (+) | −0,59 | −0,78 | −0,59 | −0,74 | 0,10 / 0,11 | 0,22 |
+| BEME (+) | −0,60 | −0,79 | −0,53 | −0,68 | 0,11 / 0,17 | −0,07 |
+| DPI2A (−) | −0,77 | −1,27 | −0,69 | −1,00 | 0,22 / 0,25 | −0,00 |
+
+- **Ningún factor es significativo.** El mayor t es el de OP en deciles (1,65). Con 4 años, el error estándar de un Sharpe anual es ≈ 0,5, así que un Sharpe de 0,9 no se distingue de cero.
+- **Los mejores son contables de rentabilidad y eficiencia:** RNA, OP, C, ATO, CTO y PROF, con Sharpe bruto de 0,85–1,0 en quintiles. También eran de los más estables en 2004–2016 (Sharpe positivo, 0,25–0,64).
+- **Value, momentum y bajo riesgo dan Sharpe negativo** en 2018–2021.
+- **Quintiles frente a deciles.** Los deciles solo superan a los quintiles en 19 de 44 factores, y su media es menor (0,04 frente a 0,06 bruto). Con 500 acciones, un decil son 50 por pata: más riesgo idiosincrático y más turnover, sin señal suficiente en los extremos que lo compense.
+- **Costes.** Las señales contables apenas rotan (turnover 0,05–0,25 al mes), así que los costes de transacción casi no les afectan. Sí les afecta la financiación del CFD, que quita 0,3–0,4 de Sharpe. Las de mercado (ST_REV, SUV, r2_1, Spread, volatilidad) rotan 2–3,5 al mes y pierden casi todo tras costes.
+
+### 5 nonies. Las características dentro de cada sector (2018–2021)
+
+`p14_sector_factors.py`, tablas `results/p14_factores_intrasector.csv`, `p14_ic_matriz.csv`, `p14_t_matriz.csv` y `p14_ic_por_sector_detalle.csv`. Sector FF12 por SIC; un sector cuenta en un mes si tiene al menos 15 acciones con dato (quedan fuera Durbl y Telcm). Todo orientado según la hipótesis. El IC intra-sector es la media de los IC de cada sector ponderada por nº de acciones: mide la señal una vez neutralizado el sector. La cartera Q5−Q1 neutral forma los quintiles dentro de cada sector. El neto descuenta 8 pb por unidad de turnover, sin financiación (Darwinex Zero).
+
+| Característica (signo) | IC global (t) | IC intra-sector (t) | Sectores con IC>0 | Sharpe Q5−Q1 global, bruto | Sharpe Q5−Q1 neutral, bruto / neto |
+|---|---|---|---|---|---|
+| ST_REV (−) | 0,036 (1,6) | **0,043 (2,4)** | 9 de 10 | 0,50 | **0,91 / 0,65** |
+| RNA (+) | 0,038 (2,3) | 0,025 (1,9) | 8 de 9 | 1,00 | **1,01 / 0,99** |
+| PM (+) | 0,020 (1,3) | 0,027 (1,8) | 7 de 9 | 0,36 | 0,54 / 0,52 |
+| C (+) | 0,029 (1,7) | 0,017 (1,7) | 9 de 10 | 0,92 | 0,57 / 0,54 |
+| AT (−) | 0,032 (1,9) | 0,023 (1,6) | 8 de 10 | 0,69 | 0,59 / 0,58 |
+| ROE (+) | 0,028 (1,5) | 0,017 (1,5) | 7 de 10 | 0,44 | 0,67 / 0,64 |
+| OL (+) | 0,003 (0,2) | 0,014 (1,5) | 6 de 8 | 0,47 | 0,82 / 0,81 |
+| PROF (+) | 0,021 (1,5) | 0,020 (1,4) | 7 de 8 | 0,85 | 0,67 / 0,66 |
+| OP (+) | 0,026 (1,7) | 0,011 (0,8) | 6 de 10 | 0,93 | 0,59 / 0,57 |
+| ATO (+) | 0,026 (1,7) | 0,009 (0,9) | 5 de 10 | 0,89 | 0,23 / 0,21 |
+| CTO (+) | 0,026 (1,5) | 0,012 (0,9) | 6 de 10 | 0,86 | 0,40 / 0,39 |
+| SUV (+) | 0,012 (1,2) | 0,003 (0,3) | 6 de 10 | 0,46 | 0,04 / −0,46 |
+| BEME (+) | −0,043 (−1,4) | −0,027 (−1,1) | 1 de 10 | −0,60 | −0,43 / −0,44 |
+| r12_2 (+) | −0,022 (−0,8) | −0,025 (−1,0) | 3 de 10 | −0,32 | −0,31 / −0,37 |
+| DPI2A (−) | −0,027 (−1,8) | −0,027 (−2,3) | 2 de 10 | −0,77 | −1,01 / −1,05 |
+
+- **Sector a sector no hay patrón.** De 428 combinaciones característica × sector, 16 tienen t ≥ 2 y otras 16 t ≤ −2: simétrico y del orden de lo esperable por azar con tantas pruebas. Salud acumula más casos positivos (4, todos contables: ATO, CTO, OL…) y ningún sector destaca de forma consistente. Ningún sector tiene IC medio distinto de cero entre las 44 características (entre −0,007 y +0,005).
+- **Neutralizar el sector separa dos grupos de señales.**
+  - *Ganan dentro del sector:*
+    - La **reversión a corto plazo**: el IC sube de 0,036 a 0,043 y es la única significativa intra-sector, positiva en 9 de 10 sectores. Su cartera neutral casi duplica el Sharpe de la global (0,91 frente a 0,50), con 0,65 neto pese a rotar 3,2 al mes. Es lo mismo que se vio en CPZ (sección 8 ter, punto 5 de `INFORME_2A.md`).
+    - Los **márgenes** (PM, ROE, OL), cuyas diferencias entre sectores son estructurales y meten ruido en la ordenación global.
+  - *Pierden dentro del sector* las **ratios de eficiencia y de activo** (ATO, CTO, OP, C, AT). Buena parte de su IC global venía de favorecer unos sectores sobre otros, no de elegir empresas.
+- **RNA** sigue siendo la señal contable más sólida: neutral por sector mantiene Sharpe ≈ 1,0 bruto y neto, aunque su IC baja a t 1,9.
+- Value y momentum siguen negativos también dentro del sector; DPI2A va significativamente contra la hipótesis.
+- Todo esto se observa mirando 2018–2021. Cualquier selección de señales a partir de aquí necesita un periodo de validación posterior.
+
+### 5 decies. Características neutralizadas por sector (2018–2021)
+
+`p15_sector_neutral.py`, tabla `results/p15_factores_neutralizados.csv`. Neutralización de la señal: cada mes la característica se convierte en su rango dentro del sector, centrado en cero. Así cada sector tiene la misma distribución y desaparece la apuesta entre sectores. Después se usa todo el S&P 500 a la vez: IC con el retorno y con el retorno neutralizado (menos la media de su sector), y Q5−Q1 sobre la señal neutralizada. Neto a 8 pb sin financiación.
+
+| Característica (signo) | IC Spearman sin neutralizar (t) | IC Spearman neutralizado (t) | IC Pearson, señal y retorno neutralizados (t) | Sharpe Q5−Q1 sin neutralizar | Sharpe Q5−Q1 neutralizado, bruto / neto |
+|---|---|---|---|---|---|
+| ST_REV (−) | 0,033 (1,5) | **0,040 (2,3)** | **0,039 (2,4)** | 0,50 | **0,86 / 0,61** |
+| AT (−) | 0,032 (1,9) | 0,022 (1,6) | 0,020 (1,4) | 0,69 | 0,66 / 0,65 |
+| RNA (+) | 0,036 (2,1) | 0,020 (1,6) | 0,019 (1,4) | 1,00 | 0,76 / 0,73 |
+| OL (+) | 0,009 (0,5) | 0,016 (1,7) | 0,019 (1,8) | 0,47 | 0,72 / 0,70 |
+| PROF (+) | 0,023 (1,7) | 0,018 (1,4) | 0,019 (1,6) | 0,85 | 0,77 / 0,75 |
+| PM (+) | 0,019 (1,2) | 0,021 (1,6) | 0,015 (1,1) | 0,36 | 0,38 / 0,36 |
+| C (+) | 0,028 (1,8) | 0,015 (1,6) | 0,016 (1,7) | 0,92 | 0,40 / 0,38 |
+| OP (+) | 0,025 (1,7) | 0,009 (0,8) | 0,012 (0,9) | 0,93 | 0,74 / 0,72 |
+| ATO (+) | 0,025 (1,7) | 0,007 (0,8) | 0,011 (1,2) | 0,89 | 0,37 / 0,35 |
+| CTO (+) | 0,026 (1,5) | 0,012 (1,0) | 0,014 (1,2) | 0,86 | 0,40 / 0,39 |
+| SUV (+) | 0,011 (1,2) | 0,004 (0,5) | 0,006 (0,8) | 0,46 | 0,02 / −0,49 |
+| BEME (+) | −0,044 (−1,5) | −0,026 (−1,1) | −0,022 (−0,9) | −0,60 | −0,47 / −0,49 |
+| r12_2 (+) | −0,022 (−0,8) | −0,027 (−1,1) | −0,030 (−1,2) | −0,32 | −0,36 / −0,42 |
+| DPI2A (−) | −0,025 (−1,8) | −0,025 (−2,2) | −0,024 (−2,1) | −0,77 | −0,88 / −0,92 |
+
+- **Solo ST_REV es significativa una vez neutralizada**: la reversión respecto al sector. Su Sharpe sube de 0,50 a 0,86 bruto y aguanta 0,61 neto.
+- **Las señales contables de eficiencia y de activo pierden la mitad o más de su IC** (OP, ATO, CTO, C, RNA): parte de lo que parecía selección de empresas era apuesta por sectores. RNA, PROF, OP y AT conservan un Sharpe neutral de 0,65–0,77, sin significación.
+- **Los márgenes y el apalancamiento operativo (OL, PM) ganan con la neutralización.**
+- **Spearman y Pearson coinciden** con la señal neutralizada: entre características, sus IC tienen una correlación de 0,97.
+- **En media no cambia el Sharpe** de los 44 factores (0,06 en ambos casos): la neutralización reordena qué funciona, no crea señal.
+- Es coherente con el análisis sector a sector de la sección 5 nonies; las dos formas de neutralizar dan prácticamente lo mismo.
+
+### 5 undecies. Q5−Q1 neutralizado por sector, 1971–2021
+
+`p16_neutral_series.py`, figura `results/figures/p16_q5q1_neutral_1971_2021.png`, Sharpe por tramo en `results/p16_q5q1_neutral_sharpe.csv`. Misma construcción que la sección 5 decies (rango dentro del sector, quintiles en todo el universo, bruto, orientado según la hipótesis), en tres tramos unidos:
+- 1971–2003 y 2004–2016: top 500 de CPZ, con sectores inferidos desde julio de 1971;
+- 2017–2021: S&P 500 real (AlgoSeek + EDGAR).
+
+| Grupo | Sharpe 1971–2003 | Sharpe 2004–2016 | Sharpe 2018–2021 |
+|---|---|---|---|
+| ST_REV | 1,21 | 0,17 | 0,86 |
+| SUV | 1,07 | 0,02 | 0,02 |
+| r12_7 / r12_2 | 1,03 / 0,63 | 0,04 / 0,08 | −0,57 / −0,36 |
+| NI | 0,83 | 0,41 | 0,40 |
+| PROF | 0,41 | 0,58 | 0,77 |
+| OP / RNA / ATO | 0,28 / 0,06 / 0,14 | 0,33 / 0,24 / 0,38 | 0,74 / 0,76 / 0,37 |
+| BEME / Q / D2P | 0,45 / 0,36 / 0,31 | −0,02 / 0,21 / 0,38 | −0,47 / −0,50 / −0,48 |
+
+- **Lo más fuerte del descubrimiento es lo que más se ha debilitado.** Reversión, SUV, momentum y value suben con fuerza hasta 2003 y se aplanan o caen después; la reversión repunta en 2018–2021.
+- **La rentabilidad contable es el único grupo que mejora con el tiempo** (PROF, OP, RNA, ATO, C, márgenes). PROF es la más constante en los tres tramos.
+- Encaja con el arbitraje de las anomalías tras su publicación. También advierte que elegir señales por su historia larga habría llevado a las equivocadas.
+
 ## 6. Conclusiones
 
 1. **Viabilidad de datos.** Con datos gratuitos (AlgoSeek para precios y EDGAR para fundamentales) se reconstruyen 45 de las 46 características. Además se hace de forma **más limpia que CPZ en lo contable**: point-in-time, con la fecha real de presentación. El coste está en el enlace ticker → CIK, que necesita revisión manual en ~5 % de los valores (reutilización de tickers, holdings).
@@ -337,6 +504,11 @@ pilot/src/p8_sectors.py          # resultados por sector (SIC de EDGAR -> FF12)
 pilot/src/p9_sector_training.py  # modelos entrenados por sector frente al modelo común
 pilot/src/p10_sector_tuning.py   # modelos por sector con hiperparámetros adaptados (A, B, C)
 pilot/src/p11_darwinex.py       # experimento Darwinex: rank_xendcg/lambdarank, bandas y costes CFD
+pilot/src/p12_screening.py      # cribado univariante 2018-2021 con IC de Spearman y Pearson
+pilot/src/p13_factor_sharpe.py  # Sharpe de cada característica: Q5-Q1 y D10-D1, bruto y neto
+pilot/src/p14_sector_factors.py # IC y carteras de cada característica dentro de cada sector
+pilot/src/p15_sector_neutral.py # características neutralizadas por sector (rango dentro del sector)
+pilot/src/p16_neutral_series.py # Q5-Q1 neutralizado por sector 1971-2021 y figura
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.
