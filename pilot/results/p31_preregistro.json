@@ -1,0 +1,32 @@
+{
+ "estudio": "p31 · diagnóstico: ¿queda prima de factores en grandes compañías de EE. UU. desde 2012?",
+ "fecha_registro": "2026-12-20",
+ "estado": "congelado antes de calcular; solo se abrió un archivo de prueba (JKP be_me mega) para ver el formato",
+ "pregunta": "Si la falta de factores generalizables es del mercado (primas pequeñas o nulas en grandes compañías tras 2012) o de nuestro proceso",
+ "datos": {
+  "JKP": "jkpfactors.com, 153 factores de EE. UU., carteras por grupo de tamaño mega y large (ficheros public/factor/[usa]_[factor]_[size]), rentabilidad mensual larga-corta con el signo de JKP. Licencia CC BY-NC 4.0: uso de investigación (TFM)",
+  "OSAP": "Hugging Face OpenSourceAP/CrossSection, release 2026.10: PredictorAltPorts_LiqScreen_ME_gt_NYSE20pct (filtro de tamaño > percentil 20 de la NYSE) y PredictorAltPorts_DecilesVW (deciles ponderados por capitalización), cartera LS, con el signo del artículo original; solo predictores (no placebos). Licencia CC BY 4.0",
+  "temas": "asignación de factores a los 13 temas de JKP según su documentación o repositorio público"
+ },
+ "periodos": {"reciente": "2012-01 a 2025-12 (168 meses)", "anterior": "1990-01 a 2011-12 (264 meses)"},
+ "medidas": [
+  "M1: % de factores con t NW(6) > 2 (prima positiva) en el periodo reciente; se espera ~2,3 % por azar",
+  "M2: Sharpe medio por tema y global en el periodo reciente y en el anterior",
+  "M3: multifactor elegido por la teoría: media de los 13 temas (cada tema = media de sus factores), Sharpe bruto 2012-2025 en mega y en large; también la media simple de todos los factores",
+  "M4: los 17 factores de la v4 en OSAP con filtro de tamaño: Sharpe medio y cuántos con t > 2 en el periodo reciente",
+  "M5: cociente de degradación: rentabilidad media reciente / rentabilidad media anterior, por tema"
+ ],
+ "regla_diagnostico": {
+  "mercado": "EL PROBLEMA ES EL MERCADO si en JKP mega+large (media de ambos grupos) M1 <= 10 % y el multifactor M3 tiene Sharpe bruto < 0,3, y OSAP con filtro de tamaño no lo contradice (M1 <= 10 %)",
+  "prima_aprovechable": "HAY PRIMA APROVECHABLE si el multifactor M3 tiene Sharpe bruto >= 0,5 en mega o en large y al menos 3 temas tienen t NW(6) > 2 en el periodo reciente",
+  "intermedio": "en otro caso: primas modestas; el multifactor sería un componente más, no el núcleo del Darwin"
+ },
+ "avisos_estadisticos": [
+  "Todo es bruto: JKP y OSAP no dan costes ni rotación; neto sería menor (en grandes compañías, del orden de 0,5-2 puntos al año según la rotación del factor)",
+  "168 meses: error típico del Sharpe ~0,27; el diagnóstico se apoya en el conjunto de factores, no en uno",
+  "Los factores están correlacionados: el % con t > 2 no es una cuenta de pruebas independientes",
+  "No es nuestra cartera: carteras de terciles (JKP) o deciles (OSAP), sin neutralidad por sector ni por beta",
+  "Los grupos de tamaño de JKP no coinciden exactamente con la lista Darwinex (mega ~ las 400-450 mayores; large, la siguiente franja)"
+ ],
+ "regla": "no se cambian umbrales tras ver los datos; cualquier desviación se documenta"
+}

@@ -1,0 +1,31 @@
+            factor  previo  corr    lo   hi  meses  admitido
+                BM    True  0.75  0.67 0.81    168      True
+                EP    True  0.81  0.75 0.85    168      True
+       PayoutYield    True  0.59  0.48 0.68    168      True
+               RoE    True  0.70  0.62 0.77    168      True
+        IdioVolAHT    True  0.82  0.77 0.87    168      True
+            Mom12m    True  0.78  0.72 0.84    168      True
+            High52    True  0.84  0.79 0.88    168      True
+  EarningsSurprise    True  0.51  0.38 0.61    168      True
+   RevenueSurprise    True  0.58  0.47 0.68    168      True
+       AssetGrowth    True  0.62  0.51 0.70    168      True
+          grcapx3y    True  0.49  0.37 0.60    168     False
+               NOA   False  0.49  0.37 0.60    168     False
+   ChAssetTurnover   False  0.24  0.09 0.37    168     False
+        Investment   False -0.05 -0.20 0.10    168     False
+GrSaleToGrOverhead   False  0.18  0.03 0.32    168     False
+             ChNWC   False  0.03 -0.12 0.18    168     False
+             ChTax   False  0.58  0.47 0.67    168      True
+            PctAcc   False  0.37  0.24 0.50    168     False
+                PS   False   NaN   NaN  NaN      0     False
+                GP   False  0.49  0.36 0.60    168     False
+          Accruals   False  0.28  0.13 0.41    168     False
+    NetDebtFinance   False  0.27  0.12 0.40    168     False
+        LRreversal   False  0.82  0.77 0.87    168      True
+         MomSeason   False  0.56  0.45 0.66    168      True
+        Coskewness   False  0.71  0.63 0.78    168      True
+        ReturnSkew   False  0.61  0.50 0.70    168      True
+       VolumeTrend   False  0.51  0.39 0.62    168      True
+       Illiquidity   False  0.62  0.51 0.70    168      True
+   PriceDelaySlope   False  0.08 -0.08 0.23    164     False
+admitidos 17

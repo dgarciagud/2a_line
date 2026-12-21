@@ -1,0 +1,33 @@
+{
+ "sum_weights": 0.0,
+ "gross": 1.9999999999999998,
+ "long": 1.0,
+ "short": -1.0,
+ "n_long": 336,
+ "n_short": 329,
+ "max_abs_weight": 0.012170895215282562,
+ "sector_sums": {
+  "Consumo b\u00e1sico": 0.0,
+  "Consumo discrecional": -3.469446951953614e-18,
+  "Energ\u00eda": 0.0,
+  "Finanzas": 5.204170427930421e-18,
+  "Industriales": -3.469446951953614e-18,
+  "Inmobiliario": 0.0,
+  "Materiales": 0.0,
+  "Salud": -1.734723475976807e-18,
+  "Servicios de comunicaci\u00f3n": 1.734723475976807e-18,
+  "Tecnolog\u00eda de la informaci\u00f3n": 0.0,
+  "Utilities": 0.0
+ },
+ "ex_ante_beta": 1.1102230246251565e-16,
+ "impl_cost_bps_nav": 18.909422862104016,
+ "coverage_factors": {
+  "momentum": 0.98796992481203,
+  "value": 0.9473684210526315,
+  "quality": 0.9338345864661655,
+  "investment": 0.9834586466165414,
+  "low_risk": 0.98796992481203,
+  "fund_momentum": 0.9593984962406015
+ },
+ "coverage_composite": 0.9849624060150376
+}

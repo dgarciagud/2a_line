@@ -1,0 +1,9 @@
+/home/user/replica_muse1/parte2/replica/study_v3_2026-12-15/scripts/v3.py:90: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  arreglo += [k for f, k in tr[t] if pd.Timestamp(base) < f <= pd.Timestamp(filed) + pd.Timedelta(days=45)
+/home/user/replica_muse1/parte2/replica/study_v3_2026-12-15/scripts/v3.py:90: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  arreglo += [k for f, k in tr[t] if pd.Timestamp(base) < f <= pd.Timestamp(filed) + pd.Timedelta(days=45)
+fund (120848, 31)
+
+real	1m48.009s
+user	3m21.669s
+sys	0m1.680s

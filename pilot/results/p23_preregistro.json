@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-14",
+ "unidad": "compuesto de cada una de las 7 familias de p22 (bruto y limpio)",
+ "aviso": "2017-2026 ya visto; con 7 pruebas el Sharpe máximo esperado por azar en 10 años es ~0,6",
+ "candidata_si": [
+  "(a) IC limpio CPZ 1967-2016 (500 mayores) con t > 2",
+  "(b) en el S&P 2017-2026, versión limpia: mismo signo y alfa FF5+UMD+BAB 2018-01..2026-09 con q de Benjamini-Hochberg < 0,10 sobre las 7 familias (se informa también t > 3 de HLZ)"
+ ],
+ "uso": "una candidata no pasa a operar: solo informa la revisión de familias, que se prueba en la simulación desde 2027",
+ "costes": "0,02 $/acción + 3 pb half-spread, sin swaps (Darwinex Zero)"
+}

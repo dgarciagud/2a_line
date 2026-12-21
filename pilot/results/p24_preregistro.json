@@ -1,0 +1,35 @@
+{
+ "estudio": "p24 · medida del sesgo de supervivencia en una cartera tipo v4 (Muse1) con AlgoSeek 2018-2021",
+ "fecha": "2026-12-16",
+ "escrito_antes_de_ver_resultados": true,
+ "pregunta": "¿Cuánto cambia el resultado de una cartera tipo v4 al quitar las empresas que hoy ya no cotizan o que no están en la lista actual de Darwinex?",
+ "datos": {
+  "precios": "AlgoSeek diario S&P 500 2017-01-03..2021-12-31 (repositorio de Jansen): incluye cada acción mientras pertenece al índice, también las deslistadas. Retornos con close*adj_factor; precio real = close; volumen real = volume; splits por vol_adj_factor.",
+  "mercado": "SPY de Yahoo (Adj Close), misma descarga que la réplica de Muse1.",
+  "fundamentales": "SEC companyfacts del piloto (708 CIK), con la lógica de Muse1: build_fundamentals.snapshot y factores_v4.foto; hechos con filed <= fecha - 1.",
+  "acciones": "shares_pit del piloto (portada dei o diluidas), última con filed <= fecha - 1 y fin de periodo de menos de 400 días; llevada a base real con vol_adj_factor.",
+  "sector": "FF12 por SIC de EDGAR (p8), igual para todos los brazos.",
+  "enlace sec_id-CIK": "results/p4_enlaces_secid_cik.csv"
+ },
+ "brazos": {
+  "TODOS": "miembros del índice en la fecha de señal (cotizan en AlgoSeek ese día y el siguiente)",
+  "COTIZAN_HOY": "TODOS ∩ CIK con precio hoy en Hugging Face (p17_mapeo_tickers, ticker no vacío)",
+  "LISTA_DARWINEX": "TODOS ∩ CIK de la lista Darwinex del 14-12-2026 (ticker_cik.json de Muse1); es el universo de v4"
+ },
+ "factores": "Los 14 de los 17 admitidos en v4 que se pueden calcular con datos desde 2017: BM, EP, PayoutYield, RoE, IdioVolAHT, Mom12m, High52, EarningsSurprise, RevenueSurprise, AssetGrowth, ChTax, Coskewness, ReturnSkew, Illiquidity. Fuera: LRreversal, MomSeason y VolumeTrend (necesitan de 2 a 5 años de historia). Definiciones y signos de Muse1.",
+ "pesos": "Prior de Muse1 (prior.json) restringido a los 14 (media y submatriz R); actualización anual con los retornos de factor propios de cada brazo; pesos() de cartera_v4 (sin negativos, máximo 10 %).",
+ "cartera": "La de v4 sin cambios: normalización de cartera_v4.normaliza, 100 largos y 100 cortos con permanencia 150, bruto 100 %, máximo 1 %, banda 0,125 %, neutral por sector y beta, ejecución al cierre siguiente, coste 0,02 USD/acción con precio real + 6 pb (máx. 40 pb), financiación 0.",
+ "periodo": "Señales a fin de mes de 2018-01-31 a 2021-11-30; retornos de febrero de 2018 a diciembre de 2021 (47 meses).",
+ "metrica_principal": "Diferencia mensual de retorno neto TODOS − LISTA_DARWINEX: media anualizada y t de Newey-West (3 retardos), dos colas. Secundaria: TODOS − COTIZAN_HOY. También Sharpe neto de cada brazo.",
+ "lectura": {
+  "diferencia con |t| < 2": "no se detecta sesgo con esta muestra; el intervalo dice cuánto podría ser",
+  "TODOS peor con t <= -2": "el resultado de v4 está inflado por la supervivencia",
+  "TODOS mejor con t >= 2": "la supervivencia penaliza a v4"
+ },
+ "limites": [
+  "Solo 47 meses y 14 de 17 factores; no es una réplica de v4 sino una medida del sesgo con su método.",
+  "AlgoSeek deja de seguir una acción cuando sale del índice: la pérdida posterior a la salida (p. ej. una quiebra tras salir del índice) no se ve.",
+  "Las entradas al índice no tienen historia previa en AlgoSeek, así que les faltan las características de precio durante su primer año; afecta igual a todos los brazos.",
+  "Cuenta como una prueba nueva."
+ ]
+}

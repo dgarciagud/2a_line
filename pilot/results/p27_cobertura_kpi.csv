@@ -1,0 +1,665 @@
+ticker,sector,grupo,RPO (cartera de pedidos),Ingreso diferido,Inventario,I+D,Pagos en acciones,Capex,Depósitos (bancos),Margen intereses (bancos),Provisiones crédito,Siniestros (seguros),Primas (seguros)
+A,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+AA,Materiales,Materiales,False,False,True,True,True,True,False,False,False,False,False
+AAP,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+AAPL,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,False,False,False,False
+ABBV,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+ABT,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+ACHC,Salud,Equipos y servicios sanitarios,False,True,True,False,True,True,False,True,False,False,False
+ACM,Industriales,Bienes de capital,True,True,False,False,True,True,False,True,False,False,False
+ACN,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+ADBE,Tecnología de la información,Software y servicios,True,True,False,False,True,True,False,False,False,False,False
+ADI,Tecnología de la información,Semiconductores y equipos,False,False,True,True,True,True,False,False,False,False,False
+ADM,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,True,True,True,False,False,False,True,False
+ADP,Industriales,Servicios comerciales y profesionales,False,True,False,True,True,False,False,False,False,False,False
+ADSK,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,True,False,False,False
+AEP,Utilities,Utilities,True,True,False,False,True,True,False,False,False,False,False
+AFG,Finanzas,Seguros,False,False,False,False,True,False,False,False,False,True,True
+AFL,Finanzas,Seguros,False,False,False,False,False,False,False,False,True,True,True
+AGCO,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+AIG,Finanzas,Seguros,False,False,False,False,True,False,False,False,True,True,True
+AIZ,Finanzas,Seguros,False,True,False,False,True,True,False,False,False,True,True
+AJG,Finanzas,Seguros,True,True,False,False,True,True,False,False,False,False,True
+AKAM,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+ALB,Materiales,Materiales,False,True,True,True,True,True,False,False,False,False,False
+ALGN,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,True,False,False
+ALK,Industriales,Transporte,False,True,True,False,True,True,False,False,False,False,False
+ALL,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+ALLY,Finanzas,Servicios financieros,False,True,False,False,True,False,True,True,True,True,True
+ALNY,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+AMAT,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+AMD,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,True,False,False,False
+AME,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+AMG,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+AMGN,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+AMKR,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+AMP,Finanzas,Servicios financieros,False,True,False,False,True,False,True,False,True,True,True
+AMT,Inmobiliario,REITs de renta variable,False,True,False,False,True,True,False,False,False,False,False
+AMZN,Consumo discrecional,Distribución y retail discrecional,True,True,True,False,True,True,False,False,False,False,False
+AN,Consumo discrecional,Distribución y retail discrecional,True,True,True,False,True,True,False,False,False,False,False
+ANET,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+AON,Finanzas,Seguros,False,True,False,False,True,True,False,False,False,False,False
+AOS,Industriales,Bienes de capital,False,True,True,True,True,False,False,False,False,False,False
+APA,Energía,Energía,False,False,True,False,True,False,False,False,False,False,False
+APD,Materiales,Materiales,True,True,True,True,True,True,False,False,False,False,False
+APH,Tecnología de la información,Hardware y equipos tecnológicos,False,False,True,True,True,True,False,False,False,False,False
+ARCC,Finanzas,Servicios financieros,False,False,False,False,False,False,False,False,False,False,False
+ARES,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+ARMK,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,False,False,False,False,False,False
+ARW,Tecnología de la información,Hardware y equipos tecnológicos,False,False,True,False,True,True,False,True,False,False,False
+ARWR,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+ASH,Materiales,Materiales,False,False,True,True,True,True,False,True,False,False,False
+AVGO,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+AVTR,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,False,False
+AVY,Materiales,Materiales,False,True,True,True,True,True,False,False,False,False,False
+AWI,Industriales,Bienes de capital,False,False,True,True,True,True,False,False,False,False,False
+AWK,Utilities,Utilities,False,True,False,False,True,True,False,False,False,False,False
+AXON,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,True,False,False
+AXP,Finanzas,Servicios financieros,False,True,False,False,True,True,True,True,True,False,False
+AXTA,Materiales,Materiales,False,False,True,True,True,True,False,False,False,False,False
+AYI,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+AZO,Consumo discrecional,Distribución y retail discrecional,False,False,False,False,True,True,False,True,False,False,False
+AZTA,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,True,False,False
+BA,Industriales,Bienes de capital,True,True,False,True,True,True,False,False,True,False,False
+BAC,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+BAH,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,True,False,False,False,False,False
+BALL,Materiales,Materiales,True,True,True,True,True,True,False,False,False,False,False
+BAX,Salud,Equipos y servicios sanitarios,True,True,True,True,True,False,False,True,False,False,False
+BBY,Consumo discrecional,Distribución y retail discrecional,True,True,True,False,True,True,False,False,False,False,False
+BC,Consumo discrecional,Bienes duraderos y confección,True,True,True,True,True,True,False,False,False,False,False
+BDX,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+BEN,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+BFAM,Consumo discrecional,Servicios al consumidor,False,True,False,False,True,True,True,True,False,False,False
+BIIB,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+BILL,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,True,True,False,False
+BIO,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,True,False,False
+BJ,Consumo básico,Distribución y retail básico,True,True,True,False,True,True,False,False,False,False,False
+BKNG,Consumo discrecional,Servicios al consumidor,False,False,False,False,True,True,False,False,False,False,False
+BKR,Energía,Energía,True,True,True,True,True,False,False,True,False,False,False
+BL,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+BLDR,Industriales,Bienes de capital,False,True,True,False,True,True,False,False,False,False,False
+BLK,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+BMRN,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+BMY,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,False,True,True,True,True,False,False,False,False,False
+BNY,Finanzas,Servicios financieros,False,True,False,False,True,True,True,True,True,False,False
+BR,Industriales,Servicios comerciales y profesionales,False,True,True,False,True,True,False,False,False,False,False
+BRKb,Finanzas,Seguros,False,False,True,False,False,True,False,False,False,False,False
+BRKR,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+BRO,Finanzas,Seguros,False,True,False,False,True,True,False,False,False,True,True
+BSX,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+BURL,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+BWA,Consumo discrecional,Automóviles y componentes,False,True,True,True,True,False,False,True,False,False,False
+BX,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+BYD,Consumo discrecional,Servicios al consumidor,False,False,True,False,True,True,False,False,False,False,False
+C,Finanzas,Bancos,False,False,False,False,False,True,True,True,True,True,True
+CABO,Servicios de comunicación,Medios y entretenimiento,False,True,True,False,True,True,True,False,False,False,False
+CACC,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,True,True,True
+CACI,Industriales,Servicios comerciales y profesionales,True,True,True,False,True,False,False,False,False,False,False
+CAG,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,True,False,False,False
+CAH,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,False,False
+CAR,Industriales,Transporte,False,True,False,False,True,False,False,False,False,False,False
+CARR,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+CASY,Consumo básico,Distribución y retail básico,False,True,True,False,True,True,False,True,False,False,False
+CAT,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,True,False,False
+CB,Finanzas,Seguros,False,False,False,False,False,False,False,True,False,True,True
+CBRE,Inmobiliario,Gestión y desarrollo inmobiliario,False,True,False,False,True,True,False,True,False,False,False
+CC,Materiales,Materiales,True,True,True,True,True,True,False,True,False,False,False
+CCI,Inmobiliario,REITs de renta variable,True,True,False,False,True,False,False,False,False,False,False
+CCK,Materiales,Materiales,False,True,True,True,True,True,False,False,False,False,False
+CCL,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+CDNS,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+CDW,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,False,True,True,False,True,False,False,False
+CE,Materiales,Materiales,True,False,True,True,True,True,False,False,False,False,False
+CF,Materiales,Materiales,True,False,True,False,True,True,False,False,False,False,False
+CFG,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+CFR,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+CG,Finanzas,Servicios financieros,False,True,False,False,True,True,False,False,False,False,False
+CGNX,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,False,False,False,False
+CHD,Consumo básico,Productos del hogar y personales,False,False,True,True,True,True,False,False,False,False,False
+CHDN,Consumo discrecional,Servicios al consumidor,True,True,True,True,True,True,False,True,False,False,False
+CHE,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,False,False
+CHRW,Industriales,Transporte,False,False,False,False,True,True,False,False,False,False,False
+CHTR,Servicios de comunicación,Medios y entretenimiento,False,True,False,False,True,True,False,True,False,False,False
+CHWY,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,False,False,False,False,False,False
+CI,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,True,True
+CIEN,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+CINF,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+CL,Consumo básico,Productos del hogar y personales,False,False,True,True,True,True,False,False,False,False,False
+CLX,Consumo básico,Productos del hogar y personales,False,False,True,True,True,True,False,False,False,False,False
+CMCSA,Servicios de comunicación,Medios y entretenimiento,False,True,False,False,True,True,False,False,False,False,False
+CME,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+CMG,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+CMI,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+CMS,Utilities,Utilities,False,False,False,False,False,True,False,False,True,False,False
+CNC,Salud,Equipos y servicios sanitarios,False,True,False,False,True,True,False,False,False,True,True
+CNP,Utilities,Utilities,True,True,False,False,False,True,False,True,False,False,False
+COF,Finanzas,Servicios financieros,False,False,False,False,True,True,True,True,True,False,False
+COHR,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,False,False,False,False
+COIN,Finanzas,Servicios financieros,False,False,False,True,True,True,False,False,False,False,False
+COLM,Consumo discrecional,Bienes duraderos y confección,False,False,True,False,True,True,False,False,False,False,False
+COO,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+COP,Energía,Energía,True,True,True,True,True,False,False,False,False,False,False
+COR,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,False,False
+COST,Consumo básico,Distribución y retail básico,False,True,True,False,True,True,False,False,False,False,False
+CPAY,Finanzas,Servicios financieros,False,True,False,False,True,True,True,True,False,False,False
+CPRT,Industriales,Servicios comerciales y profesionales,False,True,True,False,True,True,False,True,False,False,False
+CRL,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,False,True,False,False,False,True,False,False
+CRM,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+CROX,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+CRWD,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+CSCO,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,True,False,False
+CSGP,Inmobiliario,Gestión y desarrollo inmobiliario,True,True,True,False,True,True,False,False,False,False,False
+CSL,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+CSX,Industriales,Transporte,True,True,False,False,True,True,False,True,False,False,False
+CTAS,Industriales,Servicios comerciales y profesionales,False,False,True,False,True,True,False,True,False,False,False
+CTSH,Tecnología de la información,Software y servicios,True,True,False,False,True,True,False,False,False,False,False
+CTVA,Materiales,Materiales,True,True,True,True,True,True,False,False,False,False,False
+CVNA,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,False,False,False,False
+CVS,Salud,Equipos y servicios sanitarios,False,True,True,False,True,True,False,True,False,True,True
+CVX,Energía,Energía,False,False,True,True,False,False,False,False,False,False,False
+D,Utilities,Utilities,True,True,True,False,True,True,False,False,False,False,False
+DAL,Industriales,Transporte,False,True,False,False,True,False,False,True,False,False,False
+DAR,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,False,True,True,True,False,False,True,False
+DBX,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+DD,Materiales,Materiales,True,True,True,True,True,False,False,False,False,False,False
+DDOG,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+DE,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,True,True,True
+DECK,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+DELL,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+DG,Consumo básico,Distribución y retail básico,False,False,True,False,True,False,False,True,False,False,False
+DGX,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,False,True,True,False,True,False,False,False
+DHI,Consumo discrecional,Bienes duraderos y confección,False,True,False,False,True,True,False,False,False,False,False
+DHR,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+DIS,Servicios de comunicación,Medios y entretenimiento,True,True,True,False,True,True,False,True,False,False,False
+DKS,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+DLB,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,True,False,False,False
+DLTR,Consumo básico,Distribución y retail básico,False,False,False,False,True,True,False,True,False,False,False
+DNLI,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+DOCU,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+DOV,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+DOW,Materiales,Materiales,True,True,True,True,True,False,False,False,False,False,False
+DOX,Tecnología de la información,Software y servicios,True,True,False,False,True,True,False,False,False,False,False
+DPZ,Consumo discrecional,Servicios al consumidor,True,True,True,False,True,True,False,False,False,False,False
+DRI,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+DT,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,True,False,False,False
+DTE,Utilities,Utilities,True,True,False,False,False,False,False,False,False,False,False
+DUK,Utilities,Utilities,False,False,False,False,True,True,False,False,False,False,False
+DVA,Salud,Equipos y servicios sanitarios,False,False,True,False,True,True,False,False,False,False,False
+DVN,Energía,Energía,True,False,True,False,True,True,False,False,False,False,False
+DXC,Tecnología de la información,Software y servicios,True,True,True,False,True,True,False,False,True,False,False
+DXCM,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+EBAY,Consumo discrecional,Distribución y retail discrecional,False,True,False,True,True,True,False,False,False,False,False
+ECL,Materiales,Materiales,True,True,True,True,True,True,False,False,False,False,False
+EEFT,Finanzas,Servicios financieros,True,True,True,False,True,True,False,False,False,False,False
+EFX,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,False,False,False,False,False,False
+EHC,Salud,Equipos y servicios sanitarios,False,False,False,False,True,True,False,False,False,True,False
+EIX,Utilities,Utilities,False,False,True,False,True,True,False,False,False,False,False
+EL,Consumo básico,Productos del hogar y personales,True,True,True,False,True,True,False,False,False,False,False
+ELV,Salud,Equipos y servicios sanitarios,False,False,False,False,True,True,False,False,False,True,True
+EME,Industriales,Bienes de capital,True,True,False,False,False,False,False,True,False,False,False
+EMN,Materiales,Materiales,False,True,True,True,True,True,False,True,False,False,False
+EMR,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+ENOV,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,True,False,False,False
+ENPH,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+ENTG,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+EOG,Energía,Energía,False,False,True,False,True,False,False,False,False,False,False
+EPAM,Tecnología de la información,Software y servicios,False,True,False,False,True,True,False,False,False,False,False
+EQH,Finanzas,Servicios financieros,False,False,False,False,True,False,False,False,False,True,True
+EQT,Energía,Energía,True,True,False,False,True,True,False,False,False,False,False
+ES,Utilities,Utilities,False,False,False,False,True,True,False,True,False,False,False
+ESI,Materiales,Materiales,False,False,True,True,True,True,False,True,False,False,False
+ESNT,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+ESTC,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+ETN,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+ETR,Utilities,Utilities,True,True,False,False,False,True,False,False,False,False,False
+ETSY,Consumo discrecional,Distribución y retail discrecional,False,True,False,True,True,True,False,False,False,False,False
+EVR,Finanzas,Servicios financieros,False,True,False,False,True,False,False,False,False,False,False
+EVRG,Utilities,Utilities,True,False,False,False,True,True,False,False,False,False,False
+EW,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,True,False,False,False
+EWBC,Finanzas,Bancos,False,True,False,False,True,True,True,True,True,False,False
+EXC,Utilities,Utilities,True,True,False,False,True,True,False,False,False,False,False
+EXEL,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+EXP,Materiales,Materiales,False,False,True,False,True,True,False,False,False,False,False
+EXPD,Industriales,Transporte,False,True,False,False,True,False,False,False,False,False,False
+EXPE,Consumo discrecional,Servicios al consumidor,False,True,False,False,True,True,False,False,False,False,False
+F,Consumo discrecional,Automóviles y componentes,False,True,True,True,True,False,False,False,True,False,False
+FAF,Finanzas,Seguros,False,True,False,False,True,False,True,False,False,True,False
+FANG,Energía,Energía,True,True,True,False,True,False,False,True,False,False,False
+FAST,Industriales,Bienes de capital,False,False,True,False,True,True,False,False,False,False,False
+FBIN,Industriales,Bienes de capital,False,True,True,True,True,True,False,True,False,False,False
+FCX,Materiales,Materiales,False,True,False,False,True,False,False,True,False,False,False
+FDS,Finanzas,Servicios financieros,False,True,False,True,True,True,False,False,False,False,False
+FDX,Industriales,Transporte,False,True,False,False,True,False,False,False,False,False,False
+FE,Utilities,Utilities,False,True,True,False,True,False,False,False,False,False,False
+FFIV,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+FHN,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+FICO,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+FIS,Finanzas,Servicios financieros,True,True,False,False,True,True,False,True,False,False,False
+FITB,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+FIVE,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+FIVN,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+FLEX,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,True,False,False,False
+FLS,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+FMC,Materiales,Materiales,True,True,True,True,True,True,False,False,True,False,False
+FND,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,False,False,False,False,False,False
+FNF,Finanzas,Seguros,False,True,False,False,True,True,True,False,False,True,True
+FOX,Servicios de comunicación,Medios y entretenimiento,False,True,True,False,True,True,False,True,False,False,False
+FOXA,Servicios de comunicación,Medios y entretenimiento,False,True,True,False,True,True,False,True,False,False,False
+FOXF,Consumo discrecional,Automóviles y componentes,True,True,True,True,True,True,False,False,False,False,False
+FRPT,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,True,True,False,False,False,False,False,False
+FSLR,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+FTNT,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+FTV,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+G,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,True,False,False,False,False,False
+GAP,Consumo discrecional,Distribución y retail discrecional,False,True,False,True,True,True,False,False,False,False,False
+GD,Industriales,Bienes de capital,True,True,True,False,True,True,False,True,False,False,False
+GDDY,Tecnología de la información,Software y servicios,True,True,False,False,True,True,False,True,False,False,False
+GE,Industriales,Bienes de capital,True,True,True,True,True,True,True,False,True,True,False
+GEN,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+GGG,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+GH,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+GILD,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+GIS,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,False,False,False,False
+GL,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+GLW,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,False,False,False,False,False,False
+GM,Consumo discrecional,Automóviles y componentes,True,True,True,False,True,True,False,False,False,False,False
+GMED,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,True,False,False,False
+GNRC,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+GNTX,Consumo discrecional,Automóviles y componentes,False,True,True,True,True,False,False,False,True,False,False
+GOOG,Servicios de comunicación,Medios y entretenimiento,True,True,True,True,True,True,False,False,False,False,False
+GOOGL,Servicios de comunicación,Medios y entretenimiento,True,True,True,True,True,True,False,False,False,False,False
+GPC,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+GPK,Materiales,Materiales,False,True,True,True,True,False,False,False,False,False,False
+GPN,Finanzas,Servicios financieros,True,True,True,False,True,False,False,False,False,False,False
+GS,Finanzas,Servicios financieros,False,True,False,False,True,True,True,True,True,False,False
+GWRE,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+GWW,Industriales,Bienes de capital,False,False,True,False,True,True,False,True,False,False,False
+HAL,Energía,Energía,False,True,True,True,False,False,False,False,False,False,False
+HALO,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+HAS,Consumo discrecional,Bienes duraderos y confección,True,True,True,True,True,True,False,False,False,False,False
+HBAN,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+HCA,Salud,Equipos y servicios sanitarios,False,True,True,False,True,True,False,False,False,False,False
+HD,Consumo discrecional,Distribución y retail discrecional,True,True,True,False,True,False,False,False,False,False,False
+HEI,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+HELE,Consumo básico,Productos del hogar y personales,False,False,True,True,True,False,False,False,False,False,False
+HIG,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+HII,Industriales,Bienes de capital,True,True,False,True,True,True,False,False,False,False,False
+HLT,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+HOG,Consumo discrecional,Bienes duraderos y confección,True,True,True,True,True,True,True,False,True,False,False
+HON,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+HPE,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,False,False,False,True,False,False
+HPQ,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,False,False,False,True,False,False
+HQY,Salud,Equipos y servicios sanitarios,True,False,True,True,True,True,False,True,False,False,False
+HSIC,Salud,Equipos y servicios sanitarios,False,True,True,False,True,False,False,False,False,False,False
+HUBB,Industriales,Bienes de capital,True,True,True,False,True,False,False,True,False,False,False
+HUBS,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+HUM,Salud,Equipos y servicios sanitarios,False,True,False,False,True,True,False,False,False,True,True
+HUN,Materiales,Materiales,False,False,True,True,True,True,False,True,False,False,False
+HWM,Industriales,Bienes de capital,False,True,True,True,True,True,False,True,False,False,False
+HXL,Industriales,Bienes de capital,False,False,True,True,True,True,False,False,False,False,False
+IBKR,Finanzas,Servicios financieros,False,True,False,False,True,False,False,True,False,False,False
+IBM,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,True,False,False
+ICE,Finanzas,Servicios financieros,True,True,False,False,True,True,False,False,False,False,False
+IDXX,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,True,False,False
+IEX,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+IFF,Materiales,Materiales,False,True,True,True,True,True,False,False,False,False,False
+ILMN,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+INCY,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+INGR,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,True,True,True,False,False,False,False,False
+INSP,Salud,Equipos y servicios sanitarios,False,False,True,True,True,True,False,False,False,False,False
+INTC,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+INTU,Tecnología de la información,Software y servicios,False,True,False,True,True,True,False,False,False,False,False
+IONS,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+IP,Materiales,Materiales,False,True,True,False,False,False,False,True,False,False,False
+IPGP,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+IQV,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,False,True,True,False,False,False,False,False,False
+IR,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+IRDM,Servicios de comunicación,Servicios de telecomunicaciones,False,True,True,True,True,True,False,True,False,False,False
+ISRG,Salud,Equipos y servicios sanitarios,True,True,True,True,True,False,False,False,False,False,False
+IT,Tecnología de la información,Software y servicios,True,True,False,False,True,False,False,False,False,False,False
+ITT,Industriales,Bienes de capital,True,True,True,True,True,False,False,True,False,False,False
+ITW,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+IVZ,Finanzas,Servicios financieros,False,True,False,False,True,True,False,False,False,False,False
+J,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,True,False,False,False,False,False
+JBHT,Industriales,Transporte,False,False,True,False,True,True,False,False,False,True,False
+JBL,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,True,False,False,False
+JCI,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+JEF,Finanzas,Servicios financieros,False,True,True,False,True,True,False,False,True,False,False
+JKHY,Finanzas,Servicios financieros,True,True,False,True,True,True,False,True,False,False,False
+JLL,Inmobiliario,Gestión y desarrollo inmobiliario,False,True,False,False,True,True,False,True,False,False,False
+JNJ,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+JPM,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+KBR,Industriales,Bienes de capital,True,True,False,False,True,True,False,False,False,False,False
+KDP,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,True,True,True,False,True,True,False,False
+KEY,Finanzas,Bancos,False,True,False,False,True,False,True,True,True,False,False
+KEYS,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+KHC,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,True,False,False,False
+KKR,Finanzas,Servicios financieros,False,True,False,False,True,True,False,False,False,True,True
+KLAC,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+KMB,Consumo básico,Productos del hogar y personales,False,False,True,True,True,False,False,False,False,False,False
+KMI,Energía,Energía,True,True,True,False,False,True,False,True,False,False,False
+KMX,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,True,True,False,False
+KNX,Industriales,Transporte,False,True,False,False,True,False,False,False,False,False,False
+KO,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,False,True,True,False,False,False,False,False
+KR,Consumo básico,Distribución y retail básico,False,True,False,False,True,False,False,False,False,False,False
+L,Finanzas,Seguros,True,True,False,False,True,True,False,False,False,True,True
+LAD,Consumo discrecional,Distribución y retail discrecional,True,True,True,False,True,True,False,False,False,False,False
+LDOS,Industriales,Servicios comerciales y profesionales,True,True,True,True,True,True,False,True,False,True,False
+LEA,Consumo discrecional,Automóviles y componentes,False,True,True,True,True,True,False,False,False,False,False
+LEN,Consumo discrecional,Bienes duraderos y confección,False,False,False,False,True,True,False,False,False,False,False
+LEVI,Consumo discrecional,Bienes duraderos y confección,False,False,True,False,True,True,False,False,False,False,False
+LH,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,False,True,True,False,False,False,False,False
+LHX,Industriales,Bienes de capital,True,True,True,False,True,True,False,True,False,False,False
+LII,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+LITE,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+LKQ,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,False,False,False,False,False,False
+LLY,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,False,False,False,False,False,False
+LMT,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+LNC,Finanzas,Seguros,False,False,False,False,True,False,False,False,False,True,True
+LNT,Utilities,Utilities,False,False,False,False,True,True,False,False,False,False,False
+LOW,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,False,False,False,False
+LPLA,Finanzas,Servicios financieros,False,True,False,False,True,True,False,True,False,False,False
+LPX,Industriales,Bienes de capital,False,False,True,False,True,True,False,True,False,False,False
+LRCX,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,False,False,False,False,False,False
+LSCC,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,True,False,False,False
+LSTR,Industriales,Transporte,False,False,False,False,True,True,False,False,False,False,False
+LUV,Industriales,Transporte,False,True,False,False,True,False,False,False,False,False,False
+LVS,Consumo discrecional,Servicios al consumidor,False,False,True,True,True,True,False,False,False,False,False
+LW,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,True,False,False,False
+LYB,Materiales,Materiales,False,True,True,True,True,True,False,False,False,False,False
+LYFT,Industriales,Transporte,False,True,False,True,True,False,False,True,False,False,False
+LYV,Servicios de comunicación,Medios y entretenimiento,False,True,True,False,True,True,False,False,False,False,False
+M,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,True,False,False,False
+MA,Finanzas,Servicios financieros,True,True,False,False,True,True,False,False,False,False,False
+MAN,Industriales,Servicios comerciales y profesionales,False,True,False,False,True,False,False,False,False,False,False
+MANH,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,True,False,False,False
+MAR,Consumo discrecional,Servicios al consumidor,False,True,False,False,True,True,False,False,False,True,False
+MAS,Industriales,Bienes de capital,False,True,True,False,True,False,False,False,False,False,False
+MAT,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+MCD,Consumo discrecional,Servicios al consumidor,False,False,True,False,True,True,False,False,False,False,False
+MCHP,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+MCK,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+MCO,Finanzas,Servicios financieros,False,True,False,True,True,True,False,False,False,False,False
+MDB,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+MDLZ,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,False,False,False,False
+MDT,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,True,False,False,False
+MEDP,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,False,False,True,True,False,False,False,False,False
+MET,Finanzas,Seguros,False,True,False,False,True,False,False,False,True,True,True
+META,Servicios de comunicación,Medios y entretenimiento,False,True,False,True,True,True,False,False,False,False,False
+MGM,Consumo discrecional,Servicios al consumidor,False,False,True,False,True,True,False,False,False,False,False
+MHK,Consumo discrecional,Bienes duraderos y confección,False,True,True,False,True,True,False,False,False,False,False
+MIDD,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+MKL,Finanzas,Seguros,False,False,True,False,False,True,False,False,False,True,True
+MKSI,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,True,False,False,False
+MKTX,Finanzas,Servicios financieros,True,True,False,False,True,True,False,False,False,False,False
+MLM,Materiales,Materiales,True,True,True,False,True,True,False,False,False,False,False
+MMM,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+MNST,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,False,True,True,False,False,False,False,False
+MO,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,True,False,True,False,True,False,False,False
+MOH,Salud,Equipos y servicios sanitarios,True,True,False,False,True,True,False,False,False,True,True
+MOS,Materiales,Materiales,False,True,True,False,True,True,False,True,False,False,False
+MPC,Energía,Energía,False,True,True,False,True,True,False,False,False,False,False
+MPWR,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+MRK,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+MRNA,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+MRSH,Finanzas,Seguros,True,True,False,False,True,True,False,False,False,False,False
+MRVL,Tecnología de la información,Semiconductores y equipos,False,True,True,True,True,True,False,False,False,False,False
+MS,Finanzas,Servicios financieros,False,True,False,False,True,False,True,True,True,False,False
+MSCI,Finanzas,Servicios financieros,True,True,False,True,True,True,False,False,False,False,False
+MSFT,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+MSI,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,False,False,False,False,False,False
+MSM,Industriales,Bienes de capital,True,True,True,False,True,True,False,False,False,False,False
+MSTR,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+MTB,Finanzas,Bancos,True,True,False,False,True,False,True,True,True,False,False
+MTD,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+MTN,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,False,True,False,False,False,False
+MTZ,Industriales,Bienes de capital,True,True,True,False,True,False,False,False,False,False,False
+MU,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+NBIX,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,True,False,False,False,False
+NCLH,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,True,False,False,False
+NDAQ,Finanzas,Servicios financieros,True,True,False,False,True,True,False,False,False,False,False
+NDSN,Industriales,Bienes de capital,False,False,True,True,True,True,False,False,False,False,False
+NEE,Utilities,Utilities,False,True,True,False,True,False,False,False,False,False,False
+NEM,Materiales,Materiales,False,False,True,True,True,False,False,False,False,False,False
+NET,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+NFLX,Servicios de comunicación,Medios y entretenimiento,False,True,False,True,True,True,False,False,False,False,False
+NI,Utilities,Utilities,False,True,False,False,True,True,False,False,True,False,False
+NKE,Consumo discrecional,Bienes duraderos y confección,False,False,False,False,True,True,False,False,False,False,False
+NOC,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+NOV,Energía,Energía,True,True,True,False,True,True,False,False,False,False,False
+NOW,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+NRG,Utilities,Utilities,False,True,True,True,True,True,False,False,False,False,False
+NSC,Industriales,Transporte,True,True,False,False,True,True,False,False,False,False,False
+NTAP,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+NTNX,Tecnología de la información,Software y servicios,False,True,False,True,True,True,False,False,False,False,False
+NTRS,Finanzas,Servicios financieros,False,False,False,False,True,True,True,True,True,False,False
+NUE,Materiales,Materiales,False,True,True,False,True,True,False,False,False,False,False
+NVDA,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+NVST,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,False,False,False
+NWSA,Servicios de comunicación,Medios y entretenimiento,True,True,True,False,True,True,False,True,False,False,False
+NXST,Servicios de comunicación,Medios y entretenimiento,True,True,False,False,True,True,False,True,False,False,False
+NYT,Servicios de comunicación,Medios y entretenimiento,True,True,False,True,True,True,False,True,False,False,False
+OC,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+ODFL,Industriales,Transporte,False,False,False,False,True,False,False,False,False,False,False
+OGE,Utilities,Utilities,False,True,True,False,True,False,False,False,False,False,False
+OKTA,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+OLED,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,True,False,False,False,False,False
+OLLI,Consumo básico,Distribución y retail básico,False,True,True,False,True,True,False,False,False,False,False
+OLN,Materiales,Materiales,False,True,True,False,True,True,False,False,True,False,False
+OMC,Servicios de comunicación,Medios y entretenimiento,True,True,False,False,True,True,False,False,False,False,False
+OMCL,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,False,False,False
+OMF,Finanzas,Servicios financieros,False,False,False,False,True,False,False,True,True,True,False
+ON,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+ORCL,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+ORI,Finanzas,Seguros,False,False,False,False,True,False,False,False,False,True,True
+ORLY,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+OSK,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+OTIS,Industriales,Bienes de capital,True,True,True,True,True,False,False,True,False,False,False
+OXY,Energía,Energía,True,True,True,False,True,True,False,False,False,False,False
+PANW,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+PAYC,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+PAYX,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,True,False,False,False,False,False
+PCAR,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,True,False,False
+PCTY,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+PEG,Utilities,Utilities,False,False,False,False,True,True,False,False,True,False,False
+PEGA,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+PEN,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+PENN,Consumo discrecional,Servicios al consumidor,True,False,True,False,True,True,False,False,True,False,False
+PEP,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,False,False,True,False,False,False
+PFE,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+PFG,Finanzas,Seguros,False,False,False,False,True,False,False,False,True,True,True
+PFGC,Consumo básico,Distribución y retail básico,False,False,True,False,True,True,False,False,False,False,False
+PG,Consumo básico,Productos del hogar y personales,False,False,True,True,True,True,False,False,False,False,False
+PGNY,Salud,Equipos y servicios sanitarios,False,True,False,True,True,True,False,True,False,False,False
+PGR,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+PH,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+PHM,Consumo discrecional,Bienes duraderos y confección,False,True,False,False,True,True,False,False,False,False,False
+PII,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+PINS,Servicios de comunicación,Medios y entretenimiento,False,True,False,True,True,True,False,False,False,False,False
+PKG,Materiales,Materiales,False,False,True,True,True,True,False,True,False,False,False
+PLD,Inmobiliario,REITs de renta variable,False,False,False,False,True,False,False,False,False,False,False
+PLNT,Consumo discrecional,Servicios al consumidor,True,True,True,False,True,True,False,False,False,False,False
+PM,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,True,False,False,False
+PNC,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+PNFP,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+PNW,Utilities,Utilities,False,True,False,False,True,False,False,False,False,False,False
+PODD,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,True,False,False,False
+POOL,Industriales,Bienes de capital,False,False,True,False,True,True,False,True,False,False,False
+POST,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,False,False,False,False,False,False
+PPG,Materiales,Materiales,False,False,True,True,True,True,False,True,False,False,False
+PPL,Utilities,Utilities,False,True,True,False,True,True,False,False,False,False,False
+PRU,Finanzas,Seguros,False,False,False,False,True,False,False,False,False,True,True
+PSA,Inmobiliario,REITs de renta variable,False,False,False,False,True,False,False,False,True,False,False
+PTC,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+PVH,Consumo discrecional,Bienes duraderos y confección,True,True,True,False,True,True,False,False,False,False,False
+PWR,Industriales,Bienes de capital,True,True,True,False,True,True,False,False,False,True,False
+PYPL,Finanzas,Servicios financieros,False,False,False,True,True,True,False,False,True,False,False
+QCOM,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,False,False,False,False,False,False
+QTWO,Tecnología de la información,Software y servicios,True,True,False,True,True,True,True,False,False,False,False
+RARE,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+RCL,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,True,False,False,False
+REGN,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,False,False,False,False,False,False
+RF,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+RGA,Finanzas,Seguros,False,False,False,False,True,True,False,False,True,True,True
+RGEN,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+RGLD,Materiales,Materiales,False,False,False,False,True,False,False,False,False,False,False
+RH,Consumo discrecional,Distribución y retail discrecional,False,True,False,False,True,True,False,True,False,True,False
+RHI,Industriales,Servicios comerciales y profesionales,True,True,False,False,False,True,False,True,False,False,False
+RJF,Finanzas,Servicios financieros,False,False,False,False,True,True,True,True,True,False,False
+RL,Consumo discrecional,Bienes duraderos y confección,False,True,True,False,True,False,False,False,False,False,False
+RMD,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,True,False,False,False
+RNG,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+ROK,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+ROL,Industriales,Servicios comerciales y profesionales,False,True,True,False,True,True,False,True,True,False,False
+ROP,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+ROST,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,True,False,False,False
+RPM,Materiales,Materiales,False,True,True,True,True,False,False,False,False,False,False
+RRR,Consumo discrecional,Servicios al consumidor,False,True,True,True,True,False,False,False,False,False,False
+RRX,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+RS,Materiales,Materiales,False,False,True,False,True,True,False,False,False,False,False
+RSG,Industriales,Servicios comerciales y profesionales,False,True,True,False,True,True,False,False,False,False,False
+RTX,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+RVTY,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+SAIA,Industriales,Transporte,False,False,False,False,True,True,False,False,False,False,False
+SAIC,Industriales,Servicios comerciales y profesionales,True,True,True,True,True,True,False,True,False,False,False
+SAM,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,False,True,True,False,False,False,False,False
+SBUX,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+SCHW,Finanzas,Servicios financieros,False,False,False,False,True,True,True,True,True,False,False
+SCI,Consumo discrecional,Servicios al consumidor,False,False,True,False,True,False,False,False,False,False,False
+SF,Finanzas,Servicios financieros,False,False,False,False,True,False,True,False,True,False,False
+SGI,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+SHW,Materiales,Materiales,False,True,True,True,True,False,False,False,False,False,False
+SITE,Industriales,Bienes de capital,True,True,True,False,True,True,False,False,False,False,False
+SJM,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,True,False,False,False
+SLAB,Tecnología de la información,Semiconductores y equipos,False,False,True,True,True,True,False,False,False,False,False
+SLB,Energía,Energía,False,True,True,True,True,True,False,False,False,False,False
+SLM,Finanzas,Servicios financieros,False,False,False,False,True,False,True,True,True,False,False
+SMG,Materiales,Materiales,False,False,True,True,True,True,False,False,False,False,False
+SNA,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,True,False,False
+SNPS,Tecnología de la información,Software y servicios,True,True,True,True,True,True,False,False,False,False,False
+SNX,Tecnología de la información,Hardware y equipos tecnológicos,False,False,True,False,True,True,False,False,False,False,False
+SO,Utilities,Utilities,True,True,False,False,True,True,False,False,False,False,False
+SPG,Inmobiliario,REITs de renta variable,False,False,False,False,False,False,False,False,True,False,False
+SPGI,Finanzas,Servicios financieros,True,True,False,False,True,False,False,True,False,False,False
+SRE,Utilities,Utilities,True,True,True,False,True,True,False,False,False,False,False
+SRPT,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+SSNC,Industriales,Servicios comerciales y profesionales,True,True,False,True,True,True,False,True,False,False,False
+ST,Tecnología de la información,Hardware y equipos tecnológicos,False,True,True,True,True,False,False,True,False,False,False
+STE,Salud,Equipos y servicios sanitarios,True,False,True,True,True,True,False,False,False,False,False
+STLD,Materiales,Materiales,False,False,True,False,True,True,False,False,False,False,False
+STT,Finanzas,Servicios financieros,False,True,False,False,True,True,True,True,True,False,False
+STZ,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,False,True,True,False,False,False,False,False
+SWK,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+SWKS,Tecnología de la información,Semiconductores y equipos,False,False,True,True,True,True,False,False,False,False,False
+SYF,Finanzas,Servicios financieros,False,True,False,False,False,False,True,True,False,False,False
+SYK,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,False,False,False
+SYNA,Tecnología de la información,Semiconductores y equipos,True,True,True,True,True,True,False,False,False,False,False
+SYY,Consumo básico,Distribución y retail básico,False,False,False,False,True,False,False,True,False,False,False
+T,Servicios de comunicación,Servicios de telecomunicaciones,True,True,True,False,True,True,False,False,False,False,False
+TAP,Consumo básico,"Alimentación, bebidas y tabaco",False,True,True,False,True,False,False,False,False,False,False
+TDG,Industriales,Bienes de capital,False,True,True,True,True,True,False,True,False,False,False
+TDY,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+TER,Tecnología de la información,Semiconductores y equipos,True,False,True,True,True,True,False,False,False,False,False
+TFC,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+TFX,Salud,Equipos y servicios sanitarios,False,False,True,True,True,True,False,True,False,False,False
+TGT,Consumo básico,Distribución y retail básico,False,True,True,False,True,True,False,False,False,False,False
+THC,Salud,Equipos y servicios sanitarios,True,True,True,False,True,True,False,False,False,False,False
+THO,Consumo discrecional,Bienes duraderos y confección,False,False,True,True,True,True,False,True,False,False,False
+TJX,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,False,False,False,False
+TKR,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+TMO,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,True,False,False,False,False,False
+TMUS,Servicios de comunicación,Servicios de telecomunicaciones,True,True,True,False,True,True,False,False,True,False,False
+TNDM,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+TNL,Consumo discrecional,Servicios al consumidor,True,True,True,False,True,True,True,False,True,False,False
+TOL,Consumo discrecional,Bienes duraderos y confección,False,True,False,False,True,True,False,False,False,False,False
+TPL,Energía,Energía,False,True,False,False,True,True,False,False,False,False,False
+TPR,Consumo discrecional,Bienes duraderos y confección,False,True,True,False,True,True,False,True,False,False,False
+TREX,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+TRGP,Energía,Energía,False,True,True,False,True,True,False,True,False,False,False
+TRIP,Servicios de comunicación,Medios y entretenimiento,False,True,False,False,True,True,False,False,False,False,False
+TRMB,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,True,False,False,False
+TROW,Finanzas,Servicios financieros,False,False,False,False,True,True,False,True,False,False,False
+TRU,Industriales,Servicios comerciales y profesionales,True,True,False,False,True,True,False,False,False,False,False
+TRV,Finanzas,Seguros,False,False,False,False,True,False,False,False,False,True,True
+TSCO,Consumo discrecional,Distribución y retail discrecional,False,False,True,False,True,True,False,False,False,False,False
+TSLA,Consumo discrecional,Automóviles y componentes,True,True,True,True,True,True,False,False,False,False,False
+TSN,Consumo básico,"Alimentación, bebidas y tabaco",False,False,True,True,True,True,False,False,False,False,False
+TTC,Industriales,Bienes de capital,False,True,True,True,True,True,False,False,False,False,False
+TTD,Servicios de comunicación,Medios y entretenimiento,False,False,False,True,True,True,False,True,False,False,False
+TTEK,Industriales,Bienes de capital,True,True,False,False,True,True,False,True,False,False,False
+TTWO,Servicios de comunicación,Medios y entretenimiento,True,True,True,False,True,True,False,False,False,False,False
+TWLO,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+TXN,Tecnología de la información,Semiconductores y equipos,False,False,True,True,True,True,False,False,False,False,False
+TXRH,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,True,False,False,False
+TXT,Industriales,Bienes de capital,True,True,True,True,True,False,False,True,True,False,False
+TYL,Tecnología de la información,Software y servicios,True,True,False,False,True,True,False,True,False,False,False
+UAL,Industriales,Transporte,False,False,True,False,True,False,False,False,False,False,False
+UBER,Industriales,Transporte,True,True,False,True,True,True,False,False,False,False,False
+UGI,Utilities,Utilities,False,True,True,False,True,True,False,False,False,False,False
+UHS,Salud,Equipos y servicios sanitarios,False,False,False,False,True,True,False,True,False,True,False
+ULTA,Consumo discrecional,Distribución y retail discrecional,False,True,False,False,True,True,False,True,False,False,False
+UNH,Salud,Equipos y servicios sanitarios,True,True,True,False,True,True,False,False,False,True,True
+UNM,Finanzas,Seguros,False,False,False,False,True,True,False,False,True,True,True
+UNP,Industriales,Transporte,True,False,False,False,True,True,False,False,False,False,False
+UPS,Industriales,Transporte,False,True,True,False,True,True,False,False,False,False,False
+URI,Industriales,Bienes de capital,False,True,True,False,True,True,False,False,False,False,False
+USB,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+USFD,Consumo básico,Distribución y retail básico,False,False,True,False,True,True,False,False,False,False,False
+UTHR,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,False,True,True,True,True,False,False,False,False,False
+V,Finanzas,Servicios financieros,True,True,False,False,True,False,False,True,False,False,False
+VAC,Consumo discrecional,Servicios al consumidor,False,True,False,False,True,True,False,False,True,False,False
+VEEV,Salud,Equipos y servicios sanitarios,False,True,False,True,True,True,False,False,False,False,False
+VFC,Consumo discrecional,Bienes duraderos y confección,True,True,True,False,True,False,False,True,False,False,False
+VIRT,Finanzas,Servicios financieros,False,True,False,False,True,True,False,False,False,False,False
+VLO,Energía,Energía,False,True,True,False,True,True,False,False,False,False,False
+VMC,Materiales,Materiales,False,True,True,False,True,True,False,False,False,False,False
+VOYA,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,True,True
+VRNS,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+VRSK,Industriales,Servicios comerciales y profesionales,True,True,False,True,True,True,False,False,False,False,False
+VRSN,Tecnología de la información,Software y servicios,False,True,False,True,True,True,False,False,False,False,False
+VRTX,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,True,False,False,False
+VST,Utilities,Utilities,True,False,True,False,True,True,False,True,False,False,False
+VVV,Materiales,Materiales,False,False,True,True,True,True,False,False,False,False,False
+VZ,Servicios de comunicación,Servicios de telecomunicaciones,False,True,True,False,True,False,False,False,True,False,False
+W,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,False,False,False,False
+WAB,Industriales,Bienes de capital,True,True,True,True,True,True,False,True,False,False,False
+WAL,Finanzas,Bancos,True,False,False,False,True,False,True,True,True,False,False
+WAT,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",True,True,True,True,True,False,False,True,False,False,False
+WCC,Industriales,Bienes de capital,False,True,True,False,True,False,False,False,False,False,False
+WDAY,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+WDC,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,False,False,False,False,False
+WEC,Utilities,Utilities,False,True,False,False,True,True,False,False,False,False,False
+WEX,Finanzas,Servicios financieros,True,True,False,False,True,True,True,True,True,False,False
+WFC,Finanzas,Bancos,False,False,False,False,True,False,True,True,True,False,False
+WH,Consumo discrecional,Servicios al consumidor,True,True,False,False,True,True,False,False,False,False,False
+WHR,Consumo discrecional,Bienes duraderos y confección,False,False,True,True,True,True,False,False,False,False,False
+WK,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+WM,Industriales,Servicios comerciales y profesionales,False,True,False,False,True,True,False,True,False,True,False
+WMB,Energía,Energía,True,True,True,False,True,True,False,False,False,False,False
+WMS,Industriales,Bienes de capital,False,True,True,False,True,True,False,False,False,False,False
+WMT,Consumo básico,Distribución y retail básico,False,True,True,False,True,True,False,True,False,False,False
+WRB,Finanzas,Seguros,False,False,False,False,True,True,False,False,False,True,True
+WSM,Consumo discrecional,Distribución y retail discrecional,False,True,True,False,True,True,False,False,False,False,False
+WSO,Industriales,Bienes de capital,False,True,True,False,True,True,False,True,False,False,False
+WST,Salud,Equipos y servicios sanitarios,False,True,True,True,True,True,False,False,False,False,False
+WTRG,Utilities,Utilities,False,True,True,False,True,True,False,True,False,False,False
+WU,Finanzas,Servicios financieros,False,False,False,False,True,True,False,False,False,False,False
+WWD,Industriales,Bienes de capital,True,True,True,True,True,True,False,False,False,False,False
+WYNN,Consumo discrecional,Servicios al consumidor,False,True,True,False,True,True,False,False,False,False,False
+XEL,Utilities,Utilities,False,False,True,False,True,False,False,False,False,False,False
+XOM,Energía,Energía,False,False,False,False,False,True,False,False,False,False,False
+XPO,Industriales,Transporte,True,True,True,False,True,True,False,False,False,False,False
+XRAY,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,False,False,False,False
+XYL,Industriales,Bienes de capital,True,True,True,True,True,False,False,False,False,False,False
+XYZ,Finanzas,Servicios financieros,False,True,True,True,True,True,False,True,True,False,False
+YETI,Consumo discrecional,Bienes duraderos y confección,False,True,True,True,True,True,False,False,False,False,False
+YUM,Consumo discrecional,Servicios al consumidor,False,True,True,True,True,True,False,True,False,False,False
+ZBH,Salud,Equipos y servicios sanitarios,True,True,True,True,True,True,False,True,False,False,False
+ZBRA,Tecnología de la información,Hardware y equipos tecnológicos,True,True,True,True,True,True,True,True,False,False,False
+ZD,Servicios de comunicación,Medios y entretenimiento,True,True,False,True,True,True,False,True,False,False,False
+ZG,Servicios de comunicación,Medios y entretenimiento,False,True,False,True,True,True,False,False,False,False,False
+ZION,Finanzas,Bancos,False,False,False,False,True,True,True,True,True,False,False
+ZM,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,False,False,False,False
+ZS,Tecnología de la información,Software y servicios,True,True,False,True,True,True,False,True,False,False,False
+ZTS,Salud,"Farmacéuticas, biotecnología y ciencias de la vida",False,True,True,True,True,True,False,False,False,False,False
+ZWS,Industriales,Servicios comerciales y profesionales,True,True,True,True,True,True,False,False,False,False,False

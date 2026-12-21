@@ -1,0 +1,8 @@
+entrenado lgbm_reg {'num_leaves': 31, 'min_child_samples': 1000, 'n_estimators': 480, 'lr': 0.03}
+entrenado lgbm_xendcg {'num_leaves': 31, 'min_child_samples': 1000, 'n_estimators': 360, 'lr': 0.03}
+entrenado lgbm_lambdarank {'num_leaves': 31, 'min_child_samples': 1000, 'n_estimators': 240, 'lr': 0.1}
+ols46 IC 0.024 (1.2) Sharpe bandas bruto 0.32 base 0.01
+lgbm_reg IC 0.019 (1.2) Sharpe bandas bruto 0.32 base -0.07
+lgbm_xendcg IC 0.034 (2.7) Sharpe bandas bruto 1.42 base 0.56
+lgbm_lambdarank IC 0.018 (1.0) Sharpe bandas bruto 0.03 base -0.39
+Comisión implícita (pb por lado): mediana 2.3, media 3.4

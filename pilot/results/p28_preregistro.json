@@ -1,0 +1,85 @@
+{
+ "estudio": "p28 · neutralidad por grupo industrial y señales sectoriales de la literatura (Darwinex Zero)",
+ "fecha_registro": "2026-12-19",
+ "estado": "congelado el 19-12-2026 antes de calcular señales o retornos; añadidos limpieza y spanning a petición del usuario antes de lanzar",
+ "base": "v4 replicada (Muse1 study_v4_2026-12-15): universo Darwinex, mensual, 100/100, permanencia 150, bruto 1, máx 1 %, banda 0,125 %, costes 0,02 $/precio real + 6 pb, ejecución al cierre siguiente",
+ "datos_contables": "EDGAR companyfacts; solo cifras presentadas (filed) hasta el día anterior a la señal; 'hace 1 año' = cierre más cercano a 365 días antes (±45 días), última versión conocida; flujos en TTM",
+ "pruebas": {
+  "A": "v4 idéntica pero ordenación (des-mediado de z) y neutralidad de cartera por grupo industrial GICS (25) en lugar de por sector (11)",
+  "B": "cartera solo con señales sectoriales, motor de la v4, neutral por grupo industrial; valores sin señal quedan fuera",
+  "C": "v4 + B combinadas a nivel de retorno mensual con pesos inversos a la volatilidad de 2012-2019"
+ },
+ "senales_B": [
+  {
+   "grupo": "Software y servicios",
+   "nombre": "Crecimiento del ingreso diferido",
+   "def": "(ID_t - ID_t-1año)/Activos_t; ID = ContractWithCustomerLiabilityCurrent, si falta ContractWithCustomerLiability o DeferredRevenueCurrent (misma etiqueta en t y t-1año)",
+   "signo": 1,
+   "ref": "Prakash y Sinha (2013, Contemporary Accounting Research)"
+  },
+  {
+   "grupo": "Software y servicios",
+   "nombre": "Emisión neta de acciones a 1 año",
+   "def": "acciones_t/acciones_t-1año - 1, ajustado por splits (share_issuance del panel v3)",
+   "signo": -1,
+   "ref": "Pontiff y Woodgate (2008, Journal of Finance); Daniel y Titman (2006)"
+  },
+  {
+   "grupo": "Semiconductores y equipos; Hardware y equipos tecnológicos",
+   "nombre": "Inventario frente a ventas",
+   "def": "%ΔInventario a 1 año - %ΔVentas TTM a 1 año (InventoryNet)",
+   "signo": -1,
+   "ref": "Abarbanell y Bushee (1998, The Accounting Review); Thomas y Zhang (2002, Review of Accounting Studies)"
+  },
+  {
+   "grupo": "Bienes de capital",
+   "nombre": "Cambio de la cartera de pedidos",
+   "def": "RPO_t/VentasTTM_t - RPO_t-1año/VentasTTM_t-1año (RevenueRemainingPerformanceObligation; existe desde 2018, señal desde 2019)",
+   "signo": 1,
+   "ref": "Rajgopal, Shevlin y Venkatachalam (2003, Review of Accounting Studies)"
+  },
+  {
+   "grupo": "Bienes de capital",
+   "nombre": "Inventario frente a ventas",
+   "def": "igual que en semiconductores",
+   "signo": -1,
+   "ref": "Abarbanell y Bushee (1998)"
+  },
+  {
+   "grupo": "Salud (ambos grupos)",
+   "nombre": "Capital de I+D frente a valor de mercado",
+   "def": "Σ_{k=0..4}(1-0,2k)·I+D anual_t-k / capitalización; solo empresas con I+D > 0 (ResearchAndDevelopmentExpense)",
+   "signo": 1,
+   "ref": "Chan, Lakonishok y Sougiannis (2001, Journal of Finance)"
+  },
+  {
+   "grupo": "Distribución y retail discrecional; Bienes duraderos y confección; Automóviles y componentes",
+   "nombre": "Inventario frente a ventas",
+   "def": "igual que en semiconductores",
+   "signo": -1,
+   "ref": "Abarbanell y Bushee (1998)"
+  },
+  {
+   "grupo": "Bancos",
+   "nombre": "Crecimiento de préstamos a 3 años",
+   "def": "préstamos_t/préstamos_t-3años - 1 (LoansAndLeasesReceivableNetReportedAmount o FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss)",
+   "signo": -1,
+   "ref": "Fahlenbrach, Prilmeier y Stulz (2018, Review of Financial Studies)"
+  }
+ ],
+ "grupos_sin_senal_en_B": "resto (servicios al consumidor, transporte, servicios comerciales, seguros, servicios financieros, consumo básico, materiales, energía, utilities, inmobiliario, comunicación)",
+ "normalizacion": "por fecha y señal: winsorización 1/99 entre los valores con la señal; rank-gauss dentro de cada grupo industrial; LIMPIEZA: regresión transversal sobre dummies de grupo + z (rank-gauss en el universo B) de log capitalización, beta 252 d, momentum 12-1 (Mom12m), reversión 1 mes (rev1m) y BM, con constante; se usa el residuo estandarizado (controles ausentes = 0; si n < nº regresores + 10, solo des-mediado por grupo). Compuesto = media simple de las z limpias disponibles del grupo, re-estandarizado por fecha.",
+ "muestras": {
+  "diseno": "2012-2019",
+  "validacion_unica": "2020-2026"
+ },
+ "criterios": {
+  "A": "Sharpe neto A - v4 >= 0,2 en 2020-2026 y t NW(6) de la diferencia mensual >= 2",
+  "B": "Sharpe neto >= 0,6, t NW(6) >= 2 y correlación con v4 < 0,5 en 2020-2026",
+  "C": "Sharpe neto C - v4 >= 0,2 en 2020-2026"
+ },
+ "supervivencia": "B en AlgoSeek 2018-2021 con grupos asignados por SIC en ambos brazos (todos los miembros frente a lista Darwinex); se descarta B si Sharpe(lista) - Sharpe(todos) > 0,3",
+ "dsr": "N = 3 y N = 100",
+ "regla": "lo que no pase se descarta y no se reajusta",
+ "spanning": "secundario, no es criterio: regresión de los retornos mensuales netos de B sobre v4 y cuatro carteras de factor construidas con el mismo motor, universo Darwinex, neutralidad por grupo y costes: momentum (Mom12m), reversión (-rev1m), valor (BM) y beta baja (-beta). Se informa alfa anual y t NW(6) en 2012-2026 y en 2020-2026."
+}

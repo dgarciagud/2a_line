@@ -1,0 +1,30 @@
+tramo1_WIKI TODOS V0 neto 0.56 bruto 0.87 rot 0.294
+tramo1_WIKI TODOS V1_PRINCIPAL neto 0.58 bruto 0.7 rot 0.128
+tramo1_WIKI TODOS V2 neto 0.55 bruto 0.68 rot 0.141
+tramo1_WIKI TODOS V3 neto 0.52 bruto 0.77 rot 0.259
+tramo1_WIKI TODOS V4 neto 0.33 bruto 0.47 rot 0.146
+tramo1_WIKI TODOS V5 neto 0.45 bruto 0.65 rot 0.174
+tramo1_WIKI TODOS V6 neto 0.68 bruto 0.87 rot 0.202
+tramo1_WIKI LISTA_DARWINEX V0 neto 0.11 bruto 0.4 rot 0.277
+tramo1_WIKI LISTA_DARWINEX V1_PRINCIPAL neto 0.21 bruto 0.34 rot 0.129
+tramo1_WIKI LISTA_DARWINEX V2 neto 0.1 bruto 0.23 rot 0.131
+tramo1_WIKI LISTA_DARWINEX V3 neto 0.15 bruto 0.43 rot 0.273
+tramo1_WIKI LISTA_DARWINEX V4 neto -0.09 bruto 0.04 rot 0.135
+tramo1_WIKI LISTA_DARWINEX V5 neto 0.31 bruto 0.47 rot 0.155
+tramo1_WIKI LISTA_DARWINEX V6 neto -0.0 bruto 0.19 rot 0.197
+tramo 2: sec_id con historia WIKI unida 526 de 629
+tramo2_AlgoSeek TODOS V0 neto 0.04 bruto 0.27 rot 0.297
+tramo2_AlgoSeek TODOS V1_PRINCIPAL neto 0.07 bruto 0.17 rot 0.13
+tramo2_AlgoSeek TODOS V2 neto 0.08 bruto 0.19 rot 0.143
+tramo2_AlgoSeek TODOS V3 neto -0.02 bruto 0.18 rot 0.262
+tramo2_AlgoSeek TODOS V4 neto 0.28 bruto 0.38 rot 0.142
+tramo2_AlgoSeek TODOS V5 neto -0.06 bruto 0.07 rot 0.169
+tramo2_AlgoSeek TODOS V6 neto -0.24 bruto -0.1 rot 0.203
+tramo2_AlgoSeek LISTA_DARWINEX V0 neto 0.13 bruto 0.32 rot 0.283
+tramo2_AlgoSeek LISTA_DARWINEX V1_PRINCIPAL neto 0.04 bruto 0.13 rot 0.129
+tramo2_AlgoSeek LISTA_DARWINEX V2 neto 0.16 bruto 0.26 rot 0.138
+tramo2_AlgoSeek LISTA_DARWINEX V3 neto -0.03 bruto 0.15 rot 0.264
+tramo2_AlgoSeek LISTA_DARWINEX V4 neto 0.38 bruto 0.48 rot 0.137
+tramo2_AlgoSeek LISTA_DARWINEX V5 neto 0.07 bruto 0.18 rot 0.153
+tramo2_AlgoSeek LISTA_DARWINEX V6 neto -0.06 bruto 0.07 rot 0.199
+DECISION SE_MANTIENE_P32 | V0 0.33 V1 0.36 | DSR {'variante': 'V1_PRINCIPAL', 'N': 7, 'dsr': 0.4008209445155859}

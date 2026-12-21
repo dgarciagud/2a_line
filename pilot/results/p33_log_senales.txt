@@ -1,0 +1,3 @@
+tramo1_WIKI {'Value': 0.98, 'Profitability': 0.98, 'Quality': 0.99, 'Profit Growth': 0.78, 'Momentum': 0.9, 'Investment': 0.95, 'Debt Issuance': 0.91, 'Accruals': 0.89, 'Low Leverage': 0.97, 'Low Risk': 0.79, 'Seasonality': 0.48, 'Short-Term Reversal': 0.01, 'Size': 1.0, 'composite': 0.77}
+tramo 2: sec_id con historia WIKI unida 526 de 629
+tramo2_AlgoSeek {'Value': 0.98, 'Profitability': 0.98, 'Quality': 0.99, 'Profit Growth': 0.76, 'Momentum': 0.9, 'Investment': 0.95, 'Debt Issuance': 0.91, 'Accruals': 0.88, 'Low Leverage': 0.97, 'Low Risk': 0.78, 'Seasonality': 0.47, 'Short-Term Reversal': -0.02, 'Size': 1.0, 'composite': 0.76}

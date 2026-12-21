@@ -1,0 +1,44 @@
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/backtest_v3.py ./study_v3_2026-12-15/scripts/backtest_v3.py
+7c7
+< REG = v3.V2/"trials.jsonl"; NOMBRE = "composite_weekly_v3"
+---
+> REG = v3.V2/"replica_trials.jsonl"; NOMBRE = "composite_weekly_v3"
+9c9
+< assert hashlib.sha256((v3.V3/"scripts"/"v3.py").read_bytes()).hexdigest() == h
+---
+> assert hashlib.sha256(Path("/home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/v3.py").read_bytes()).hexdigest() == h  # réplica: copia con solo rutas cambiadas
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/cribado_osap.py ./study_v3_2026-12-15/scripts/cribado_osap.py
+12c12
+< sys.path.insert(0, str(Path(__file__).parent)); sys.path.insert(0, "/home/claude")
+---
+> sys.path.insert(0, str(Path(__file__).parent)); sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+66c66
+< ls, g = co.descarga_osap(v3.V2/"data"/"osap"); doc = pd.read_csv("/tmp/osap/SignalDoc.csv").set_index("Acronym")
+---
+> ls, g = co.descarga_osap(v3.V2/"data"/"osap"); doc = pd.read_csv(v3.V2/"data"/"osap"/"SignalDoc.csv").set_index("Acronym")
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/prior_bayes.py ./study_v3_2026-12-15/scripts/prior_bayes.py
+5c5
+< sys.path.insert(0,'/home/claude'); import contraste_osap as co
+---
+> sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2])); import contraste_osap as co
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/v3.py ./study_v3_2026-12-15/scripts/v3.py
+279c279
+<     q = (cap/pd.read_csv("/tmp/v/caps.csv", index_col=0).yahoo).dropna()
+---
+>     q = (cap/pd.read_csv(D/"yahoo_marketcap_2026-12-15.csv", index_col=0).yahoo).dropna()
+284c284
+<     sys.path.insert(0, "/home/claude"); import contraste_osap as co
+---
+>     sys.path.insert(0, str(ROOT)); import contraste_osap as co
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v4_2026-12-15/scripts/backtest_v4.py ./study_v4_2026-12-15/scripts/backtest_v4.py
+7,8c7,8
+< V4 = cv.OUT.parent; subprocess.run(["sha256sum", "-c", "--quiet", "output/congelado.sha256"], cwd=V4, check=True)
+< REG = v3.V2/"trials.jsonl"; NOM = "bayes_monthly_v4"; prev = [json.loads(l) for l in REG.read_text().splitlines()]; assert all(t["trial"] != NOM for t in prev)
+---
+> V4 = cv.OUT.parent; subprocess.run("grep scripts/ output/congelado.sha256 | sha256sum -c --quiet", shell=True, cwd="/home/user/replica_muse1/parte2/original/study_v4_2026-12-15", check=True)  # réplica: scripts originales
+> REG = v3.V2/"replica_trials.jsonl"; NOM = "bayes_monthly_v4"; prev = [json.loads(l) for l in REG.read_text().splitlines()]; assert all(t["trial"] != NOM for t in prev)
+diff -r -x data -x output -x '*.jsonl' /home/user/replica_muse1/parte2/original/study_v4_2026-12-15/scripts/factores_v4.py ./study_v4_2026-12-15/scripts/factores_v4.py
+9c9
+< sys.path.insert(0, str(ROOT/"study_v3_2026-12-15"/"scripts")); sys.path.insert(0, "/home/claude"); sys.path.insert(0, str(ROOT))
+---
+> sys.path.insert(0, str(ROOT/"study_v3_2026-12-15"/"scripts")); sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT))

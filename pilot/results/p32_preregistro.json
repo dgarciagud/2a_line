@@ -1,0 +1,80 @@
+{
+ "id": "p32",
+ "titulo": "Cartera multitema a igual peso (13 temas JKP) con el motor propio, sin sesgo de supervivencia",
+ "fecha_preregistro": "2026-12-20",
+ "estado": "congelado antes de calcular cualquier rendimiento de esta cartera",
+ "pregunta": "¿Cuánto de la prima multitema bruta de JKP en grandes compañías (Sharpe 0,6 en 2012-2025, p31) sobrevive en una cartera ejecutable en Darwinex Zero (neutral a sector y beta, bruto 100 %, con costes), y en qué paso se pierde?",
+ "motivacion": "p31: los factores sueltos casi no tienen prima desde 2012, pero la media de los 13 temas sí la tenía en bruto. La v4 (14 factores, pesos bayesianos) dio Sharpe neto aprox. 0 en S&P 500 2012-2021 (p30, secundaria).",
+
+ "datos": {
+  "universo": "miembros del S&P 500 en cada fecha (fja05680), sin sesgo de supervivencia",
+  "tramo_1": "WIKI Prices 2012-01..2017-12 (fechas de señal), enlace ticker->CIK de p30",
+  "tramo_2": "AlgoSeek 2018-01..2021-11 (fechas de señal), enlace sec_id->CIK de p4 con los cortes de p24",
+  "historia_de_precios_tramo_2": "AlgoSeek empieza en 2017-01: las características de precio que necesitan más historia (beta 252 d, coskewness 60 m, estacionalidad, iliquidez 12 m) usan rentabilidades diarias de WIKI hasta 2016-12-30 unidas por CIK; si un CIK no tiene historia en WIKI, esas características quedan vacías",
+  "fundamentales": "SEC companyfacts con fecha de presentación + 1 día (bf.snapshot y fv.foto, sin cambios)",
+  "sectores": "Fama-French 12 a partir del SIC de la SEC en los dos tramos",
+  "brazos": {"TODOS": "principal", "LISTA_DARWINEX": "solo valores cuyo CIK (o cadena de CIK) está en la lista actual de Darwinex"}
+ },
+
+ "temas": {
+  "regla_de_eleccion": "Para cada uno de los 13 temas de JKP (v0) se incluyen todas las características de su lista oficial que se pueden aproximar con precios y XBRL gratuitos; el signo es la dirección oficial de JKP. Se incluyen los 13 temas aunque p31 mostró que algunos no funcionan desde 2012: elegir temas por su resultado reciente sería sesgo de selección.",
+  "Value (+)": {"be_me": "patrimonio / capitalización", "ni_me": "beneficio neto TTM / capitalización", "sale_me": "ventas TTM / capitalización", "ocf_me": "flujo operativo TTM / capitalización", "eqpo_me": "(dividendos + recompras) TTM / capitalización", "debt_me": "deuda total / capitalización"},
+  "Profitability (+)": {"ni_be": "beneficio neto TTM / patrimonio (>0)", "ope_be": "resultado operativo TTM / patrimonio (>0)", "ocf_at": "flujo operativo TTM / activos", "ebit_sale": "resultado operativo TTM / ventas TTM"},
+  "Quality (+)": {"gp_at": "margen bruto / activos (sin financieras, como v4)", "op_at": "resultado operativo TTM / activos", "at_turnover": "ventas TTM / activos"},
+  "Profit Growth (+)": {"niq_su": "sorpresa de BPA estandarizada (sue)", "saleq_su": "aceleración de ventas trimestrales (rev_accel)", "tax_gr1a": "variación del impuesto trimestral / activos (ChTax)"},
+  "Momentum (+)": {"ret_12_1": "rentabilidad t-12..t-1", "ret_6_1": "rentabilidad t-6..t-1", "prc_highprc_252d": "precio / máximo de 252 días"},
+  "Investment (-)": {"at_gr1": "crecimiento anual de activos", "sale_gr1": "crecimiento anual de ventas", "capx_gr": "capex/ventas frente a la media de 2 años previos (Investment de v4)"},
+  "Debt Issuance (-)": {"noa_at": "activos operativos netos / activos (NOA de v4)", "debt_gr1": "crecimiento anual de la deuda total (aproxima debt_gr3)", "fnl_gr1a": "financiación neta con deuda / activos (NetDebtFinance de v4)"},
+  "Accruals (-)": {"oaccruals_at": "devengos operativos / activos (Accruals de v4)", "oaccruals_ni": "devengos / |beneficio| (PctAcc de v4)", "cowc_gr1a": "variación del capital circulante / activos (ChNWC de v4)"},
+  "Low Leverage": {"at_be (-)": "activos / patrimonio", "netdebt_me (-)": "(deuda - caja) / capitalización", "cash_at (+)": "caja / activos"},
+  "Low Risk (-)": {"beta_252d": "beta diaria frente al SPY, 252 días", "ivol_252d": "volatilidad idiosincrática CAPM, 252 días", "rvol_21d": "volatilidad de 21 días", "rmax5_21d": "media de las 5 mayores rentabilidades diarias en 21 días"},
+  "Seasonality": {"seas_2_5an (+)": "rentabilidad media del mismo mes natural, años 2 a 5 (MomSeason de v4)", "coskew (-)": "coskewness con el mercado, 60 meses (Coskewness de v4)"},
+  "Short-Term Reversal (-)": {"ret_1_0": "rentabilidad del último mes", "rskew_21d": "asimetría de las rentabilidades diarias del mes (ReturnSkew de v4)"},
+  "Size": {"market_equity (-)": "log de la capitalización", "ami_126d (+)": "iliquidez de Amihud, 12 meses (Illiquidity de v4)", "dolvol_126d (-)": "volumen medio diario en dólares, 126 días"},
+  "no_aproximables": "El resto de miembros de cada tema JKP (p. ej. qmj, f_score, z_score, o_score, seas_*na, betas con otros modelos) no se calculan."
+ },
+
+ "puntuacion": {
+  "normalizacion": "Por fecha: winsorizar 1/99, rank-gauss, restar la media del sector FF12. No se limpia de tamaño (mataría el tema Size) ni de otras características.",
+  "tema": "media de los z disponibles del tema con signo, si hay al menos la mitad; re-estandarizada por fecha",
+  "compuesto": "media a igual peso de los temas disponibles, si hay al menos 7 de 13; re-estandarizada por fecha",
+  "pesos": "fijos e iguales. Sin estimación ni actualización bayesiana."
+ },
+
+ "escalera": {
+  "L0_estilo_JKP": "Por característica: largo tercil superior menos tercil inferior, ponderado por capitalización con tope en el percentil 80 de la sección; tema = media de sus características; multitema = media de los 13 temas. Bruto, sin neutralizar, rebalanceo mensual completo.",
+  "L1_compuesto_simple": "Compuesto de temas; 100 largos y 100 cortos a igual peso, sin neutralizar, rebalanceo mensual completo, bruto.",
+  "L2_motor_bruto": "Motor de v4 (cv.objetivo y p24.simula): 100/100 con permanencia (150), neutral a sector FF12 y beta, bruto 100 %, máximo 1 % por valor, banda 0,125 pp, ejecución al cierre siguiente. Bruto.",
+  "L3_motor_neto": "L2 con costes 0,02 $/acción + 6 pb por lado (máximo 40 pb), como p24 y p30. ESTA ES LA MEDIDA PRINCIPAL.",
+  "lectura": "L0->L1: agregación y ponderación; L1->L2: neutralidad y restricciones; L2->L3: costes."
+ },
+
+ "periodos": {"principal": "señales 2012-01..2021-11 (tramos 1+2 unidos)", "subperiodos": ["2012-01..2017-12 (WIKI)", "2018-01..2021-11 (AlgoSeek)"]},
+
+ "medidas": ["Sharpe anualizado, t de Newey-West (6), rentabilidad y volatilidad anuales, máxima caída, rotación, coste anual", "para L0: correlación mensual con el multitema JKP (media de mega y large, p31) en los mismos meses", "comparación descriptiva con la v4 en la misma muestra (p30: Sharpe neto TODOS -0,01)"],
+
+ "validacion_de_aproximaciones": "Si la correlación mensual de L0 con el multitema de JKP es < 0,5, se declara que las aproximaciones no reproducen a JKP y la lectura de la escalera queda limitada (la decisión de L3 se mantiene).",
+
+ "regla_de_decision": {
+  "COMPONENTE_CANDIDATO": "L3 TODOS Sharpe >= 0,30 y (Sharpe LISTA - Sharpe TODOS) <= 0,30. Pasa a diseño de combinación con otras primas y seguimiento en papel; no a dinero real.",
+  "DESCARTADO": "L3 TODOS Sharpe < 0,10",
+  "INCONCLUSO": "cualquier otro caso"
+ },
+
+ "sensibilidades": ["costes de 3 pb por lado en vez de 6 (nota de memoria de Darwinex Zero)", "sin 2012-2013 (cobertura de deslistadas de WIKI más débil, p29)", "brazo LISTA_DARWINEX", "los dos subperiodos por separado"],
+
+ "avisos": [
+  "No es una prueba fuera de muestra de las primas: p31 ya mostró los resultados de JKP 2012-2025. Sí es nueva la pérdida de implementación (L0->L3) con nuestros datos y nuestra cartera.",
+  "Potencia: con 119 meses el error típico del Sharpe ronda 0,32. Un Sharpe de 0,30 tiene t aprox. 1; 'candidato' no significa demostrado.",
+  "Las aproximaciones difieren de JKP (TTM frente a trimestral, menos miembros por tema, etiquetas XBRL incompletas).",
+  "Dos fuentes de precios unidas en 2018; el control de p30 mostró correlación 0,67 entre fuentes para la v4.",
+  "La v4 tuvo volatilidad de aprox. 3 % anual: incluso con Sharpe aceptable la rentabilidad absoluta es pequeña sin escalar, y la cuenta no admite apalancamiento.",
+  "2022-2026 queda fuera: los datos disponibles solo tienen empresas vivas y no ajustan dividendos."
+ ],
+
+ "alternativas_consideradas": [
+  "Pesos bayesianos o por rendimiento pasado: descartados para no estimar nada (la v4 ya lo hacía y perdió frente a la media simple).",
+  "Elegir solo los temas que aguantan en p31: descartado por sesgo de selección.",
+  "Seguimiento en papel desde hoy: es la única prueba verdaderamente fuera de muestra; se propone después si el resultado es candidato."
+ ]
+}

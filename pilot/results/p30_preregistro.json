@@ -1,0 +1,47 @@
+{
+ "estudio": "p30 · contraste de supervivencia de la v4 y de B en 2012-2017 con WIKI Prices (y 2012-2021 uniendo AlgoSeek)",
+ "fecha_registro": "2026-12-20",
+ "estado": "congelado antes de enlazar CIK, calcular señales o retornos con WIKI",
+ "pregunta": "¿Cuánto de la rentabilidad de la v4 y de B en 2012-2017 se debe a usar solo empresas supervivientes?",
+ "datos": {
+  "precios_2012_2017": "WIKI/PRICES (Nasdaq Data Link), cierre ajustado para retornos y cierre sin ajustar para costes; validado en p29",
+  "precios_2018_2021": "AlgoSeek (series ya calculadas en p24 y p28; sus resultados ya se conocen)",
+  "miembros": "composición histórica del S&P 500 (fja05680), data/raw/sp500_components.csv",
+  "fundamentales": "EDGAR companyfacts, point-in-time (presentado hasta el día anterior a la señal), como en p24 y p28",
+  "enlace_ticker_cik": "1) company_tickers.json actual; 2) prefijo del documento XBRL (campo instance de sub.txt) en los Financial Statement Data Sets de la SEC 2011q4-2018q1, aceptando solo un CIK con 10-K o 10-Q presentados durante la pertenencia al índice; 3) búsqueda por nombre en cik-lookup-data.txt validada con companyfacts, como en p2c. Lo que quede sin enlazar se informa; entra en TODOS sin fundamentales, por lo que el motor no lo puede seleccionar",
+  "sector": "grupos por SIC de EDGAR en los dos brazos, como el contraste AlgoSeek de p28"
+ },
+ "brazos": {
+  "TODOS": "todos los miembros del S&P 500 en cada fecha de señal, incluidos los que después salieron o dejaron de cotizar",
+  "LISTA_DARWINEX": "los mismos, restringidos a las empresas de la lista Darwinex de hoy (por CIK)",
+  "regla": "los dos brazos usan la misma fuente de precios, el mismo motor y los mismos fundamentales; solo cambia el universo"
+ },
+ "estrategias": {
+  "v4": "v4 de p24 (14 factores, prior restringido, actualización bayesiana anual con los datos del propio brazo hasta el año anterior), motor de p24 sin cambios",
+  "B": "B de p28 congelada: mismas 8 señales, signos, limpieza y compuesto; motor de la v4, neutral por grupo SIC",
+  "exploratorio": "grupos Software (ingreso diferido + emisión) y Farmacéuticas (capital de I+D) por separado, con el método de p28b (bruto, cubierto de beta). Solo se informa; no decide nada"
+ },
+ "muestras": {
+  "principal": "señales 2012-01 a 2017-12 (72 meses, solo WIKI: datos nuevos)",
+  "secundaria": "2012-01 a 2021-11 uniendo WIKI y AlgoSeek (incluye resultados ya conocidos)",
+  "solape": "2017: v4 y B en AlgoSeek frente a WIKI con el mismo universo, para medir la diferencia debida a la fuente de precios"
+ },
+ "medidas": "Sharpe neto anualizado de cada brazo; diferencia LISTA_DARWINEX - TODOS; t NW(6) de la diferencia mensual de retornos; rentabilidad anual, caída máxima, valores activos",
+ "criterios": {
+  "v4": "sigue como candidata para la cuenta si en la muestra principal Sharpe neto de TODOS >= 0,1 y diferencia LISTA - TODOS <= 0,3; si no, se retira como candidata",
+  "B": "sigue descartada salvo que en la muestra principal Sharpe neto de TODOS >= 0,5, t NW(6) >= 2 y diferencia <= 0,3; en ese caso pasaría a seguimiento en papel con controles de placebo previos"
+ },
+ "sensibilidades": [
+  "excluir 2012-2013, años en que WIKI cubre solo la mitad de las deslistadas",
+  "retorno de deslistado de -30 % (Shumway 1997) para las que cayeron más de un 50 % en los 12 meses previos a su último precio; 0 % en el resto (caso base: 0 % en todas)",
+  "excluir los meses-acción con discrepancia > 20 puntos entre WIKI y nuestros precios (escisiones y fusiones de p29)"
+ ],
+ "avisos_estadisticos": [
+  "No es una prueba fuera de muestra: la v4 y B se diseñaron con datos de supervivientes de 2012-2019. Mide el sesgo de supervivencia, no la validez fuera de muestra",
+  "Potencia baja: con 72 meses y correlación ~0,85 entre brazos, el error típico de la diferencia de Sharpe ronda 0,2; solo diferencias de ~0,45 o más darían t >= 2",
+  "Dos contrastes principales (v4 y B); el exploratorio no cuenta",
+  "Sesgo residual en TODOS: deslistadas de 2012-2013 cubiertas a medias y sin pago final de fusiones o liquidaciones",
+  "Solo S&P 500: la lista Darwinex real incluye valores fuera del índice"
+ ],
+ "regla": "no se reajusta nada tras ver resultados; los fallos de cálculo se corrigen y se documentan"
+}

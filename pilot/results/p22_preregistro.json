@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-14",
+ "aviso": "2022-2026 ya se había visto en p18-p20: es prueba de cordura, no evidencia limpia de alfa. La prueba limpia es la cartera simulada desde enero de 2027.",
+ "familias": {
+  "valor": [
+   "BEME",
+   "A2ME",
+   "CF2P",
+   "D2P",
+   "E2P",
+   "S2P",
+   "Q"
+  ],
+  "rentabilidad": [
+   "PROF",
+   "OP",
+   "ROA",
+   "ROE",
+   "RNA",
+   "PM",
+   "PCM",
+   "ATO"
+  ],
+  "inversion": [
+   "Investment",
+   "NOA",
+   "DPI2A",
+   "AC",
+   "OA"
+  ],
+  "momentum": [
+   "r12_2",
+   "r12_7",
+   "Rel2High"
+  ],
+  "reversion": [
+   "ST_REV"
+  ],
+  "riesgo_bajo": [
+   "Variance",
+   "IdioVol",
+   "Resid_Var"
+  ],
+  "liquidez": [
+   "LTurnover",
+   "Spread"
+  ]
+ },
+ "sin_familia": "AT, C, CF, CTO, D2A, FC2Y, Lev, OL, SGA2S, NI, SUV, LME, LT_Rev, r36_13, r2_1 (tamaño o sin teoría clara)",
+ "parametros": {
+  "adv_min": 50000000.0,
+  "precio_min": 10.0,
+  "haircut": 0.5,
+  "hl": 36,
+  "cap_fam": 0.35,
+  "cap_acc": 0.02,
+  "banda": 0.0025,
+  "vol_ventana": 6,
+  "vol_lt": 36,
+  "vol_mult": [
+   0.5,
+   1.5
+  ],
+  "bruto": 2.0,
+  "comision": 0.02,
+  "hs_suelo": 0.0001,
+  "swap_largo": -0.0002,
+  "swap_corto": 0.0001,
+  "valor_timing": 0.25,
+  "sigma_ventana": 60,
+  "sigma_min": 36
+ },
+ "variantes": {
+  "principal": "universo B, sin timing de valor",
+  "A_lista_hoy": "universo S&P ∩ lista Darwinex 2026-12-14",
+  "VT": "universo B + timing de valor ±25 % por diferencial de valoración"
+ },
+ "sensibilidad": "half-spread 0/5/10 pb; swaps tabla Darwinex (-0,02 %/día largos, +0,01 %/día cortos)",
+ "exito": "principal: Sharpe neto 2022-01..2026-11 > 0 con t > 2 y alfa FF5+UMD+BAB con t > 2",
+ "enmienda_v2": {
+  "fecha": "2026-12-14",
+  "hecha_tras_ver_v1": true,
+  "cambios": [
+   "half-spread fijo 3 pb (Corwin-Schultz daba 35-59 pb de mediana en el S&P 500, irreal; anulaba la mu neta de todas las familias y dejaba la cartera vacía hasta jul-2020); CS pasa a sensibilidad",
+   "tau = sqrt(var(media móvil 60 m del IC) - var(IC)/60), con suelo 0,25*|prior|: la versión 1 incluía el ruido de muestreo y hacía la actualización demasiado rápida"
+  ],
+  "v1": "results/p22_v1/"
+ }
+}

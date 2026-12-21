@@ -97,3 +97,13 @@ y solo se contrastan si ese cluster sobrevive al MDA. Informe: `variants/sp500/I
 ## Piloto S&P 500 2017–2021 con datos gratuitos (`pilot/`)
 
 Reconstrucción de las 46 características para los miembros reales del S&P 500 con AlgoSeek (precios, repo ML4T) y SEC EDGAR (fundamentales point-in-time), y test ciego 2018–2021 de los modelos congelados de la variante sp500. Ver `pilot/INFORME_PILOTO.md`. La descarga de EDGAR necesita la variable `EDGAR_IDENTITY` (nombre y email de contacto exigidos por la SEC) en `pilot/.env`, que no se versiona.
+
+El piloto sigue con los pasos p17–p33: datos 2022–2026, universo Darwinex, réplica y sesgo de supervivencia de la cartera v4 de Muse1 (WIKI Prices + SEC), diagnóstico de primas con JKP y OSAP (p31), y cartera multitema a igual peso con costes (p32, p33). Cada paso tiene su preregistro y su resultado en `pilot/results/`.
+
+## Réplica de Muse1 (`muse1_replica/`)
+
+Informe de la réplica independiente de `dgarciagud/Muse1` (rama estudio-v3-v4, commit `11820ed`), la parte 1 (tendencia con ETF), la revisión del código, el parche de rutas aplicado y las salidas de referencia. El código de Muse1 no se copia: `reproducir/descarga_todo.sh muse1` lo clona en ese commit y aplica el parche.
+
+## Reproducir los datos (`reproducir/`)
+
+`reproducir/descarga_todo.sh` vuelve a bajar todos los datos (unos 12 GB) con las versiones fijadas que se usaron. Requisitos y detalles en `reproducir/README.md`.

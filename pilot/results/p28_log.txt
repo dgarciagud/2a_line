@@ -1,0 +1,102 @@
+v4 {'meses': 180, 'ret_anual': 0.009911586386144242, 'vol': 0.041725843445029595, 'sharpe': 0.23754070781581563, 't_NW6': 0.7834509159296171, 'max_dd': -0.15498903492318783} 
+A  {'meses': 180, 'ret_anual': 0.008288717013049519, 'vol': 0.0397275434367643, 'sharpe': 0.20863905230493182, 't_NW6': 0.6985132295998692, 'max_dd': -0.15468716762670476}
+cobertura media por fecha: {'dif_ingreso': 44.2, 'emision': 35.5, 'inventario': 142.5, 'pedidos': 18.9, 'id_capital': 59.0, 'prestamos': 14.0}
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+B  {'meses': 180, 'ret_anual': 0.025092094518490426, 'vol': 0.030848066299773352, 'sharpe': 0.8134089921440159, 't_NW6': 3.5371630199619792, 'max_dd': -0.053720063299993126}
+/home/user/tfm_2a/pilot/src/p28_sectorial.py:382: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  cut = d - pd.Timedelta(days=1)
+/home/user/tfm_2a/pilot/src/p28_sectorial.py:387: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  k1 = z[(z.filed <= cut) & ((z.end - (e0 - pd.Timedelta(days=365))).abs().dt.days <= 45)]
+AlgoSeek TODOS {'meses': 47, 'ret_anual': -0.012714682342099385, 'vol': 0.021784354005159996, 'sharpe': -0.5836612065286716, 't_NW6': -1.081790370854456, 'max_dd': -0.0891565536212855} activos 179.31914893617022
+AlgoSeek LISTA_DARWINEX {'meses': 47, 'ret_anual': 0.0009261527184901077, 'vol': 0.021498028439454815, 'sharpe': 0.04308082115987723, 't_NW6': 0.07605806532320875, 'max_dd': -0.04884718027219581} activos 145.0
+{
+ "spanning_B": {
+  "2012_2026": {
+   "alfa_anual": 0.02160855868871963,
+   "t_alfa": 3.2885843404438653,
+   "meses": 180,
+   "betas": {
+    "v4": 0.045,
+    "MOM": -0.042,
+    "REV": 0.014,
+    "VAL": -0.159,
+    "BAJA_BETA": -0.909
+   },
+   "t_betas": {
+    "v4": 0.63,
+    "MOM": -0.64,
+    "REV": 0.32,
+    "VAL": -1.72,
+    "BAJA_BETA": -2.27
+   },
+   "R2": 0.060718699199555526
+  },
+  "2020_2026": {
+   "alfa_anual": 0.020526387673401564,
+   "t_alfa": 2.02567148965974,
+   "meses": 84,
+   "betas": {
+    "v4": -0.059,
+    "MOM": 0.072,
+    "REV": -0.005,
+    "VAL": 0.031,
+    "BAJA_BETA": -1.568
+   },
+   "t_betas": {
+    "v4": -0.81,
+    "MOM": 0.84,
+    "REV": -0.09,
+    "VAL": 0.32,
+    "BAJA_BETA": -3.31
+   },
+   "R2": 0.12115983546144404
+  }
+ },
+ "dsr_validacion": {
+  "A": {
+   "N=3": 0.46165868483474043,
+   "N=100": 0.03794926527757553
+  },
+  "B": {
+   "N=3": 0.7766938333098711,
+   "N=100": 0.1805218718875104
+  },
+  "C": {
+   "N=3": 0.7507890002367541,
+   "N=100": 0.15426152317229552
+  }
+ },
+ "supervivencia_algoseek_2018_2021": {
+  "TODOS": {
+   "meses": 47,
+   "ret_anual": -0.012714682342099385,
+   "vol": 0.021784354005159996,
+   "sharpe": -0.5836612065286716,
+   "t_NW6": -1.081790370854456,
+   "max_dd": -0.0891565536212855
+  },
+  "LISTA_DARWINEX": {
+   "meses": 47,
+   "ret_anual": 0.0009261527184901077,
+   "vol": 0.021498028439454815,
+   "sharpe": 0.04308082115987723,
+   "t_NW6": 0.07605806532320875,
+   "max_dd": -0.04884718027219581
+  },
+  "dif_sharpe_lista_menos_todos": 0.6267420276885488,
+  "t_NW6_dif": 2.6061543441289134,
+  "valores_por_grupo": {
+   "Otro": 340,
+   "Equipos y servicios sanitarios": 51,
+   "Bienes de capital": 42,
+   "Software y servicios": 37,
+   "Distribuci\u00f3n y retail discrecional": 35,
+   "Bancos": 24,
+   "Hardware y equipos tecnol\u00f3gicos": 19,
+   "Semiconductores y equipos": 17,
+   "Bienes duraderos y confecci\u00f3n": 17,
+   "Autom\u00f3viles y componentes": 6
+  }
+ }
+}

@@ -1,0 +1,92 @@
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v3_2026-12-15/scripts/backtest_v3.py replica/study_v3_2026-12-15/scripts/backtest_v3.py
+--- original/study_v3_2026-12-15/scripts/backtest_v3.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v3_2026-12-15/scripts/backtest_v3.py	2026-12-15 21:58:40.531967626 +0000
+@@ -4,9 +4,9 @@
+ import numpy as np, pandas as pd
+ from scipy import stats
+ sys.path.insert(0, str(Path(__file__).parent)); import v3
+-REG = v3.V2/"trials.jsonl"; NOMBRE = "composite_weekly_v3"
++REG = v3.V2/"replica_trials.jsonl"; NOMBRE = "composite_weekly_v3"
+ h = (v3.OUT/"congelado.sha256").read_text().split()[0]
+-assert hashlib.sha256((v3.V3/"scripts"/"v3.py").read_bytes()).hexdigest() == h
++assert hashlib.sha256(Path("/home/user/replica_muse1/parte2/original/study_v3_2026-12-15/scripts/v3.py").read_bytes()).hexdigest() == h  # réplica: copia con solo rutas cambiadas
+ previos = [json.loads(l) for l in REG.read_text().splitlines()]
+ assert all(t["trial"] != NOMBRE for t in previos), "ya ejecutado"
+ ns = v3.entorno(); p = pd.read_parquet(v3.D/"panel_weekly.parquet"); C = ns["close"].ffill()
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v3_2026-12-15/scripts/cribado_osap.py replica/study_v3_2026-12-15/scripts/cribado_osap.py
+--- original/study_v3_2026-12-15/scripts/cribado_osap.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v3_2026-12-15/scripts/cribado_osap.py	2026-12-15 21:58:33.074486051 +0000
+@@ -9,7 +9,7 @@
+ from pathlib import Path
+ import numpy as np, pandas as pd
+ from scipy import stats
+-sys.path.insert(0, str(Path(__file__).parent)); sys.path.insert(0, "/home/claude")
++sys.path.insert(0, str(Path(__file__).parent)); sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+ import v3, contraste_osap as co
+ 
+ def t_nw(x, L=3):
+@@ -63,7 +63,7 @@
+ print("ruido: supera sombras", fp/200, "p<.05", fb/200)
+ X = Y*.03*12**.5 + rng.standard_normal(Y.shape); M = matriz(rango(demean(X)), Y); print("senal plantada IC", np.nanmean(np.diag(M)).round(3), "t", round(t_nw(np.diag(M))[0], 1))
+ # B
+-ls, g = co.descarga_osap(v3.V2/"data"/"osap"); doc = pd.read_csv("/tmp/osap/SignalDoc.csv").set_index("Acronym")
++ls, g = co.descarga_osap(v3.V2/"data"/"osap"); doc = pd.read_csv(v3.V2/"data"/"osap"/"SignalDoc.csv").set_index("Acronym")
+ for nom, W in (("carteras originales", ls), ("sin microcaps (ME>NYSE20)", g)):
+     W = W.loc["2012-01":"2025-12"].apply(pd.to_numeric, errors="coerce"); W = W.loc[:, W.notna().sum() >= 120]
+     b = pd.DataFrame({k: (W[k].mean()*12, *t_nw(W[k])) for k in W}, index=["anual", "t", "n"]).T
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v3_2026-12-15/scripts/prior_bayes.py replica/study_v3_2026-12-15/scripts/prior_bayes.py
+--- original/study_v3_2026-12-15/scripts/prior_bayes.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v3_2026-12-15/scripts/prior_bayes.py	2026-12-15 21:58:33.076109479 +0000
+@@ -2,7 +2,7 @@
+ import sys
+ from pathlib import Path
+ import numpy as np, pandas as pd, yfinance as yf
+-sys.path.insert(0,'/home/claude'); import contraste_osap as co
++sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2])); import contraste_osap as co
+ _, g = co.descarga_osap(Path(__file__).resolve().parents[2]/'study_2026-12-14'/'data'/'osap')
+ H='BM EP PayoutYield RoE GP IdioVolAHT Mom12m High52 EarningsSurprise RevenueSurprise Accruals AssetGrowth grcapx3y NetDebtFinance'.split()
+ V='NOA LRreversal ChAssetTurnover Investment GrSaleToGrOverhead ChNWC PS ChTax PctAcc MomSeason Coskewness ReturnSkew VolumeTrend PriceDelaySlope Illiquidity'.split()
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v3_2026-12-15/scripts/v3.py replica/study_v3_2026-12-15/scripts/v3.py
+--- original/study_v3_2026-12-15/scripts/v3.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v3_2026-12-15/scripts/v3.py	2026-12-15 21:58:33.070413479 +0000
+@@ -276,12 +276,12 @@
+     f = pd.read_parquet(D/"fundamentals.parquet"); u = f[f.date == date(2026, 12, 11)].set_index("ticker")
+     cap = p[p.date == p.date.max()].set_index("ticker").mktcap*ns["raw"].iloc[-1]/ns["raw"].loc[p.date.max()]
+     cap = cap.drop(EXCLUIDOS, errors="ignore")
+-    q = (cap/pd.read_csv("/tmp/v/caps.csv", index_col=0).yahoo).dropna()
++    q = (cap/pd.read_csv(D/"yahoo_marketcap_2026-12-15.csv", index_col=0).yahoo).dropna()
+     R["2 dentro 10% Yahoo"] = (round(float((abs(q-1) <= .1).mean()), 3), len(q), q[abs(q-1) > .1].round(2).to_dict())
+     s = m.sort_values(["ticker", "date"]); j = np.log(s.mktcap/s.groupby("ticker").mktcap.shift())
+     sal = s[j.abs() > np.log(3)].assign(x=np.exp(j)); sal = sal.assign(a=s.groupby("ticker").acc.shift())
+     R["3 saltos>3x"] = len(sal); print(sal[["ticker", "date", "x", "acc", "a", "fuente"]].to_string())
+-    sys.path.insert(0, "/home/claude"); import contraste_osap as co
++    sys.path.insert(0, str(ROOT)); import contraste_osap as co
+     o, _ = co.descarga_osap(V2/"data"/"osap"); C = ns["close"]; me = sorted(m.date.unique())
+     fwd = {a: (pd.Timestamp(b).to_period("M"), C.loc[b]/C.loc[a]-1) for a, b in zip(me[:-1], me[1:])}
+     for c, sg, n in (("ey", 1, "EP"), ("leverage", -1, "BookLeverage")):
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v4_2026-12-15/scripts/backtest_v4.py replica/study_v4_2026-12-15/scripts/backtest_v4.py
+--- original/study_v4_2026-12-15/scripts/backtest_v4.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v4_2026-12-15/scripts/backtest_v4.py	2026-12-15 21:58:40.532201493 +0000
+@@ -4,8 +4,8 @@
+ import numpy as np, pandas as pd
+ from scipy import stats
+ sys.path.insert(0, str(Path(__file__).parent)); import cartera_v4 as cv, v3
+-V4 = cv.OUT.parent; subprocess.run(["sha256sum", "-c", "--quiet", "output/congelado.sha256"], cwd=V4, check=True)
+-REG = v3.V2/"trials.jsonl"; NOM = "bayes_monthly_v4"; prev = [json.loads(l) for l in REG.read_text().splitlines()]; assert all(t["trial"] != NOM for t in prev)
++V4 = cv.OUT.parent; subprocess.run("grep scripts/ output/congelado.sha256 | sha256sum -c --quiet", shell=True, cwd="/home/user/replica_muse1/parte2/original/study_v4_2026-12-15", check=True)  # réplica: scripts originales
++REG = v3.V2/"replica_trials.jsonl"; NOM = "bayes_monthly_v4"; prev = [json.loads(l) for l in REG.read_text().splitlines()]; assert all(t["trial"] != NOM for t in prev)
+ ns = v3.entorno(); p = pd.read_parquet(cv.D/"scores.parquet"); C = ns["close"].ffill(); ok = p.composite.notna(); rng = np.random.default_rng(0); ts = []
+ for _ in range(5):
+     q = p.copy(); q.loc[ok, "composite"] = rng.standard_normal(ok.sum()); a, _ = cv.simula(ns, q); ts.append(a.bruto.mean()/a.bruto.std()*len(a)**.5)
+diff -ruN -x data -x output -x '*.jsonl' -x __pycache__ -x reports -x MANIFEST.json original/study_v4_2026-12-15/scripts/factores_v4.py replica/study_v4_2026-12-15/scripts/factores_v4.py
+--- original/study_v4_2026-12-15/scripts/factores_v4.py	2026-12-15 19:09:33.000000000 +0000
++++ replica/study_v4_2026-12-15/scripts/factores_v4.py	2026-12-15 21:58:33.072729832 +0000
+@@ -6,7 +6,7 @@
+ from pathlib import Path
+ import numpy as np, pandas as pd
+ V4 = Path(__file__).resolve().parents[1]; ROOT = V4.parent; D, OUT = V4/"data", V4/"output"
+-sys.path.insert(0, str(ROOT/"study_v3_2026-12-15"/"scripts")); sys.path.insert(0, "/home/claude"); sys.path.insert(0, str(ROOT))
++sys.path.insert(0, str(ROOT/"study_v3_2026-12-15"/"scripts")); sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT))
+ import v3; bf = v3.bf
+ MIN_FECHA = "2005-01-01"
+ I = dict(at=["Assets"], act=["AssetsCurrent"], lct=["LiabilitiesCurrent"],

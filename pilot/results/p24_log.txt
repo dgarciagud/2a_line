@@ -1,0 +1,27 @@
+/home/user/tfm_2a/pilot/src/p24_supervivencia.py:96: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  cut = d - pd.Timedelta(days=1)
+TODOS {"ret_anual": -0.031447124668892164, "vol_anual": 0.03869845017222078, "sharpe": -0.8126197439158973, "max_dd": -0.15212362798279377, "meses": 47}
+COTIZAN_HOY {"ret_anual": -0.037485594343738764, "vol_anual": 0.035209073228921195, "sharpe": -1.0646572291186467, "max_dd": -0.166059390670655, "meses": 47}
+LISTA_DARWINEX {"ret_anual": -0.03116802960102298, "vol_anual": 0.03905653895489945, "sharpe": -0.7980233383458343, "max_dd": -0.15191865560230344, "meses": 47}
+{
+ "TODOS-LISTA_DARWINEX": {
+  "media_anual": -0.00027909506786917706,
+  "t_NW3": -0.03721828717881748,
+  "ic95_anual": [
+   -0.014976878724472353,
+   0.014418688588734
+  ],
+  "corr": 0.9097031802077615,
+  "dif_sharpe": -0.014596405570063031
+ },
+ "TODOS-COTIZAN_HOY": {
+  "media_anual": 0.006038469674846619,
+  "t_NW3": 1.0217485282594319,
+  "ic95_anual": [
+   -0.005545007311277555,
+   0.01762194666097079
+  ],
+  "corr": 0.9416353119883442,
+  "dif_sharpe": 0.2520374852027494
+ }
+}

@@ -1,0 +1,85 @@
+tramo1_WIKI filas 34906 valores medios por fecha 484.8
+tramo1_WIKI TODOS {'L0': 0.63, 'L1': 0.33, 'L2': 0.87, 'L3': 0.56, 'L3_3pb': 0.65}
+tramo1_WIKI LISTA_DARWINEX {'L0': 0.39, 'L1': 0.13, 'L2': 0.4, 'L3': 0.11, 'L3_3pb': 0.2}
+tramo 2: sec_id con historia WIKI unida 526 de 629
+  fundamentales 0 de 581
+  fundamentales 100 de 581
+  fundamentales 200 de 581
+  fundamentales 300 de 581
+  fundamentales 400 de 581
+  fundamentales 500 de 581
+tramo2_AlgoSeek filas 23697 valores medios por fecha 504.2
+tramo2_AlgoSeek TODOS {'L0': 0.14, 'L1': -0.21, 'L2': 0.27, 'L3': 0.04, 'L3_3pb': 0.11}
+tramo2_AlgoSeek LISTA_DARWINEX {'L0': 0.09, 'L1': -0.27, 'L2': 0.32, 'L3': 0.13, 'L3_3pb': 0.2}
+{
+ "principal_TODOS": {
+  "L0": {
+   "meses": 119,
+   "ret_anual": 0.0028212601643086265,
+   "vol": 0.006628151994678058,
+   "sharpe": 0.4256480790684795,
+   "t_NW6": 1.5607421843814502,
+   "max_dd": -0.014289757444788664
+  },
+  "L1": {
+   "meses": 119,
+   "ret_anual": 0.0032877063526254727,
+   "vol": 0.031242811415106344,
+   "sharpe": 0.10523081002357616,
+   "t_NW6": 0.3881667719701087,
+   "max_dd": -0.07670617734811314
+  },
+  "L2": {
+   "meses": 119,
+   "ret_anual": 0.016537733972344065,
+   "vol": 0.027619849715410406,
+   "sharpe": 0.5987626342194355,
+   "t_NW6": 2.314749777848951,
+   "max_dd": -0.035760493550180295
+  },
+  "L3": {
+   "meses": 119,
+   "ret_anual": 0.009121851354589528,
+   "vol": 0.027611695656786926,
+   "sharpe": 0.3303618679553056,
+   "t_NW6": 1.2719518019988647,
+   "max_dd": -0.047902638906429984
+  },
+  "L3_3pb": {
+   "meses": 119,
+   "ret_anual": 0.01136291398215607,
+   "vol": 0.027589382755873543,
+   "sharpe": 0.4118582167169725,
+   "t_NW6": 1.5881185969401685,
+   "max_dd": -0.04294697594732988
+  }
+ },
+ "L3_lista_menos_todos": {
+  "dif_sharpe": -0.21032374881058385,
+  "corr": 0.8659079297108616,
+  "meses": 119
+ },
+ "validacion_JKP": {
+  "corr_L0_multitema": 0.6162483516833165,
+  "meses": 119,
+  "sharpe_JKP_mismos_meses": 0.6119534163519247,
+  "sharpe_L0_mismos_meses": 0.4256480790684795,
+  "corr_por_tema": {
+   "Value": 0.7648805452186662,
+   "Profitability": 0.3855139501127178,
+   "Quality": 0.7269901632175393,
+   "Profit Growth": 0.7236215802137541,
+   "Momentum": 0.8714496348721531,
+   "Investment": 0.7781268136346723,
+   "Debt Issuance": 0.5411958048813489,
+   "Accruals": 0.48122706791308073,
+   "Low Leverage": 0.6818847280050736,
+   "Low Risk": 0.8203234714770906,
+   "Seasonality": -0.040070358876317776,
+   "Short-Term Reversal": 0.6441714543792966,
+   "Size": 0.44894491395944325
+  },
+  "aproximaciones_validas": true
+ },
+ "decision": "COMPONENTE_CANDIDATO"
+}

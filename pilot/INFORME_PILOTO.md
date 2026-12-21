@@ -464,6 +464,261 @@ Quedan fuera LT_Rev (sin datos) y r36_13 (solo 2020–2021).
 - **La rentabilidad contable es el único grupo que mejora con el tiempo** (PROF, OP, RNA, ATO, C, márgenes). PROF es la más constante en los tres tramos.
 - Encaja con el arbitraje de las anomalías tras su publicación. También advierte que elegir señales por su historia larga habría llevado a las equivocadas.
 
+### 5 duodecies. Fuera de muestra 2022 – nov. 2026: ¿siguieron funcionando los mejores factores de 2018-2021?
+
+`p17_data_2026.py` (datos) y `p18_oos_2022_2026.py` (backtest). El preregistro está en `results/p18_preregistro.json`, escrito antes de calcular ningún retorno de 2022 en adelante. Resultados en `results/p18_oos_2022_2026.csv`, validación en `results/p18_validacion_2018_2021.csv` y figura en `results/figures/p18_oos_2022_2026.png`.
+
+**Datos**, todos públicos:
+- **Composición histórica del S&P 500:** fja05680/sp500, GitHub. Última fecha de cambio: 2026-08-18; desde entonces se mantiene esa lista.
+- **Precios diarios:** dataset de Hugging Face AYUSHKHAIRE/all-stock-market-data-daily-updates (CC0), hasta el 2026-12-05.
+  - Las series están ajustadas por splits, pero no por dividendos.
+  - Cuatro ficheros vigentes estaban truncados a una sola fila (AES, TECH, KVUE, WBD); se recuperaron de versiones anteriores del repositorio.
+  - Los tickers se enlazan por tramo de pertenencia y CIK. Así se resuelven los cambios de nombre (FB→META, ANTM→ELV…) y los tickers que pasaron a otra empresa (FOX, IR, DOW).
+- **Fundamentales:** EDGAR, igual que en el resto del piloto, más 74 CIK nuevos.
+- **Factores diarios:** French, hasta el 2026-10-30.
+
+**Limitaciones de los datos:**
+- **Sesgo de supervivencia.** Faltan las empresas que dejaron de cotizar y ya no están en la fuente. Los miembros con precio son el 94 % en 2022, el 96 % en 2023–2024, el 98 % en 2025 y casi el 100 % en 2026. Entre los que faltan están SIVB, FRC y SBNY (quiebras de 2023), ATVI, TWTR, PXD y HES.
+- **Sin dividendos.** Los retornos son solo de precio.
+- **Características que no se pueden reconstruir.** Las diez que usan capitalización o un factor de split para las acciones de EDGAR: LME, LTurnover, A2ME, BEME, CF2P, D2P, E2P, Q, S2P y NI.
+
+**Validación en 2018–2021**, nueva fuente frente a AlgoSeek:
+- Retornos mensuales por acción: correlación 0,998 en 21 481 pares. La diferencia media es de 0,17 %/mes, que corresponde a los dividendos.
+- Series Q5−Q1 neutralizadas: correlación entre 0,85 y 0,99 según la característica.
+- Los ocho factores preregistrados tienen Sharpe positivo en 2018–2021 con los datos nuevos (de 0,22 a 0,90; combinada 1,64).
+
+**Diseño:**
+- **Factores preregistrados:** los ocho con Sharpe Q5−Q1 neutralizado ≥ 0,5 en 2018–2021 (p16): ST_REV, PROF, RNA, OP, OL, AT, ROE y D2A.
+- **Cartera combinada:** media equiponderada de los ocho Q5−Q1.
+- **Construcción:** la de p15/p16.
+- **Costes:** 8 pb por unidad de rotación, sin financiación (Darwinex Zero).
+
+| Factor | Sharpe 2018–21 | Sharpe 2022–26 bruto | Sharpe 2022–26 neto | t | Sharpe 2022–24 | Sharpe 2025–26 |
+|---|---|---|---|---|---|---|
+| ST_REV | 0,84 | −0,26 | −0,49 | −0,6 | −0,09 | −0,44 |
+| PROF | 0,80 | −0,04 | −0,06 | −0,1 | 0,46 | −0,53 |
+| RNA | 0,90 | −0,34 | −0,36 | −0,8 | 0,45 | −2,06 |
+| OP | 0,51 | 0,01 | −0,01 | 0,0 | 0,53 | −0,94 |
+| OL | 0,78 | −0,49 | −0,50 | −1,1 | −0,69 | −0,37 |
+| AT | 0,80 | −1,15 | −1,16 | −2,6 | −0,75 | −2,08 |
+| ROE | 0,60 | −0,20 | −0,23 | −0,4 | 0,46 | −1,37 |
+| D2A | 0,22 | −0,24 | −0,25 | −0,5 | −0,63 | 0,20 |
+| **Combinada** | 1,64 | **−0,61** | **−0,72** | −1,4 | −0,03 | −1,34 |
+
+**Lectura:**
+- **No se cumple el criterio de éxito preregistrado.** La combinada pierde un 0,22 %/mes bruto, con t = −1,4. Solo OP queda en cero (0,01); los otros siete factores tienen Sharpe negativo en 2022–2026.
+- **La rentabilidad contable (PROF, OP, RNA, ROE) aguanta en 2022–2024**, con Sharpe de 0,45 a 0,53, más bajo que en 2018–2021. **Se hunde en 2025–2026.**
+- **ST_REV**, el único factor significativo dentro del sector en 2018–2021, pierde un 18 % en 2025. Con su rotación (alrededor de 3,2 al mes), los costes empeoran el resultado.
+- **AT (empresas pequeñas dentro del S&P 500) es el peor**, con t = −2,6. Es el reflejo de la concentración en megacapitalizaciones.
+- **Los que mejor funcionaron fuera de muestra no estaban preregistrados:** AC (Sharpe 0,96, t 2,1) y OA (0,91, t 2,0). Con 36 características, uno o dos con t ≈ 2 es lo esperable por azar.
+
+**Doble comprobación** (los resultados cambian mucho respecto a 2018–2021, así que se revisaron datos y método):
+1. **Splits.** Los precios están bien ajustados retroactivamente: no hay saltos en los splits de NVDA, AVGO, WMT, CMG, AAPL, TSLA, GOOGL ni AMZN.
+2. **Contraste con una fuente independiente.** Un índice ponderado por capitalización construido con nuestros precios (acciones de la portada de los 10-K) correla 0,97 al día con el SPY intradía (Hugging Face voigtstefan/sp500, de LOBSTER), de diciembre de 2024 a noviembre de 2026, y su retorno mensual es muy parecido.
+   - La acción media del índice sí se separa del índice ponderado: en julio y octubre de 2026 el SPY cae y la media equiponderada sube un 2 % y un 5 %. Esa separación está en los datos y no es un error.
+   - Las dos mitades aleatorias del universo correlan entre 0,93 y 0,99 al día, sin desfases de fecha.
+3. **Enlace erróneo corregido.** PARA apuntaba a otra empresa que hoy usa ese ticker (precios de 10⁶ $); se enlazó a PSKY (Paramount, CIK 813828). La combinada pasa de −0,64 a −0,61.
+4. **Retornos winsorizados al 1/99 % por mes.** PROF y OP quedan en 0,14–0,17, el resto negativos.
+5. **IC de Spearman neutralizado.** Ya en 2018–2021 ningún IC de los ocho era significativo; el más alto es el de AT (t = 1,9). En 2022–2026 los de rentabilidad son prácticamente cero (0,003 a 0,007) y AT y D2A son negativos y significativos (t = −2,8 y −2,7).
+6. **Los fundamentales no están desfasados.** Unos 600 10-K por ejercicio cada año y demora de presentación estable (~50 días).
+7. **Las pérdidas están repartidas** entre muchos meses (el peor de la combinada, −3,4 %); no las explica un mes atípico.
+8. **Referencia histórica** con la misma regla en CPZ: cada año de 1976 a 2011, factores con Sharpe neutralizado ≥ 0,5 en los 4 años previos, cartera combinada en los 5 siguientes.
+   - Los seleccionados pasan de Sharpe 0,95 a 0,28 de media, y la combinada de 1,96 a 0,68.
+   - Para las ventanas que empiezan en 2001–2011, la combinada tiene Sharpe medio −0,19; en 8 de las 11 es negativa (2003: −0,86; 2009: −0,65).
+   - Un −0,6 como el de 2022–2026 está dentro de lo que la propia historia reciente hacía esperar.
+   - Además, con 48 meses el error estándar del Sharpe anual es de ~0,5: un 0,8 de 2018–2021 elegido entre 36 características no se distingue de cero.
+
+**Conclusión:** el cambio no viene de un error en los datos. Combina una selección por ruido en una ventana corta con un periodo, 2025–2026, especialmente adverso para la acción media del índice frente a las grandes. Es la misma pauta del resto del TFM: lo que mejor funciona en una ventana de cuatro años no predice la siguiente.
+
+### 5 terdecies. Datos contables sin esperar a julio, con 10-K y 10-Q
+
+`p19_quarterly.py`. Resultados en `results/p19_variantes_trimestrales.csv` y figura en `results/figures/p19_variantes_trimestrales.png`.
+
+Se comparan tres versiones de las características contables; las de mercado (ST_REV) no cambian. Todas usan solo cifras del propio informe original o publicadas antes de su fecha.
+
+**A) Julio (convención Fama-French, la de 5 duodecies).** Del cierre del ejercicio al mes de uso pasan 14 meses de mediana; desde la presentación, 12.
+
+**B) 10-K inmediato.** Último 10-K presentado al menos un día antes del cierre de t−1.
+
+**C) 10-K + 10-Q inmediato** (el 78 % de las filas usa un 10-Q):
+- Flujos en suma móvil de 12 meses: acumulado del año + ejercicio anterior − acumulado del año anterior en la misma fecha.
+- Del cierre del trimestre al mes de uso, mediana de 4 meses (de 2,2 a 5); desde la presentación, 2,7 meses.
+
+**Controles de la versión trimestral:**
+- La suma de 12 meses del tercer trimestre coincide con el ejercicio que se presenta tres meses después: diferencia mediana de ventas del 1,4 %, y solo el 1 % de los casos difiere más de un 50 %.
+- Apple da 391 000 M$ de ventas en el ejercicio 2024 y 395 800 M$ en los 12 meses al primer trimestre de 2025.
+- Cobertura igual que en la versión de julio.
+
+| Sharpe | 18–21 A | 18–21 B | 18–21 C | 22–26 A | 22–26 B | 22–26 C | 22–24 C | 25–26 C |
+|---|---|---|---|---|---|---|---|---|
+| PROF | 0,86 | 1,13 | 0,69 | −0,01 | −0,20 | −0,28 | 0,21 | −0,72 |
+| RNA | 0,88 | 0,63 | 0,06 | −0,38 | −0,53 | −0,52 | −0,26 | −1,12 |
+| OP | 0,19 | 0,71 | 0,41 | 0,18 | −0,07 | −0,14 | 0,25 | −0,68 |
+| OL | 1,20 | 0,51 | 0,09 | −0,43 | −0,06 | 0,07 | 0,02 | 0,12 |
+| ROE | 0,61 | 0,48 | −0,07 | −0,21 | −0,18 | −0,19 | 0,51 | −1,51 |
+| AT | 0,80 | 0,81 | 0,88 | −1,15 | −1,21 | −1,14 | −0,77 | −1,94 |
+| D2A | 0,22 | 0,23 | 0,22 | −0,28 | −0,46 | −0,51 | −0,74 | −0,15 |
+| **Combinada** (con ST_REV) | 1,63 | 1,50 | 0,83 | **−0,58** | **−0,65** | **−0,69** | −0,24 | −1,26 |
+
+La combinada neta de costes en 2022–2026 queda en −0,69 (A), −0,76 (B) y −0,83 (C).
+
+**Lectura:**
+- **Usar el dato antes no mejora nada.** Fuera de muestra, las tres versiones dan lo mismo o algo peor con el dato más reciente.
+- **Ni siquiera ayuda en 2018–2021.** La rentabilidad con 10-Q tiene un Sharpe mucho menor (RNA 0,06, ROE −0,07 frente a 0,88 y 0,61): parte del buen resultado de 2018–2021 dependía del momento en que se actualiza la señal, no de la información contable.
+- **El motivo es que estas ratios son muy persistentes.** El orden de las empresas con 10-Q y con 10-K anual correla 0,90–0,99 cada mes, así que actualizar trimestralmente cambia pocas posiciones. Lo que se gana en frescura se va en ruido trimestral (estacionalidad y partidas extraordinarias).
+- **No hay rastro de que la convención de julio escondiera valor.** La conclusión de 5 duodecies no depende del retraso de la información contable.
+
+### 5 quaterdecies. Ratios contra valor de mercado (2018 – nov. 2026), exploratorio
+
+`p20_market_ratios.py`. Resultados en `results/p20_ratios_mercado.csv`.
+
+En p18 faltaban las diez características que usan capitalización. Para recuperarlas:
+- **Splits.** Se detectan en las series de acciones de EDGAR (portada, balance y media ponderada) como saltos con un ratio de split exacto. Las acciones se llevan a la base de hoy, la misma que la de los precios ajustados. Se recuperan bien los splits de NVDA (4 y 10), AAPL (7 y 4), TSLA (5 y 3), AMZN (20), WMT (3), AVGO (10) y CMG (50).
+- **Validación de la capitalización frente a AlgoSeek, 2018–2021.** Correlación de rangos mensual de 0,993 y ratio mediano de 1,00. El 1,3 % de los pares difiere más de un 50 %.
+
+**Tres variantes:**
+- **dic:** contables de julio y capitalización de diciembre (Fama-French, como p4).
+- **actual:** contables de julio y capitalización del mes anterior (Asness y Frazzini, 2013).
+- **actual_q:** último 10-K/10-Q y capitalización del mes anterior.
+
+No estaban en el preregistro de p18.
+
+| Sharpe bruto | 18–21 AlgoSeek (dic) | 18–21 dic | 22–26 dic | t | 22–24 dic | 25–26 dic | 22–26 actual | 22–26 actual_q |
+|---|---|---|---|---|---|---|---|---|
+| S2P | −0,38 | −0,43 | 0,96 | 2,1 | 0,43 | 2,06 | 0,69 | 0,79 |
+| A2ME | −0,47 | −0,57 | 0,91 | 2,0 | 0,34 | 2,45 | 0,59 | 0,60 |
+| Q (−) | −0,50 | −0,60 | 0,92 | 2,0 | 0,31 | 2,50 | 0,54 | 0,53 |
+| CF2P | −0,03 | −0,19 | 0,67 | 1,5 | 0,44 | 1,06 | 0,27 | 0,42 |
+| E2P | −0,03 | −0,35 | 0,64 | 1,4 | 0,41 | 0,98 | 0,39 | 0,49 |
+| BEME | −0,47 | −0,58 | 0,50 | 1,1 | −0,28 | 2,04 | 0,25 | 0,32 |
+| D2P | −0,48 | −0,67 | 0,16 | 0,4 | −0,38 | 0,99 | −0,03 | −0,16 |
+| LME (−) | 0,10 | 0,08 | −0,07 | −0,2 | −0,22 | 0,19 | | |
+| LTurnover (−) | −0,20 | −0,09 | −0,20 | −0,4 | 0,09 | −0,79 | | |
+
+**Lectura:**
+- **Las ratios de valor dan la vuelta.** Eran de lo peor en 2018–2021, y por eso no entraron en el preregistro. Son de lo mejor en 2022–2026, sobre todo en 2025–2026, justo cuando se hunde la rentabilidad.
+- **Valor y rentabilidad se compensan.** La cartera de valor (BEME, S2P, A2ME, E2P y CF2P, capitalización de diciembre) y la de rentabilidad (PROF, OP, RNA y ROE) tienen correlación mensual de −0,48 (−0,63 en 2018–2021). Mezcladas al 50 %:
+
+| Sharpe | Valor | Rentabilidad | 50/50 |
+|---|---|---|---|
+| 2018–21 | −0,46 | 0,84 | −0,08 |
+| 2022–26 | 0,83 | −0,16 | 0,68 (59 % de meses positivos) |
+| 2022–24 | 0,29 | 0,54 | 0,74 |
+| 2025–26 | 1,99 | −1,27 | 0,60 |
+
+  Es el argumento clásico de Novy-Marx (2013) y Asness, Frazzini e Israel: el valor y la calidad se cubren entre sí.
+- **Usar la capitalización del mes anterior no mejora el valor en este periodo; lo empeora.** BEME pasa de 0,50 a 0,25 y S2P de 0,96 a 0,69. La versión con precio actual está correlacionada negativamente con el momentum, y el momentum fue positivo en 2022–2026.
+- **Aviso: es un análisis a posteriori.** Ninguna de estas señales se habría elegido con la regla de p18, porque en 2018–2021 tenían Sharpe negativo. Lo único que se puede defender antes de ver los datos es la diversificación: combinar familias de señales con correlación negativa en lugar de elegir las ganadoras de una ventana corta.
+
+### 5 quindecies. Universo Darwinex y plan integrado (factores limpios + prior bayesiano)
+
+`p21_darwinex_universe.py` y `p22_integrado.py`. Preregistro en `results/p22_preregistro.json`, con una enmienda (v2) hecha **después de ver la v1**. La v1 queda en `results/p22_v1/`.
+
+**Universo Darwinex** (tabla pública de condiciones, 14-12-2026): 667 acciones de EE. UU.
+- 419 están hoy en el S&P 500, 45 estuvieron en 2017–2026 y 203 nunca han estado (medianas empresas, de 3 a 6 veces menos líquidas).
+- 84 miembros del S&P 500 no tienen CFD: inmobiliarias cotizadas, eléctricas, sociedades extranjeras y salidas a bolsa recientes.
+- Condiciones iguales para todas: comisión de 0,02 $ por acción y orden; corto disponible en 666 de 667 (no en OTIS); margen del 20 % (50–100 % en 10 bancos regionales).
+- Swaps de la tabla de Darwinex: −0,02 %/día en largos y +0,01 %/día en cortos. **Darwinex Zero no los cobra** (confirmado por el usuario el 14-12-2026), así que el escenario principal sin swaps es el que aplica.
+
+**Universo B, por reglas y con datos de t−1:**
+- miembros del S&P 500;
+- liquidez mediana de 3 meses ≥ 50 M$, deflactada;
+- precio ≥ 10 $;
+- sin inmobiliarias cotizadas (SIC 6798) ni sociedades extranjeras.
+
+Frente a la lista real de noviembre de 2026: el 90 % de lo que admite está en Darwinex y cubre el 96 % de lo que Darwinex ofrece. Tamaño medio de 370 a 440 acciones. La variante A (S&P 500 ∩ lista de hoy) tiene sesgo de supervivencia.
+
+**Diseño:**
+- **Familias de la literatura:** valor, rentabilidad, inversión, momentum, reversión, riesgo bajo y liquidez.
+- **Limpieza de cada familia:** se limpia cada mes de beta, tamaño, industria (SIC a 2 dígitos) y volatilidad. Valor y momentum se quitan solo de las demás familias.
+- **Prior:** IC de CPZ, 500 mayores, 1967–2016, × 0,5.
+- **Actualización:** EWMA con vida media de 36 meses y contracción k = τ²/(τ²+SE²).
+- **Pesos:** w ∝ Σ⁻¹μ, con μ neto de coste y entre 0 y 35 % por familia. Revisión trimestral y escalado por volatilidad.
+- **Cartera:** neutral a sector FF12 y a beta (Vasicek). Bruto 2, máximo 2 % por acción, banda de no negociación de 0,25 pp.
+- **Costes:** comisión de Darwinex + half-spread de 3 pb.
+- **Tiempo real:** todo el periodo 2017–2026 se calcula con información hasta t−1.
+
+**Enmienda v2, tras ver la v1:**
+1. El half-spread de Corwin-Schultz daba 35–59 pb de mediana en el S&P 500, cuando el diferencial real ronda 2–5 pb. Dejaba negativa la μ neta de todas las familias y la cartera vacía hasta julio de 2020. Se pasa a 3 pb fijos y Corwin-Schultz queda como sensibilidad.
+2. τ incluía el ruido de muestreo de las medias móviles y hacía la actualización demasiado rápida. Ahora τ² = var(media de 60 m) − var(IC)/60.
+
+La v1 dio Sharpe neto de 0,54 en 2022–2026 y la v2 da 0,27. La enmienda no mejoró el resultado.
+
+**Resultados v2** (neto, Sharpe anualizado; α frente a FF5 + UMD + BAB, t con Newey-West de 3 retardos; factores hasta septiembre de 2026):
+
+| Serie | 2018–21 | 2022–26 | t 22–26 | α anual 22–26 (t) | Máx. caída 22–26 | Meses + |
+|---|---|---|---|---|---|---|
+| Integrada principal (B) | 0,17 | 0,27 | 0,6 | 0,2 % (0,1) | −6,6 % | 56 % |
+| Integrada A (lista de hoy) | 0,01 | 0,32 | 0,7 | 0,7 % (0,4) | −5,3 % | 56 % |
+| Integrada + timing de valor | 0,17 | 0,24 | 0,5 | 0,1 % (0,0) | −6,9 % | 56 % |
+| p18 combinada, universo B | 1,49 | −0,54 | −1,2 | −2,4 % (−1,3) | −14,6 % | 46 % |
+| 50/50 valor + rentabilidad (elegida viendo 2022–26) | −0,83 | 0,81 | 1,8 | 2,9 % (1,5) | −4,8 % | 53 % |
+
+Sensibilidad de la principal en 2022–26:
+
+| Supuesto | Sharpe neto 2022–26 |
+|---|---|
+| Half-spread 0 pb | 0,32 |
+| Half-spread 5 pb | 0,23 |
+| Half-spread 10 pb | 0,14 |
+| Corwin-Schultz | −0,21 |
+| Swaps de la tabla de Darwinex | −0,49 |
+
+Sharpe deflactado de 2022–26: 0,15 con N = 50 pruebas y 0,06 con N = 500.
+
+**Lectura:**
+- **No se cumple el criterio preregistrado** (t > 2 en Sharpe y en α). La cartera integrada es mucho más estable que p18:
+  - caída máxima −6,6 % frente a −14,6 %;
+  - 15 meses como máximo bajo el máximo anterior, frente a 36.
+
+  Pero su rendimiento es casi cero y no deja α frente a los factores conocidos.
+- **Familias limpias, 2022–26:** solo el momentum tiene α significativa frente a FF5 + UMD + BAB (1,9 % al año, t 2,3).
+  - El valor limpio no deja α (t 0,3): su ganancia de 2022–2026 fue exposición a HML.
+  - En 2018–2021 el valor limpio perdió con α de −2,8 % (t −3,9).
+- **Pesos:** el prior favorece la reversión, que llega al tope del 35 % hasta 2021 y genera rotación de unas 2 veces el capital al mes. La actualización la reduce a cero en 2022–2026. Desde 2022, rentabilidad (35 %), momentum (~20 %) y valor/inversión dominan.
+- **Costes:**
+  - con 3 pb de half-spread, el coste anual es 0,5 % (1,2–1,5 % en 2017–2022, cuando la reversión pesaba);
+  - los swaps de la tabla de Darwinex (−3,6 % al año en una cartera de 1 largo + 1 corto) destruirían la estrategia, pero Darwinex Zero no los cobra: el escenario sin swaps es el relevante. En una cuenta Darwinex normal (no Zero), esta estrategia no sería viable.
+- **Conclusión:** limpiar de factores conocidos y combinar con un prior lento da una serie más estable y honesta, pero sin evidencia de α propia en el S&P 500 2017–2026. La mezcla 50/50 es la mejor serie neta, pero se eligió viendo 2022–2026.
+
+### 5 sexdecies. Compuestos por familia con las mejoras de p22
+
+`p23_familias.py`. Preregistro en `results/p23_preregistro.json`, escrito antes de ejecutar. Resultados en `results/p23_familias.csv`, `results/p23_miembros.csv` y `results/figures/p23_familias.png`.
+
+**Condiciones del análisis:**
+- **Cartera por familia:** cada una de las 7 familias es su propia cartera, en el universo B, con la construcción y los costes de la cartera integrada (Darwinex Zero, 3 pb, sin swaps).
+- **Versiones:** bruta (sin limpiar) y limpia.
+- **α:** frente a FF5 + UMD + BAB, 2018-01 a 2026-09.
+- **Regla de candidata:**
+  - IC limpio en CPZ con t > 2;
+  - mismo signo en el S&P 500;
+  - q de Benjamini-Hochberg < 0,10.
+
+| Familia (limpia) | IC CPZ 67–16 (t) | Sharpe bruto CPZ 07–16 | Sharpe neto 18–21 | Sharpe neto 22–26 | α anual 18–26 (t) | q BH | Rotación/mes |
+|---|---|---|---|---|---|---|---|
+| Valor | 0,005 (1,4) | −0,23 | −1,16 | 0,47 | −1,4 % (−0,9) | 0,67 | 0,14 |
+| Rentabilidad | 0,008 (3,1) | 0,28 | 0,39 | −0,18 | −0,2 % (−0,2) | 0,99 | 0,15 |
+| Inversión | 0,008 (3,6) | 0,05 | −0,82 | 0,74 | 0,0 % (0,0) | 0,99 | 0,23 |
+| Momentum | 0,014 (3,0) | 0,03 | −0,37 | 0,39 | −0,5 % (−0,4) | 0,99 | 0,78 |
+| Reversión | 0,048 (16,2) | 0,50 | 0,30 | −0,78 | −3,5 % (−1,9) | 0,16 | 2,67 |
+| Riesgo bajo | 0,012 (4,7) | 0,19 | −0,27 | −0,33 | −2,1 % (−1,8) | 0,16 | 1,58 |
+| Liquidez | −0,008 (−3,4) | −0,71 | −1,63 | −0,28 | −2,2 % (−2,4) | 0,13 | 2,11 |
+
+**Lectura:**
+- **Ninguna familia es candidata.** Cinco tienen evidencia de largo plazo en CPZ, pero ninguna deja α en el S&P 500 2018–2026 que sobreviva a la corrección por pruebas múltiples.
+- **El test casi no tiene potencia.** En CPZ, 500 mayores y versión limpia, el Sharpe bruto de las familias ya había caído a 0–0,3 en 2007–2016 (salvo la reversión). Con 9 años, eso da un t esperado de 0 a 1. Aunque los efectos fueran reales, este periodo no podría confirmarlos: es ausencia de evidencia, no evidencia de ausencia.
+- **La limpieza hace lo que debe:**
+  - el valor bruto carga 0,51 en HML y el limpio 0,35;
+  - el momentum bruto carga 0,50 en UMD y el limpio 0,39;
+  - la rentabilidad bruta tiene −0,31 en HML (el lado caro), que la limpieza quita.
+
+  Lo que queda tras limpiar no tiene α.
+- **La reversión es inviable con costes:** rota 2,7 veces el capital al mes, un 1,9 % de coste anual, y su señal desapareció en el S&P 500 (IC 0,001).
+- **Miembros (diagnóstico):**
+  - Rel2High, la distancia al máximo de 52 semanas, cambia de signo tras limpiar en CPZ (IC −0,013, t −2,8): resta dentro de la familia de momentum.
+  - En valor, solo E2P tiene evidencia limpia de largo plazo en las grandes (t 2,7).
+  - En 2018–2021 todos los miembros de valor tuvieron IC muy negativo, y en 2022–2026 se recuperaron parcialmente.
+
 ## 6. Conclusiones
 
 1. **Viabilidad de datos.** Con datos gratuitos (AlgoSeek para precios y EDGAR para fundamentales) se reconstruyen 45 de las 46 características. Además se hace de forma **más limpia que CPZ en lo contable**: point-in-time, con la fecha real de presentación. El coste está en el enlace ticker → CIK, que necesita revisión manual en ~5 % de los valores (reutilización de tickers, holdings).
@@ -509,6 +764,13 @@ pilot/src/p13_factor_sharpe.py  # Sharpe de cada característica: Q5-Q1 y D10-D1
 pilot/src/p14_sector_factors.py # IC y carteras de cada característica dentro de cada sector
 pilot/src/p15_sector_neutral.py # características neutralizadas por sector (rango dentro del sector)
 pilot/src/p16_neutral_series.py # Q5-Q1 neutralizado por sector 1971-2021 y figura
+pilot/src/p17_data_2026.py      # composición S&P 500, precios HF y EDGAR hasta 2026
+pilot/src/p18_oos_2022_2026.py  # backtest fuera de muestra 2022-2026 (preregistrado)
+pilot/src/p19_quarterly.py      # variantes contables: julio / 10-K inmediato / 10-K+10-Q
+pilot/src/p20_market_ratios.py  # capitalización mensual (splits desde EDGAR) y ratios de valor
+pilot/src/p21_darwinex_universe.py # lista de acciones de Darwinex frente al S&P 500 y liquidez
+pilot/src/p22_integrado.py      # universo Darwinex, familias limpias, prior bayesiano, cartera neutral
+pilot/src/p23_familias.py       # carteras por compuesto de familia (bruto y limpio), alfa y pruebas múltiples
 ```
 
 `pilot/.env` (identidad de contacto para la SEC) y `pilot/data/` no se versionan.

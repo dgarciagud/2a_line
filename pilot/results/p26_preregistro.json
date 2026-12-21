@@ -1,0 +1,48 @@
+{
+ "estudio": "p26 · componente de horizonte corto: S1 deriva tras resultados (EAR) y S2 reversión semanal residual",
+ "fecha_registro": "2026-12-16",
+ "estado": "borrador, pendiente de aprobación; sin resultados vistos",
+ "plan": "p26_plan_horizonte_corto.md",
+ "universo": "miembros S&P 500 del día que están en la lista Darwinex de Muse1 (ticker_cik.json)",
+ "datos": {
+  "precios": "prices_hf 2011-2026 (OHLC, solo supervivientes); AlgoSeek 2017-2021 para contraste de supervivencia",
+  "anuncios": "EDGAR submissions, 8-K con item 2.02, acceptanceDateTime; después de 16:00 NY -> día 0 = sesión siguiente"
+ },
+ "S1": {
+  "ear": "r_i - r_SPY en días -1,0,+1",
+  "entrada": "cierre día +2",
+  "mantenimiento_sesiones": 60,
+  "orden": "frente a anuncios de los 90 días previos",
+  "cortes": "30 % superior largo / 30 % inferior corto, igual peso",
+  "cobertura": "beta neutral con SPY"
+ },
+ "S2": {
+  "senal": "viernes, retorno 5 días",
+  "residuo": "regresión transversal sobre sector, beta y z de v4",
+  "cartera": "quintiles extremos, igual peso, neutral por sector",
+  "banda": 0.001
+ },
+ "ejecucion": [
+  "apertura t+1",
+  "cierre t+1 (decide)"
+ ],
+ "bruto": 1.0,
+ "costes": {
+  "base": "0,02 $/precio + 6 pb por lado, tope 40 pb",
+  "sensibilidad": "10 pb por lado"
+ },
+ "muestras": {
+  "diseno": "2012-2019",
+  "validacion_unica": "2020-2026",
+  "real": "2027-"
+ },
+ "metrica_principal": "Sharpe neto 2020-2026, t Newey-West 6 retardos, DSR con todas las pruebas del proyecto",
+ "combinacion": "v4 + componentes con pesos de riesgo iguales fijados de antemano",
+ "criterio_paso": {
+  "sharpe_neto_min": 0.6,
+  "t_min": 2.0,
+  "corr_v4_max": 0.5
+ },
+ "descarte_supervivencia": "diferencia de Sharpe HF vs AlgoSeek 2017-2021 > 0,3",
+ "pruebas": 5
+}

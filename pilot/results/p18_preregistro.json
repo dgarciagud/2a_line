@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-11",
+ "factores": [
+  "ST_REV",
+  "PROF",
+  "RNA",
+  "OP",
+  "OL",
+  "AT",
+  "ROE",
+  "D2A"
+ ],
+ "regla": "Sharpe Q5-Q1 neutralizado por sector >= 0,5 en 2018-2021 (results/p16_q5q1_neutral_sharpe.csv)",
+ "combinada": "media equiponderada de los Q5-Q1 de los ocho factores",
+ "muestra_fuera": "2022-01 .. 2026-11 (mes de retorno)",
+ "construccion": "rango en (mes, sector FF12) >= 5 acciones; quintiles en el universo >= 100; Q5-Q1 equiponderado",
+ "costes": "8 pb por unidad de rotación; sin financiación (Darwinex Zero)",
+ "exito": "Sharpe neto de la combinada > 0 con t > 2 en 2022-2026; por factor se informa sin corrección"
+}

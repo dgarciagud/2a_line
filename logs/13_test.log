@@ -1,0 +1,3 @@
+   1977 lgbm_reg: {'num_leaves': 7, 'min_child_samples': 2000, 'n_estimators': 1680, 'lr': 0.03} (24s)
+   1977 lgbm_xendcg: {'num_leaves': 7, 'min_child_samples': 2000, 'n_estimators': 120, 'lr': 0.03} (73s)
+   1977 lgbm_lambdarank: {'num_leaves': 31, 'min_child_samples': 1000, 'n_estimators': 240, 'lr': 0.1} (119s)

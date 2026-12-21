@@ -1,0 +1,80 @@
+Validación regla B (nov-2026):
+ en_darwinex  False  True 
+regla_B                  
+False           37     16
+True            44    403 
+motivos de los S&P sin CFD:
+ motivo
+ninguno       44
+REIT          22
+extranjera    13
+liquidez       2
+Name: count, dtype: int64
+tamaño universo por año (media):
+ date   2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+U_B   368.0  376.0  388.0  401.0  419.0  426.0  432.0  436.0  442.0  410.0
+U_A   350.0  361.0  376.0  396.0  407.0  410.0  415.0  417.0  418.0  384.0
+prior CPZ (IC medio x0,5):
+ {'inversion': 0.0038, 'liquidez': -0.0042, 'momentum': 0.0068, 'rentabilidad': 0.0039, 'reversion': 0.0242, 'riesgo_bajo': 0.0061, 'valor': 0.0025}
+/home/user/tfm_2a/pilot/src/p22_integrado.py:520: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  DB[f"f_{fa}"] = DB.groupby("date", group_keys=False).apply(
+/home/user/tfm_2a/pilot/src/p22_integrado.py:520: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  DB[f"f_{fa}"] = DB.groupby("date", group_keys=False).apply(
+                      serie  Sh_18_21  Sh_22_26  t_22_26  Sh_22_24  Sh_25_26  media_mes_22_26_%
+   integrada_principal_neto      0.28      0.54     1.20     -0.02      1.23               0.22
+       familia_limpia_valor     -1.13      0.51     1.14      0.09      1.49               0.16
+familia_limpia_rentabilidad      0.74      0.05     0.10      0.93     -1.04               0.01
+   familia_limpia_inversion     -0.84      0.58     1.28     -0.18      1.67               0.10
+    familia_limpia_momentum     -0.39      0.40     0.89      0.45      0.34               0.14
+   familia_limpia_reversion      0.68     -0.51    -1.14     -0.58     -0.45              -0.15
+ familia_limpia_riesgo_bajo      0.01     -0.17    -0.38      0.48     -0.65              -0.05
+    familia_limpia_liquidez     -1.09      0.23     0.51      0.59     -0.32               0.03
+ integrada_A_lista_hoy_neto      0.28      0.38     0.85     -0.17      1.07               0.14
+          integrada_VT_neto      0.22      0.51     1.13     -0.08      1.23               0.22
+   p18_combinada_univB_neto      1.49     -0.54    -1.20      0.02     -1.22              -0.19
+     p18_combinada_SP_bruto      1.64     -0.61    -1.35     -0.03     -1.34              -0.22
+    mezcla_50_50_univB_neto     -0.83      0.81     1.80      0.74      0.90               0.31
+  principal_half_spread_0pb      1.49      0.79     1.75      0.32      1.36               0.33
+  principal_half_spread_5pb      1.29      0.75     1.66      0.26      1.34               0.31
+ principal_half_spread_10pb      1.08      0.71     1.57      0.20      1.32               0.29
+   principal_swaps_darwinex     -0.82     -0.16    -0.36     -0.79      0.58              -0.07
+principal bruto Sh 22-26 0.81 | coste anual % 1.48 | rotación mes 0.38 | n largo/corto 219 212 | beta neta media -0.005
+A_lista_hoy bruto Sh 22-26 0.59 | coste anual % 1.46 | rotación mes 0.38 | n largo/corto 207 204 | beta neta media -0.007
+VT bruto Sh 22-26 0.75 | coste anual % 1.45 | rotación mes 0.37 | n largo/corto 218 213 | beta neta media -0.004
+                      serie   periodo  alfa_anual_%  t_alfa   R2  b_Mkt-RF  b_SMB  b_HML  b_RMW  b_CMA  b_UMD  b_BAB
+   integrada_principal_neto 2022-2026          2.26    1.08 0.15      0.03   0.00   0.05   0.06   0.08   0.02   0.05
+       familia_limpia_valor 2018-2021         -2.81   -3.86 0.78      0.01   0.02   0.17  -0.04   0.14  -0.05  -0.00
+       familia_limpia_valor 2022-2026          0.34    0.31 0.61      0.05  -0.04   0.23   0.02   0.03  -0.04  -0.11
+familia_limpia_rentabilidad 2018-2021          0.75    0.93 0.12      0.00   0.03  -0.06   0.05   0.01   0.01  -0.02
+familia_limpia_rentabilidad 2022-2026          0.31    0.29 0.33     -0.00   0.02  -0.04   0.12  -0.01   0.02   0.02
+   familia_limpia_inversion 2018-2021         -1.49   -2.07 0.23      0.02  -0.01   0.04  -0.03   0.08   0.02   0.02
+   familia_limpia_inversion 2022-2026          1.25    1.41 0.27     -0.01   0.01  -0.00  -0.05   0.09  -0.03   0.05
+    familia_limpia_momentum 2018-2021         -1.44   -1.72 0.70     -0.04   0.04   0.01   0.07  -0.11   0.19   0.03
+    familia_limpia_momentum 2022-2026          1.87    2.29 0.81      0.02   0.02  -0.12  -0.06  -0.06   0.22   0.12
+   familia_limpia_reversion 2018-2021          1.87    1.73 0.35      0.05  -0.05   0.07  -0.09  -0.01  -0.03  -0.01
+   familia_limpia_reversion 2022-2026         -2.51   -1.66 0.27      0.02  -0.07   0.06   0.08  -0.05  -0.08   0.01
+ familia_limpia_riesgo_bajo 2018-2021         -0.23   -0.22 0.45     -0.02  -0.16   0.04   0.09  -0.10  -0.05   0.05
+ familia_limpia_riesgo_bajo 2022-2026         -0.33   -0.40 0.53     -0.06   0.08  -0.01   0.16   0.01   0.03   0.03
+    familia_limpia_liquidez 2018-2021         -0.74   -1.44 0.29     -0.00  -0.06   0.07  -0.07   0.01   0.02  -0.01
+    familia_limpia_liquidez 2022-2026          0.86    1.30 0.29     -0.01   0.02  -0.01   0.01   0.02   0.00   0.08
+ integrada_A_lista_hoy_neto 2022-2026          1.57    0.77 0.16      0.04   0.01   0.01   0.11   0.06   0.03   0.05
+          integrada_VT_neto 2022-2026          1.95    0.93 0.16      0.02  -0.02   0.07   0.06   0.08   0.01   0.02
+   p18_combinada_univB_neto 2018-2021          2.18    2.80 0.51      0.02   0.04  -0.11   0.16  -0.09   0.05   0.00
+   p18_combinada_univB_neto 2022-2026         -2.38   -1.34 0.36      0.03   0.04  -0.09   0.22  -0.06   0.02   0.04
+     p18_combinada_SP_bruto 2018-2021          2.43    2.87 0.48      0.04   0.05  -0.09   0.17  -0.11   0.05   0.03
+     p18_combinada_SP_bruto 2022-2026         -2.26   -1.36 0.35     -0.00   0.04  -0.11   0.20  -0.04   0.02   0.08
+    mezcla_50_50_univB_neto 2018-2021         -2.96   -1.90 0.51     -0.03   0.09   0.04   0.13   0.11  -0.08   0.03
+    mezcla_50_50_univB_neto 2022-2026          2.91    1.52 0.50     -0.01  -0.01   0.09   0.12   0.05  -0.03   0.10
+  integrada_principal_bruto 2022-2026          3.76    1.74 0.21      0.02   0.04   0.06   0.09   0.08   0.03   0.07
+                            ret_mes_%  meses_pos_%  max_caida_%  max_meses_bajo_max  ret_2022_%  ret_2023_%  ret_2024_%  ret_2025_%  ret_2026_%
+integrada_principal_neto          0.2         52.5         -7.4                39.0         4.9        -5.0        -0.1        -1.4        15.5
+integrada_A_lista_hoy_neto        0.1         49.2         -6.9                39.0         2.8        -4.0        -0.9        -0.8        11.6
+integrada_VT_neto                 0.2         55.9         -8.1                39.0         5.0        -5.8        -0.2        -1.0        15.5
+p18_combinada_univB_neto         -0.2         45.8        -14.6                36.0        -0.9         0.6         0.3        -8.5        -3.0
+p18_combinada_SP_bruto           -0.2         44.1        -16.1                52.0        -0.7        -0.8         0.9        -8.7        -3.5
+mezcla_50_50_univB_neto           0.3         52.5         -4.8                16.0        11.2        -2.3         0.6         0.5         8.7
+DSR principal 2022-26 con N=50: 0.331 (umbral Sharpe anual 0.74)
+DSR principal 2018-26 con N=50: 0.266
+DSR principal 2022-26 con N=500: 0.159 (umbral Sharpe anual 0.99)
+DSR principal 2018-26 con N=500: 0.102
+cartera objetivo para el mes 2026-11-30: 447 posiciones, 44 sin CFD
