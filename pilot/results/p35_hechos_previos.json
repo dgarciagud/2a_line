@@ -1,0 +1,161 @@
+{
+ "tau_jkp_1963_2011": 0.12319069996193588,
+ "meses_jkp_por_caracteristica_1963_2011": {
+  "be_me": 588,
+  "ni_me": 588,
+  "sale_me": 588,
+  "ocf_me": 588,
+  "eqpo_me": 482,
+  "debt_me": 588,
+  "ni_be": 588,
+  "ope_be": 588,
+  "ocf_at": 588,
+  "ebit_sale": 588,
+  "gp_at": 588,
+  "op_at": 588,
+  "at_turnover": 588,
+  "niq_su": 566,
+  "saleq_su": 566,
+  "tax_gr1a": 588,
+  "ret_12_1": 588,
+  "ret_6_1": 588,
+  "prc_highprc_252d": 588,
+  "at_gr1": 588,
+  "sale_gr1": 588,
+  "capx_gr": 588,
+  "noa_at": 588,
+  "debt_gr1": 588,
+  "fnl_gr1a": 588,
+  "oaccruals_at": 588,
+  "oaccruals_ni": 588,
+  "cowc_gr1a": 588,
+  "at_be": 588,
+  "netdebt_me": 588,
+  "cash_at": 588,
+  "beta_252d": 588,
+  "ivol_252d": 588,
+  "rvol_21d": 588,
+  "rmax5_21d": 588,
+  "seas_2_5an": 588,
+  "coskew": 588,
+  "ret_1_0": 588,
+  "rskew_21d": 588,
+  "market_equity": 588,
+  "ami_126d": 588,
+  "dolvol_126d": 588
+ },
+ "sharpe_jkp_1963_2011": {
+  "be_me": 0.194,
+  "ni_me": 0.334,
+  "sale_me": 0.332,
+  "ocf_me": 0.51,
+  "eqpo_me": 0.3,
+  "debt_me": 0.016,
+  "ni_be": 0.218,
+  "ope_be": 0.353,
+  "ocf_at": 0.715,
+  "ebit_sale": -0.006,
+  "gp_at": 0.394,
+  "op_at": 0.436,
+  "at_turnover": 0.284,
+  "niq_su": 0.512,
+  "saleq_su": 0.096,
+  "tax_gr1a": 0.2,
+  "ret_12_1": 0.46,
+  "ret_6_1": 0.207,
+  "prc_highprc_252d": 0.009,
+  "at_gr1": 0.33,
+  "sale_gr1": 0.189,
+  "capx_gr": 0.471,
+  "noa_at": 0.891,
+  "debt_gr1": 0.73,
+  "fnl_gr1a": 1.05,
+  "oaccruals_at": 0.826,
+  "oaccruals_ni": 0.92,
+  "cowc_gr1a": 0.978,
+  "at_be": -0.008,
+  "netdebt_me": 0.044,
+  "cash_at": 0.099,
+  "beta_252d": 0.036,
+  "ivol_252d": 0.118,
+  "rvol_21d": 0.123,
+  "rmax5_21d": 0.279,
+  "seas_2_5an": 0.636,
+  "coskew": 0.139,
+  "ret_1_0": 0.466,
+  "rskew_21d": 0.08,
+  "market_equity": 0.229,
+  "ami_126d": -0.051,
+  "dolvol_126d": 0.063
+ },
+ "pesos_R4_con_jkp_1963_2011": {
+  "Value": {
+   "be_me": 0.145,
+   "ni_me": 0.18,
+   "sale_me": 0.18,
+   "ocf_me": 0.225,
+   "eqpo_me": 0.171,
+   "debt_me": 0.1
+  },
+  "Profitability": {
+   "ni_be": 0.216,
+   "ope_be": 0.261,
+   "ocf_at": 0.381,
+   "ebit_sale": 0.141
+  },
+  "Quality": {
+   "gp_at": 0.342,
+   "op_at": 0.358,
+   "at_turnover": 0.3
+  },
+  "Profit Growth": {
+   "niq_su": 0.459,
+   "saleq_su": 0.244,
+   "tax_gr1a": 0.297
+  },
+  "Momentum": {
+   "ret_12_1": 0.481,
+   "ret_6_1": 0.322,
+   "prc_highprc_252d": 0.197
+  },
+  "Investment": {
+   "at_gr1": 0.333,
+   "sale_gr1": 0.273,
+   "capx_gr": 0.394
+  },
+  "Debt Issuance": {
+   "noa_at": 0.333,
+   "debt_gr1": 0.308,
+   "fnl_gr1a": 0.359
+  },
+  "Accruals": {
+   "oaccruals_at": 0.32,
+   "oaccruals_ni": 0.335,
+   "cowc_gr1a": 0.344
+  },
+  "Low Leverage": {
+   "at_be": 0.164,
+   "netdebt_me": 0.33,
+   "cash_at": 0.506
+  },
+  "Low Risk": {
+   "beta_252d": 0.171,
+   "ivol_252d": 0.234,
+   "rvol_21d": 0.238,
+   "rmax5_21d": 0.357
+  },
+  "Seasonality": {
+   "seas_2_5an": 0.637,
+   "coskew": 0.363
+  },
+  "Short-Term Reversal": {
+   "ret_1_0": 0.651,
+   "rskew_21d": 0.349
+  },
+  "Size": {
+   "market_equity": 0.597,
+   "ami_126d": 0.102,
+   "dolvol_126d": 0.302
+  }
+ }
+}

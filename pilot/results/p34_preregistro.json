@@ -1,0 +1,64 @@
+{
+ "id": "p34",
+ "titulo": "Multitema de p32 con los temas limpios de momentum y reversión",
+ "fecha_preregistro": "2026-12-21",
+ "estado": "congelado antes de calcular rentabilidades de C1-C3; solo se han calculado correlaciones de señales (sin rentabilidades), en results/p34_comprobacion_senales.json",
+ "pregunta": "¿Mejora el multitema de p32 si sus temas no llevan exposición oculta a momentum 12-1 ni a reversión de 1 mes?",
+ "hechos_previos_sin_rentabilidades": {
+  "exposicion_de_cada_tema (corr. transversal media con z(ret_12_1), z(ret_1_0); R2) WIKI / AlgoSeek": {
+   "Value": "mom -0,26/-0,33; rev -0,08/-0,12; R2 0,11/0,18",
+   "Profit Growth": "mom +0,27/+0,28; R2 0,08/0,09",
+   "Low Risk": "mom +0,10/+0,17; rev -0,12/-0,09; R2 0,12/0,20",
+   "Profitability": "mom +0,09/+0,18; R2 0,03/0,08",
+   "Size": "mom -0,14/-0,18; R2 0,03/0,07",
+   "Momentum": "mom +0,87/+0,86; R2 0,79",
+   "Short-Term Reversal": "rev -0,83/-0,81; R2 0,70/0,67",
+   "resto": "R2 <= 0,06"
+  },
+  "compuesto_V0": {
+   "WIKI": {
+    "ret_12_1": 0.28,
+    "ret_1_0": -0.2
+   },
+   "AlgoSeek": {
+    "ret_12_1": 0.28,
+    "ret_1_0": -0.22
+   }
+  },
+  "comprobacion_de_la_limpieza": {
+   "C1 (limpiar 11 temas y mantener Momentum y STR)": "corr. con V0 0,99; exposición mom +0,24, rev -0,17/-0,18: casi no cambia nada, porque las exposiciones ocultas se compensan entre temas (Value negativa, Profit Growth y Low Risk positivas) y casi todo el momentum y la reversión entran por sus propios temas",
+   "C2 (limpiar 11 temas y quitar Momentum y STR)": "corr. con V0 0,90-0,91; exposición mom y rev 0,00",
+   "cobertura": "C1 y C2 cubren >= 99,5 % de las filas de V0 (control ausente imputado a 0)"
+  },
+  "consecuencia": "Por lo anterior, y antes de ver rentabilidades, la variante principal es C2 (la única que de verdad elimina la exposición); C1 queda como descriptiva."
+ },
+ "referencia": "V0 = p32 L3 tal cual (Sharpe neto TODOS 0,33; LISTA 0,12)",
+ "base_comun": "Mismos datos, universo, normalización por característica, motor (neutral a sector y beta, bruto 100 %, máx. 1 %, permanencia 150, banda 0,125 pp), costes 0,02 $/acción + 6 pb, brazos TODOS y LISTA_DARWINEX, 119 meses (señales 2012-01..2021-11). Solo cambia lo indicado.",
+ "limpieza": "En cada fecha y para cada tema salvo Momentum y Short-Term Reversal: MCO transversal de la puntuación del tema sobre [1, z(ret_12_1), z(ret_1_0)], con los controles normalizados como en p32 (winsor 1/99, rank-gauss, menos media sectorial FF12; ausente -> 0). El residuo se re-estandariza por fecha. Dentro del brazo LISTA se hace con las acciones de la lista.",
+ "variantes": {
+  "C2_PRINCIPAL": "Compuesto = media de los 11 temas limpios (mínimo 6 presentes), re-estandarizado. Sin los temas Momentum ni Short-Term Reversal.",
+  "C1": "Compuesto = media de los 11 temas limpios + Momentum y Short-Term Reversal sin tocar (mínimo 7 de 13). Descriptiva.",
+  "C3": "C2 con la rotación de p33 V1 (media de 3 meses de la señal + permanencia 200). Descriptiva."
+ },
+ "medidas": [
+  "Sharpe neto y bruto, t NW(6), rentabilidad, volatilidad, máxima caída, rotación mensual, coste anual",
+  "diferencia emparejada C-V0 en rentabilidad neta mensual con t NW(6)",
+  "subperiodos 2012-2017 y 2018-2021",
+  "brazo LISTA_DARWINEX",
+  "regresión de las series netas sobre las series L0 de Momentum y STR de p32 (exposición que queda)",
+  "Sharpe deflactado (DSR) de la mejor variante con N=10 (V0-V6 de p33 + C1-C3)"
+ ],
+ "regla_de_decision": {
+  "SUSTITUYE": "C2 Sharpe neto TODOS >= V0 + 0,10 y >= 0,30 -> C2 sustituye a la configuración de p32 como componente candidato",
+  "SE_MANTIENE_P32": "cualquier otro caso",
+  "nota": "C1 y C3 son descriptivas; aunque salgan mejor no sustituyen a nada sin una prueba nueva."
+ },
+ "avisos": [
+  "Octava a décima prueba sobre la misma muestra de 119 meses: cualquier mejora está sobreestimada; el error típico del Sharpe es ~0,32.",
+  "Ya hemos visto rentabilidades relacionadas: en p32 el tema Momentum dio Sharpe -0,02 y STR +0,29 (L0 bruto), y p33 V6 (quitar solo STR) bajó el neto de 0,33 a 0,26. Quitar STR tiende a restar, aunque también baja la rotación; quitar Momentum apenas debería importar. No es una prueba a ciegas.",
+  "La literatura no es concluyente: parte de la prima de value y calidad se solapa con momentum (Asness, Moskowitz y Pedersen 2013: value y momentum se cubren mutuamente), así que limpiar puede quitar diversificación en vez de ruido.",
+  "Limpiar Value de momentum lo hace más 'value profundo' (acciones baratas que siguen cayendo), con caídas más largas.",
+  "Antecedentes: las limpiezas de v4, p22 y p28 no mejoraron. Expectativa: ganancia pequeña o negativa.",
+  "Sigue sin resolver que 2018-2021 sea casi cero y que la lista de Darwinex rinda menos."
+ ]
+}

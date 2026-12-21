@@ -1,0 +1,288 @@
+{
+ "preregistro": "results/p36_preregistro.json",
+ "seleccion_R1": {
+  "2022": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "gp_at",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "capx_gr",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "market_equity"
+  },
+  "2023": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "at_turnover",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "sale_gr1",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "market_equity"
+  },
+  "2024": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "at_turnover",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "capx_gr",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "market_equity"
+  },
+  "2025": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "gp_at",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "capx_gr",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "ami_126d"
+  },
+  "2026": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "at_turnover",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "capx_gr",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "market_equity"
+  }
+ },
+ "L3": {
+  "TODOS": {
+   "R0": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.0072372096088391315,
+     "vol": 0.03280476815814052,
+     "sharpe": 0.2206145635278088,
+     "t_NW6": 0.6343090649081682,
+     "max_dd": -0.051886194798091534
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.012998788357145071,
+     "vol": 0.032761668853918194,
+     "sharpe": 0.396768199297346,
+     "t_NW6": 1.1397094183884269,
+     "max_dd": -0.04261603278218218
+    },
+    "rotacion": 0.28085286463935544,
+    "coste_anual": 0.0057615787483059335,
+    "por_anio_neto_pct": {
+     "2022": 3.03,
+     "2023": 1.46,
+     "2024": 3.67,
+     "2025": -1.8,
+     "2026": -2.8
+    }
+   },
+   "R1": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.016018951428245252,
+     "vol": 0.03330520768510836,
+     "sharpe": 0.4809743743290857,
+     "t_NW6": 1.3627536571039136,
+     "max_dd": -0.05351184721531754
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.022295433908511665,
+     "vol": 0.03324462489742562,
+     "sharpe": 0.6706477807255441,
+     "t_NW6": 1.9035177476396121,
+     "max_dd": -0.04743645816040831
+    },
+    "rotacion": 0.3069436796637367,
+    "coste_anual": 0.0062764824802664185,
+    "por_anio_neto_pct": {
+     "2022": 2.33,
+     "2023": 1.61,
+     "2024": 4.57,
+     "2025": -1.7,
+     "2026": 1.08
+    },
+    "dif_vs_R0": {
+     "sharpe": 0.2603598108012769,
+     "ret_anual": 0.008781741819406119,
+     "t_NW6": 0.7991783168812105
+    }
+   },
+   "R1_CONGELADA": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.012236284347866718,
+     "vol": 0.0351274647675022,
+     "sharpe": 0.34833952375598093,
+     "t_NW6": 0.9267964785559295,
+     "max_dd": -0.06061614806029558
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.018611960077120626,
+     "vol": 0.0350625387736886,
+     "sharpe": 0.5308218037847074,
+     "t_NW6": 1.4129759835198037,
+     "max_dd": -0.05448073995627167
+    },
+    "rotacion": 0.31128273846856147,
+    "coste_anual": 0.006375675729253909,
+    "por_anio_neto_pct": {
+     "2022": 2.33,
+     "2023": 0.06,
+     "2024": 6.0,
+     "2025": -1.07,
+     "2026": -1.3
+    },
+    "dif_vs_R0": {
+     "sharpe": 0.12772496022817212,
+     "ret_anual": 0.004999074739027582,
+     "t_NW6": 0.3814333681112191
+    }
+   }
+  },
+  "LISTA_DARWINEX": {
+   "R0": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.0114342575802054,
+     "vol": 0.029060353534399345,
+     "sharpe": 0.3934658801266967,
+     "t_NW6": 1.210607381020535,
+     "max_dd": -0.03599892729360388
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.016925457531641732,
+     "vol": 0.028996919291215627,
+     "sharpe": 0.583698473677828,
+     "t_NW6": 1.7933928347143124,
+     "max_dd": -0.03138792387491629
+    },
+    "rotacion": 0.2747091262081428,
+    "coste_anual": 0.005491199951436326,
+    "por_anio_neto_pct": {
+     "2022": 1.72,
+     "2023": 1.79,
+     "2024": 3.67,
+     "2025": -2.0,
+     "2026": 0.44
+    }
+   },
+   "R1": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.012733465624934649,
+     "vol": 0.03118605042192374,
+     "sharpe": 0.40830645281016553,
+     "t_NW6": 1.1004754451130603,
+     "max_dd": -0.05829622506875953
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.018663203586781012,
+     "vol": 0.0311498897762849,
+     "sharpe": 0.5991418820682222,
+     "t_NW6": 1.613260750819709,
+     "max_dd": -0.05282246478543162
+    },
+    "rotacion": 0.2975498200283497,
+    "coste_anual": 0.005929737961846368,
+    "por_anio_neto_pct": {
+     "2022": 1.8,
+     "2023": 1.05,
+     "2024": 4.26,
+     "2025": -3.1,
+     "2026": 2.26
+    },
+    "dif_vs_R0": {
+     "sharpe": 0.014840572683468833,
+     "ret_anual": 0.001299208044729244,
+     "t_NW6": 0.11799364234623905
+    }
+   },
+   "R1_CONGELADA": {
+    "neto": {
+     "meses": 59,
+     "ret_anual": 0.006501626665521151,
+     "vol": 0.034318261192804414,
+     "sharpe": 0.18945093485343484,
+     "t_NW6": 0.4905816180177365,
+     "max_dd": -0.07495911119642629
+    },
+    "bruto": {
+     "meses": 59,
+     "ret_anual": 0.01242848474217403,
+     "vol": 0.03426945108497531,
+     "sharpe": 0.36266950151480615,
+     "t_NW6": 0.9375703024414278,
+     "max_dd": -0.06863605844159881
+    },
+    "rotacion": 0.2978134045774268,
+    "coste_anual": 0.005926858076652882,
+    "por_anio_neto_pct": {
+     "2022": 1.8,
+     "2023": -0.71,
+     "2024": 5.25,
+     "2025": -2.97,
+     "2026": -0.17
+    },
+    "dif_vs_R0": {
+     "sharpe": -0.20401494527326186,
+     "ret_anual": -0.00493263091468425,
+     "t_NW6": -0.34956574284445596
+    }
+   }
+  }
+ },
+ "L0_bruto": {
+  "R0": {
+   "meses": 59,
+   "ret_anual": -0.0025046085160907302,
+   "vol": 0.01125290521037006,
+   "sharpe": -0.2225743902812422,
+   "t_NW6": -0.6442796809072178,
+   "max_dd": -0.03264381522608384
+  },
+  "R1": {
+   "meses": 59,
+   "ret_anual": 0.00047092291171159427,
+   "vol": 0.011262829559985098,
+   "sharpe": 0.04181213159654858,
+   "t_NW6": 0.1162745759474534,
+   "max_dd": -0.028348553875572002
+  }
+ },
+ "decision_R1": "CONFIRMADA",
+ "decision_p32": "CONFIRMADA"
+}

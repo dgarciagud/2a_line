@@ -1,0 +1,15 @@
+0 de 582 A ok
+50 de 582 AVGO ok
+100 de 582 CFG ok
+150 de 582 DELL ok
+200 de 582 F ok
+250 de 582 HBAN ok
+300 de 582 KEY ok
+350 de 582 META ok
+400 de 582 OGN ok
+450 de 582 RHI ok
+500 de 582 TGT ok
+550 de 582 VTRS ok
+ok    579
+ya      3
+Name: count, dtype: int64

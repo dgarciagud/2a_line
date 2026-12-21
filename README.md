@@ -98,7 +98,7 @@ y solo se contrastan si ese cluster sobrevive al MDA. Informe: `variants/sp500/I
 
 Reconstrucción de las 46 características para los miembros reales del S&P 500 con AlgoSeek (precios, repo ML4T) y SEC EDGAR (fundamentales point-in-time), y test ciego 2018–2021 de los modelos congelados de la variante sp500. Ver `pilot/INFORME_PILOTO.md`. La descarga de EDGAR necesita la variable `EDGAR_IDENTITY` (nombre y email de contacto exigidos por la SEC) en `pilot/.env`, que no se versiona.
 
-El piloto sigue con los pasos p17–p33: datos 2022–2026, universo Darwinex, réplica y sesgo de supervivencia de la cartera v4 de Muse1 (WIKI Prices + SEC), diagnóstico de primas con JKP y OSAP (p31), y cartera multitema a igual peso con costes (p32, p33). Cada paso tiene su preregistro y su resultado en `pilot/results/`.
+El piloto sigue con los pasos p17–p36: datos 2022–2026, universo Darwinex, réplica y sesgo de supervivencia de la cartera v4 de Muse1 (WIKI Prices + SEC), diagnóstico de primas con JKP y OSAP (p31), cartera multitema a igual peso con costes (p32, p33), limpieza de momentum y reversión (p34), walk-forward de selección dentro de familia con PBO (p35) y holdout 2022–2026 con precios de Yahoo (p36: p32 y la regla R1 pasan su criterio preregistrado, sin diferencia fiable entre ellas). Cada paso tiene su preregistro y su resultado en `pilot/results/`. Las carteras de JKP usadas en p31 y p35 son de Jensen, Kelly y Pedersen (jkpfactors.com, licencia CC BY-NC 4.0).
 
 ## Réplica de Muse1 (`muse1_replica/`)
 

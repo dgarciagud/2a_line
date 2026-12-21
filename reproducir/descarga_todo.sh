@@ -197,6 +197,11 @@ x.columns = [c[0] for c in x.columns]; x.to_parquet(d / "spy_yahoo.parquet"); pr
 EOF
 }
 
+yahoo_p36() {  # precios diarios de Yahoo con dividendos y splits, 2009-2026, para el holdout de p36 (~600 tickers, ~10 min)
+  [ -s "$P/data/processed/ext2026/membership_monthly.parquet" ] || { log "yahoo_p36 necesita antes la etapa piloto_2026"; return 1; }
+  (cd "$P" && python3 src/p36_holdout.py descarga)
+}
+
 comprueba() {  # comprobación rápida: existen los ficheros clave
   local ok=1
   for f in "$BASE/mlft/data/equities/market/sp500/daily_bars.parquet" "$P/data/raw/sp500_components.csv" \
@@ -210,7 +215,7 @@ comprueba() {  # comprobación rápida: existen los ficheros clave
   [ $ok = 1 ] && log "datos clave presentes" || log "faltan datos: revisa $LOGS"
 }
 
-TODAS=(enlaces entorno fases0_5 algoseek composicion_sp500 instantaneas muse1 piloto_edgar piloto_2026 wiki sec_2012 jkp_osap_piloto spy comprueba)
+TODAS=(enlaces entorno fases0_5 algoseek composicion_sp500 instantaneas muse1 piloto_edgar piloto_2026 wiki sec_2012 jkp_osap_piloto spy yahoo_p36 comprueba)
 ETAPAS=("$@"); [ ${#ETAPAS[@]} -eq 0 ] && ETAPAS=("${TODAS[@]}")
 for e in "${ETAPAS[@]}"; do
   declare -F "$e" > /dev/null || { echo "etapa desconocida: $e (válidas: ${TODAS[*]})"; exit 1; }

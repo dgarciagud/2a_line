@@ -1,0 +1,68 @@
+{
+ "id": "p36",
+ "titulo": "Holdout 2022-2026 de la regla R1 (la mejor característica de cada familia) y de p32",
+ "fecha_preregistro": "2026-12-21",
+ "estado": "congelado antes de calcular ninguna rentabilidad posterior a 2021-12. Se han calculado: descarga de precios, panel de señales 2019-01..2026-10 y validación de la fuente en 2019-2021 (periodo ya visto).",
+ "pregunta": "¿Se mantiene en datos nuevos la ventaja de R1 vista en p35 (Sharpe neto 0,79 frente a 0,33 en 2015-2021)? ¿Y la prima de p32?",
+ "datos": {
+  "precios": "API de gráficos de Yahoo Finance (cierre ajustado por splits, cierre ajustado total con dividendos, volumen, splits), 2009-2026, 582 de 582 tickers actuales descargados; cliente genérico",
+  "universo": "composición del S&P 500 (fja05680/sp500, fijado en p17) llevada a CIK y ticker actual",
+  "fundamentales": "SEC EDGAR companyfacts (descargados en diciembre de 2026) con el mismo código point-in-time del piloto",
+  "panel": "44611 filas, 95 fechas de señal (2019-01..2026-10), 470 acciones por fecha de 476 miembros con ticker y CIK",
+  "sesgo_de_supervivencia": "Yahoo no tiene las empresas deslistadas. Filas miembro-mes sin ticker actual: 2022 5,6 %, 2023 3,9 %, 2024 3,0 %, 2025 1,8 %, 2026 0,5 %. Afecta al brazo TODOS; el brazo LISTA (acciones que hoy están en Darwinex) apenas se ve afectado."
+ },
+ "validacion_de_la_fuente_2019_2021": {
+  "corr_L0_por_caracteristica_mediana": 0.989,
+  "corr_multitema_L0": 0.991,
+  "L3_p32_TODOS": "Yahoo 0.02 frente a piloto 0.17 en los mismos 36 meses (corr. mensual 0.95): con Yahoo sale ~0,5 pp/año peor, coherente con que en 2019-2021 faltan el 7-12 % de los miembros (deslistados)",
+  "L3_p32_LISTA": "Yahoo 0.07 frente a piloto 0.07 (corr. mensual 0.99): prácticamente idéntico",
+  "lectura": "La fuente reproduce el piloto; el brazo TODOS queda algo sesgado a la baja por los deslistados, menos en 2022-2026 que en 2019-2021."
+ },
+ "hechos_previos": {
+  "seleccion_R1_2022": {
+   "Value": "eqpo_me",
+   "Profitability": "ocf_at",
+   "Quality": "gp_at",
+   "Profit Growth": "saleq_su",
+   "Momentum": "ret_6_1",
+   "Investment": "capx_gr",
+   "Debt Issuance": "noa_at",
+   "Accruals": "cowc_gr1a",
+   "Low Leverage": "cash_at",
+   "Low Risk": "rmax5_21d",
+   "Seasonality": "coskew",
+   "Short-Term Reversal": "ret_1_0",
+   "Size": "market_equity"
+  },
+  "nota": "Selección de R1 para 2022 con las carteras L0 2012-02..2021-12; el código comprueba que coincide."
+ },
+ "parametros": {
+  "tau": 0.1232,
+  "nota": "solo para reutilizar el código de p35; R0 y R1 no usan tau"
+ },
+ "periodo": "señales 2021-12..2026-10; tenencia 2022-01..2026-11 (59 meses)",
+ "base_comun": "Mismo motor y costes que p32 V0 (neutral a sector y beta, bruto 100 %, máx. 1 %, permanencia 150, banda 0,125 pp, 6 pb + 0,02 $/acción), mismas 42 características y normalización.",
+ "variantes": {
+  "R1_PRINCIPAL": "Regla de p35 sin cambios: cada enero, la característica de mayor Sharpe L0 de cada familia con todo lo realizado desde 2012-02 hasta el diciembre anterior (desde 2023, incluye los meses del holdout ya pasados).",
+  "R0": "p32 a igual peso.",
+  "R1_CONGELADA": "La selección de 2022 mantenida hasta el final (descriptiva)."
+ },
+ "medidas": [
+  "L3 neto y bruto por variante y brazo (TODOS, LISTA_DARWINEX): Sharpe, t NW(6), rentabilidad, vol., máxima caída, rotación, coste, rentabilidad por año",
+  "diferencia emparejada R1-R0 con t NW(6)",
+  "L0 bruto de R0 y R1",
+  "selecciones de R1 por año"
+ ],
+ "regla_de_decision": {
+  "R1": "CONFIRMADA si Sharpe neto TODOS de R1 >= 0,30 y mayor que el de R0; si no, NO_CONFIRMADA",
+  "p32": "CONFIRMADA si Sharpe neto TODOS de R0 >= 0,20; si no, NO_CONFIRMADA",
+  "lectura_conjunta": "Si R1 se confirma en TODOS y también supera a R0 en LISTA, se considera candidata para el Darwin; si solo se cumple en un brazo, no concluyente."
+ },
+ "avisos": [
+  "Potencia baja: con 59 meses el error típico del Sharpe es de ~0,45. Una R1 con Sharpe real de 0,5 no pasaría el umbral de 0,30 en torno a un tercio de las veces; un fallo no prueba que no funcione, y un acierto no prueba que funcione.",
+  "Los umbrales son prudentes: el 0,79 de p35 es la mejor de 5 reglas y está inflado; lo razonable es esperar bastante menos.",
+  "Sesgo de supervivencia en el brazo TODOS (ver datos); LISTA es el brazo limpio, pero la lista de Darwinex es la de hoy (diciembre de 2026), lo que también es información posterior.",
+  "Cambio de fuente de precios en 2022 (AlgoSeek/WIKI hasta 2021, Yahoo desde 2022); validado en 2019-2021.",
+  "2022 fue un año extremo (subidas de tipos, caída del growth): puede dominar el resultado."
+ ]
+}

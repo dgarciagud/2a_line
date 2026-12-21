@@ -1,0 +1,129 @@
+{
+ "id": "p35",
+ "titulo": "Walk-forward de reglas de selección dentro de cada familia del multitema de p32",
+ "fecha_preregistro": "2026-12-21",
+ "estado": "congelado antes de calcular rentabilidades fuera de muestra de cualquier regla. Antes se conocían: las carteras por característica 2012-2021 (results/p34b_caracteristicas_L0.csv, vistas al responder sobre la dispersión dentro de familia) y los resultados de p32-p34. Para este preregistro solo se han calculado datos JKP 1963-2011 (results/p35_hechos_previos.json).",
+ "pregunta": "¿Mejora el multitema si, dentro de cada familia, se pondera o se elige con información pasada en vez de promediar?",
+ "hechos_previos": {
+  "observado_antes_en_nuestra_muestra": "Dentro de familia, Sharpe L0 2012-2021 con rangos de hasta 0,95 (Low Leverage, Investment, Debt Issuance, Seasonality), pero muy inestable entre 2012-17 y 2018-21 (saleq_su 1,04 -> -0,14; capx_gr 0,87 -> -0,33; seas_2_5an -0,76 -> +0,55). La prueba no es a ciegas.",
+  "tau_jkp_1963_2011": 0.123,
+  "lectura_tau": "Con 50 años de JKP (mega+large), la dispersión 'verdadera' del Sharpe entre características de una misma familia es de solo ~0,12 anual. Casi toda la dispersión observada en ventanas cortas es ruido. Con 36-84 meses, el encogimiento hacia la media de la familia deja casi todo el peso en la media (lambda 0,04-0,10); con 50 años, lambda ~0,4.",
+  "pesos_R4_con_jkp_1963_2011": {
+   "Value": {
+    "be_me": 0.145,
+    "ni_me": 0.18,
+    "sale_me": 0.18,
+    "ocf_me": 0.225,
+    "eqpo_me": 0.171,
+    "debt_me": 0.1
+   },
+   "Profitability": {
+    "ni_be": 0.216,
+    "ope_be": 0.261,
+    "ocf_at": 0.381,
+    "ebit_sale": 0.141
+   },
+   "Quality": {
+    "gp_at": 0.342,
+    "op_at": 0.358,
+    "at_turnover": 0.3
+   },
+   "Profit Growth": {
+    "niq_su": 0.459,
+    "saleq_su": 0.244,
+    "tax_gr1a": 0.297
+   },
+   "Momentum": {
+    "ret_12_1": 0.481,
+    "ret_6_1": 0.322,
+    "prc_highprc_252d": 0.197
+   },
+   "Investment": {
+    "at_gr1": 0.333,
+    "sale_gr1": 0.273,
+    "capx_gr": 0.394
+   },
+   "Debt Issuance": {
+    "noa_at": 0.333,
+    "debt_gr1": 0.308,
+    "fnl_gr1a": 0.359
+   },
+   "Accruals": {
+    "oaccruals_at": 0.32,
+    "oaccruals_ni": 0.335,
+    "cowc_gr1a": 0.344
+   },
+   "Low Leverage": {
+    "at_be": 0.164,
+    "netdebt_me": 0.33,
+    "cash_at": 0.506
+   },
+   "Low Risk": {
+    "beta_252d": 0.171,
+    "ivol_252d": 0.234,
+    "rvol_21d": 0.238,
+    "rmax5_21d": 0.357
+   },
+   "Seasonality": {
+    "seas_2_5an": 0.637,
+    "coskew": 0.363
+   },
+   "Short-Term Reversal": {
+    "ret_1_0": 0.651,
+    "rskew_21d": 0.349
+   },
+   "Size": {
+    "market_equity": 0.597,
+    "ami_126d": 0.102,
+    "dolvol_126d": 0.302
+   }
+  },
+  "lectura_pesos": "R4 queda cerca de R0: el cociente entre el peso mayor y el menor de cada familia es de 1,1-3 (Size 5,9). Lo que JKP favorece no coincide con lo que funcionó en nuestra muestra (por ejemplo, Seasonality: seas_2_5an 0,64 frente a coskew 0,36; Low Leverage sí favorece cash_at).",
+  "historia_jkp": "482-588 meses por característica en 1963-2011; nombres JKP distintos para capx_gr (capx_gr1), debt_gr1 (debt_gr3), beta_252d (beta_60m), ivol_252d (ivol_capm_252d) y coskew (coskew_21d); direcciones v0 idénticas a las nuestras.",
+  "correlacion_senal_R4_R0": "0,97 (media transversal, tramo AlgoSeek, solo señales)",
+  "comprobacion_codigo": "Con R0, el compuesto del código de p35 reproduce exactamente el de p32 (diferencia máxima 2e-15)."
+ },
+ "base_comun": "Datos, universo, normalización y motor de p32 V0 (neutral a sector y beta, bruto 100 %, máx. 1 %, permanencia 150, banda 0,125 pp, 6 pb + 0,02 $/acción). Brazos TODOS y LISTA_DARWINEX. Solo cambian los pesos de las características dentro de cada tema; los 13 temas siguen pesando lo mismo en el compuesto.",
+ "ventanas": {
+  "evaluacion_fuera_de_muestra": "2015-01..2021-12 (84 meses de tenencia)",
+  "reseleccion": "cada enero, con datos hasta el diciembre anterior (R1-R4); R5 cada mes",
+  "antes_de_2015": "el motor corre desde 2012 con los pesos de cada regla (iguales si aún no hay datos), pero solo cuenta 2015-2021"
+ },
+ "reglas": {
+  "R0": "Promedio a igual peso (p32). Referencia.",
+  "R1": "La característica con mayor Sharpe de cada familia, en nuestras carteras L0 de 2012-02 a diciembre anterior (ventana creciente; al menos 12 meses).",
+  "R2": "Las de Sharpe > 0 en la misma ventana, a igual peso.",
+  "R3": "Pesos proporcionales al Sharpe encogido (positivo) en la misma ventana: SR* = media_familia + lambda (SR - media_familia), lambda = tau^2 / (tau^2 + 12/T).",
+  "R4_PRINCIPAL": "Como R3, pero con la historia JKP de EE. UU. (media de mega y large, firmada) de 1963-01 a diciembre anterior. No usa nuestras rentabilidades.",
+  "R5": "Momentum de factores (Gupta-Kelly 2019): a igual peso las características con rentabilidad L0 positiva en los 12 meses anteriores; cada mes.",
+  "comun": "Si en una familia ninguna característica tiene peso positivo, el tema queda a igual peso, como en p32. En LISTA, las reglas R1-R3 y R5 usan las carteras de todo el S&P 500. Con la señal ponderada, el tema exige disponible al menos la mitad de su peso; el compuesto exige 7 de 13 temas."
+ },
+ "parametros": {
+  "tau": 0.1232,
+  "tau_origen": "estimada con JKP 1963-2011 y fijada; no se re-estima"
+ },
+ "medidas": [
+  "L3 neto fuera de muestra 2015-2021 por regla y brazo: Sharpe, t NW(6), rentabilidad, vol., máxima caída, rotación y coste",
+  "diferencia emparejada frente a R0 con t NW(6)",
+  "subperiodos 2015-2017 y 2018-2021",
+  "L0 bruto fuera de muestra por regla",
+  "PBO (CSCV): entre reglas con L3 neto 2015-2021 (S=12), entre reglas con L0 (S=12), dentro de cada familia con las carteras por característica 2012-2021 (S=16), y entre las 42 características (S=16)",
+  "DSR de la mejor regla con N=15 (V0-V6, C1-C3, R1-R5)"
+ ],
+ "regla_de_decision": {
+  "SUSTITUYE": "R4 con Sharpe neto TODOS 2015-2021 >= R0 (mismo periodo) + 0,10, >= 0,30 y PBO entre reglas (L3 neto) < 0,5 -> R4 sustituye a los pesos iguales de p32",
+  "SE_MANTIENE_P32": "cualquier otro caso",
+  "nota": "R1, R2, R3 y R5 son descriptivas; si alguna sale mejor no sustituye a nada sin una prueba nueva. El PBO dentro de familia se informa como diagnóstico de si elegir dentro de la familia con nuestra muestra es sobreajuste."
+ },
+ "cambios_respecto_a_la_propuesta_en_el_chat": [
+  "R4 entrena solo con JKP (hasta el diciembre anterior), sin mezclarlo con nuestro panel: JKP ya cubre esos años y así se evita combinar dos fuentes con escalas distintas.",
+  "No hay etapa 1 que filtre reglas para la etapa 2: se calculan todas en L0 y L3 para no añadir otra decisión. Decide solo R4."
+ ],
+ "avisos": [
+  "Potencia: 84 meses, error típico del Sharpe ~0,38. Solo se detectarían mejoras grandes.",
+  "Con tau ~0,12, R4 se parece mucho a R0 y es de esperar una diferencia pequeña; R1 es casi una lotería.",
+  "La inestabilidad de 2012-17 a 2018-21 vista antes en nuestras carteras predice que R1 y R2 (y quizá R3) empeoren a R0.",
+  "Pruebas 11 a 15 sobre la misma muestra.",
+  "Los datos JKP tienen licencia CC BY-NC: valen para el TFM; para operar el Darwin con pesos sacados de JKP habría que revisar la licencia o reconstruir la historia con datos propios."
+ ]
+}

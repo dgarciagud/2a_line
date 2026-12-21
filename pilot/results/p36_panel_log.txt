@@ -1,0 +1,7 @@
+  fundamentales 0 de 569
+  fundamentales 100 de 569
+  fundamentales 200 de 569
+  fundamentales 300 de 569
+  fundamentales 400 de 569
+  fundamentales 500 de 569
+{"filas": 44611, "fechas": 95, "por_fecha_media": 469.58947368421053, "miembros_por_fecha_media": 475.5684210526316}

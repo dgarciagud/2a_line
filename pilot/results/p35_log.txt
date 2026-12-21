@@ -1,0 +1,26 @@
+tramo1_WIKI TODOS R0 neto 0.55
+tramo1_WIKI TODOS R1 neto 0.72
+tramo1_WIKI TODOS R2 neto 0.51
+tramo1_WIKI TODOS R3 neto 0.56
+tramo1_WIKI TODOS R4 neto 0.59
+tramo1_WIKI TODOS R5 neto 0.58
+tramo1_WIKI LISTA_DARWINEX R0 neto 0.12
+tramo1_WIKI LISTA_DARWINEX R1 neto 0.37
+tramo1_WIKI LISTA_DARWINEX R2 neto 0.11
+tramo1_WIKI LISTA_DARWINEX R3 neto 0.1
+tramo1_WIKI LISTA_DARWINEX R4 neto 0.0
+tramo1_WIKI LISTA_DARWINEX R5 neto 0.17
+tramo 2: sec_id con historia WIKI unida 526 de 629
+tramo2_AlgoSeek TODOS R0 neto 0.06
+tramo2_AlgoSeek TODOS R1 neto 0.63
+tramo2_AlgoSeek TODOS R2 neto 0.23
+tramo2_AlgoSeek TODOS R3 neto -0.04
+tramo2_AlgoSeek TODOS R4 neto 0.03
+tramo2_AlgoSeek TODOS R5 neto -0.44
+tramo2_AlgoSeek LISTA_DARWINEX R0 neto 0.12
+tramo2_AlgoSeek LISTA_DARWINEX R1 neto 0.47
+tramo2_AlgoSeek LISTA_DARWINEX R2 neto 0.09
+tramo2_AlgoSeek LISTA_DARWINEX R3 neto 0.03
+tramo2_AlgoSeek LISTA_DARWINEX R4 neto 0.21
+tramo2_AlgoSeek LISTA_DARWINEX R5 neto -0.44
+DECISION SE_MANTIENE_P32 | R0 0.33 R4 0.355 | PBO reglas L3 0.1

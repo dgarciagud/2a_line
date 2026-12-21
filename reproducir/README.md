@@ -48,6 +48,7 @@ Registros en `/home/user/repro_logs/`. Cada etapa se salta lo que ya existe, as�
 | `sec_2012` | SEC Financial Statement Data Sets 2011q4-2018q1 y companyfacts de p30 | 100 MB | lista de CIK en `pilot/results/p30_ciks_a_descargar.txt` |
 | `jkp_osap_piloto` | 306 carteras JKP por tamaño (mega/large), direcciones v0 y carteras alternativas de OSAP 2026.10 | 50 MB | |
 | `spy` | SPY diario de Yahoo (p26) | <1 MB | |
+| `yahoo_p36` | precios diarios de Yahoo con dividendos y splits, 2009-2026, de los miembros del S&P 500 desde 2019 (holdout de p36) | ~60 MB | después de `piloto_2026` |
 | `comprueba` | lista los ficheros clave | — | |
 
 ## Instantáneas versionadas (`instantaneas/`)
@@ -57,7 +58,7 @@ Registros en `/home/user/repro_logs/`. Cada etapa se salta lo que ya existe, as�
 
 ## Lo que no será idéntico
 
-- **Yahoo** (réplica de Muse1, SPY): revisa ajustes de dividendos y splits. Puede haber diferencias pequeñas.
+- **Yahoo** (réplica de Muse1, SPY, holdout de p36): revisa ajustes de dividendos y splits, y no tiene las empresas deslistadas. Puede haber diferencias pequeñas; p36 descargó sus datos el 2026-12-21.
 - **EDGAR:** companyfacts incluye presentaciones posteriores a dic. 2026. El código filtra por fecha de presentación, así que la información histórica no cambia, salvo hechos que la SEC haya retirado o corregido.
 - **French y AQR:** revisan series históricas.
 - **JKP:** las carteras por tamaño se recalculan con cada versión de sus datos.
