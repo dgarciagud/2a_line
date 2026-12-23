@@ -1,0 +1,4 @@
+tramo1_WIKI {'filas': 34906, 'fechas': 72, 'con_compuesto': 0.9863347275540022, 'con_ret': 0.999656219561107, 'filas_lista': 22602, 'primera_tenencia': '2012-02', 'ultima_tenencia': '2018-01'}
+tramo 2: sec_id con historia WIKI unida 526 de 629
+tramo2_AlgoSeek {'filas': 23697, 'fechas': 47, 'con_compuesto': 0.9930370933029498, 'con_ret': 0.9995780056547242, 'filas_lista': 18149, 'primera_tenencia': '2018-02', 'ultima_tenencia': '2021-12'}
+tramo3_Yahoo {'filas': 28377, 'fechas': 59, 'con_compuesto': 0.9957359833668111, 'con_ret': 0.9999647601931141, 'filas_lista': 24537, 'primera_tenencia': '2022-01', 'ultima_tenencia': '2026-11'}

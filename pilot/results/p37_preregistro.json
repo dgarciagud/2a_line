@@ -1,0 +1,91 @@
+{
+ "id": "p37",
+ "titulo": "Etapa A: ¿ayuda elegir las mejores señales dentro de cada familia? Walk-forward con los 212 predictores de OSAP en grandes empresas, 2000-2025",
+ "fecha_preregistro": "2026-12-21",
+ "estado": "congelado antes de calcular ninguna regla de selección. Para preparar solo se han usado correlaciones hasta 1989 (asignación a familias), años de publicación y recuentos (results/p37_hechos_previos.json). Ya se conocían de p31 las medias agregadas de OSAP en 1990-2011 y 2012-2025.",
+ "pregunta": "En grandes empresas de EE. UU., ¿una regla que cada año elige las 5 mejores señales de cada familia (con información pasada) supera al promedio de toda la familia? Si no ayuda con 26 años fuera de muestra, no merece la pena reconstruir señales de OSAP para nuestra cartera (etapa B).",
+ "datos": {
+  "carteras": "OSAP PredictorAltPorts_LiqScreen_ME_gt_NYSE20pct, cartera LS (ya firmada), 212 predictores, rentabilidad mensual bruta",
+  "familias": "13 temas JKP v0 (media mega+large firmada); cada señal va al tema con mayor correlación en 1963-1989 (o en sus primeros 120 meses si empieza después). Si la mayor correlación es < 0,20, va a la familia 'Sin tema'.",
+  "publicacion": "año de publicación de SignalDoc (mediana 2006; 13 publicadas antes de 1990)"
+ },
+ "hechos_previos": {
+  "senales_por_familia": {
+   "Low Risk": 38,
+   "Value": 25,
+   "Investment": 23,
+   "Sin tema": 23,
+   "Profit Growth": 19,
+   "Low Leverage": 16,
+   "Momentum": 16,
+   "Profitability": 12,
+   "Accruals": 11,
+   "Size": 10,
+   "Debt Issuance": 6,
+   "Short-Term Reversal": 5,
+   "Quality": 5,
+   "Seasonality": 3
+  },
+  "corr_asignacion_mediana": 0.52,
+  "elegibles": {
+   "2000": {
+    "total": 48,
+    "familias_con_mas_de_5": 2
+   },
+   "2005": {
+    "total": 83,
+    "familias_con_mas_de_5": 6
+   },
+   "2010": {
+    "total": 164,
+    "familias_con_mas_de_5": 10
+   },
+   "2015": {
+    "total": 204,
+    "familias_con_mas_de_5": 11
+   },
+   "2020": {
+    "total": 211,
+    "familias_con_mas_de_5": 11
+   },
+   "2025": {
+    "total": 211,
+    "familias_con_mas_de_5": 11
+   }
+  },
+  "lectura": "Con la restricción de publicación, en 2000 solo hay 48 señales elegibles y 2 familias con más de 5. Las reglas difieren poco de S0 hasta mediados de los 2000; la comparación se apoya sobre todo en 2005-2025."
+ },
+ "periodo": "fuera de muestra 2000-01..2025-12 (312 meses); entrenamiento desde 1963-01",
+ "elegibilidad": "Una señal es candidata en el año Y si se publicó en Y-1 o antes y tiene al menos 60 meses de datos hasta diciembre de Y-1.",
+ "reglas": {
+  "S0": "Referencia: todas las candidatas de la familia a igual peso.",
+  "S1": "La de mayor Sharpe de entrenamiento (ventana creciente desde 1963).",
+  "S5_PRINCIPAL": "Las 5 de mayor Sharpe de entrenamiento (ventana creciente), saltando las que tengan correlación > 0,70 con alguna ya elegida; a igual peso. Si hay 5 o menos candidatas, todas.",
+  "S1_M10": "Como S1, con ventana móvil de 120 meses.",
+  "S5_M10": "Como S5, con ventana móvil de 120 meses.",
+  "comun": "Reselección cada enero con datos hasta diciembre anterior. Rentabilidad de la familia = media de las elegidas con dato ese mes; multitema = media de las familias con candidatas (las 14 a igual peso)."
+ },
+ "sensibilidades_descriptivas": [
+  "S5 y S0 sin la restricción de publicación (cuánto infla usar señales antes de que se conocieran)",
+  "S5 y S0 sin la familia Short-Term Reversal (la de mayor rotación, que con costes no sobrevive)"
+ ],
+ "medidas": [
+  "Sharpe bruto, t NW(6), rentabilidad, vol., máxima caída del multitema por regla, total y en 2000-2012 y 2013-2025",
+  "diferencia emparejada frente a S0 con t NW(6)",
+  "Sharpe de S5 y S0 por familia",
+  "PBO (CSCV, S=16) entre las 5 reglas",
+  "DSR de la mejor con N=5",
+  "selecciones de S5 cada 5 años"
+ ],
+ "regla_de_decision": {
+  "SELECCION_AYUDA": "S5 - S0 en Sharpe >= 0,10, t NW de la diferencia emparejada >= 2,0 y PBO entre reglas < 0,5 -> merece la pena la etapa B (reconstruir para nuestro panel las señales elegibles que se puedan construir con EDGAR y precios)",
+  "SELECCION_NO_AYUDA": "cualquier otro caso -> no se construyen señales de OSAP; la selección dentro de familia se descarta como palanca"
+ },
+ "avisos": [
+  "Rentabilidades brutas: OSAP no da la rotación en este fichero. Elegir por Sharpe pasado puede favorecer señales de rotación alta; por eso la sensibilidad sin Short-Term Reversal.",
+  "Las carteras de OSAP no son nuestra cartera: universo de grandes empresas de NYSE/AMEX/Nasdaq (no el S&P 500), ponderación por capitalización y percentiles de cada artículo. Responde a si el procedimiento funciona en general, no a cuánto daría en el Darwin.",
+  "El Sharpe de entrenamiento incluye años anteriores a la publicación (la muestra del artículo original), que están inflados por la selección de los autores; esto puede hacer que la regla elija mal tras publicarse (McLean-Pontiff 2016).",
+  "La asignación a familias por correlación es imperfecta (mediana 0,52; 23 señales en 'Sin tema').",
+  "Aunque saliera SELECCION_AYUDA, la etapa B no tendría holdout limpio en nuestro panel: 2022-2026 ya se ha visto. La validación tendría que ser hacia delante."
+ ]
+}

@@ -1,0 +1,1424 @@
+{
+ "n_senales": 212,
+ "por_tema": {
+  "Low Risk": 38,
+  "Value": 25,
+  "Investment": 23,
+  "Sin tema": 23,
+  "Profit Growth": 19,
+  "Low Leverage": 16,
+  "Momentum": 16,
+  "Profitability": 12,
+  "Accruals": 11,
+  "Size": 10,
+  "Debt Issuance": 6,
+  "Short-Term Reversal": 5,
+  "Quality": 5,
+  "Seasonality": 3
+ },
+ "asignacion": {
+  "AM": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.858,
+   "ventana": "1963-1989"
+  },
+  "AOP": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.81,
+   "ventana": "1963-1989"
+  },
+  "AbnormalAccruals": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.179,
+   "ventana": "1963-1989"
+  },
+  "Accruals": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.534,
+   "ventana": "1963-1989"
+  },
+  "AccrualsBM": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.606,
+   "ventana": "1963-1989"
+  },
+  "Activism1": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.564,
+   "ventana": "primeros 120 meses"
+  },
+  "Activism2": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.348,
+   "ventana": "primeros 120 meses"
+  },
+  "AdExp": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.517,
+   "ventana": "1963-1989"
+  },
+  "AgeIPO": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.511,
+   "ventana": "1963-1989"
+  },
+  "AnalystRevision": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.537,
+   "ventana": "1963-1989"
+  },
+  "AnalystValue": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.644,
+   "ventana": "1963-1989"
+  },
+  "AnnouncementReturn": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.499,
+   "ventana": "1963-1989"
+  },
+  "AssetGrowth": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.769,
+   "ventana": "1963-1989"
+  },
+  "BM": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.778,
+   "ventana": "1963-1989"
+  },
+  "BMdec": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.827,
+   "ventana": "1963-1989"
+  },
+  "BPEBM": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.221,
+   "ventana": "1963-1989"
+  },
+  "Beta": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.558,
+   "ventana": "1963-1989"
+  },
+  "BetaFP": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.544,
+   "ventana": "1963-1989"
+  },
+  "BetaLiquidityPS": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.326,
+   "ventana": "1963-1989"
+  },
+  "BetaTailRisk": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.491,
+   "ventana": "1963-1989"
+  },
+  "BidAskSpread": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.267,
+   "ventana": "1963-1989"
+  },
+  "BookLeverage": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.669,
+   "ventana": "1963-1989"
+  },
+  "BrandInvest": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.216,
+   "ventana": "1963-1989"
+  },
+  "CBOperProf": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.438,
+   "ventana": "1963-1989"
+  },
+  "CF": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.854,
+   "ventana": "1963-1989"
+  },
+  "CPVolSpread": {
+   "tema": "Short-Term Reversal",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.463,
+   "ventana": "primeros 120 meses"
+  },
+  "Cash": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.665,
+   "ventana": "1963-1989"
+  },
+  "CashProd": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.919,
+   "ventana": "1963-1989"
+  },
+  "ChAssetTurnover": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.369,
+   "ventana": "1963-1989"
+  },
+  "ChEQ": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.821,
+   "ventana": "1963-1989"
+  },
+  "ChForecastAccrual": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.518,
+   "ventana": "1963-1989"
+  },
+  "ChInv": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.63,
+   "ventana": "1963-1989"
+  },
+  "ChInvIA": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.34,
+   "ventana": "1963-1989"
+  },
+  "ChNAnalyst": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.196,
+   "ventana": "primeros 120 meses"
+  },
+  "ChNNCOA": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.338,
+   "ventana": "1963-1989"
+  },
+  "ChNWC": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.248,
+   "ventana": "1963-1989"
+  },
+  "ChTax": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.676,
+   "ventana": "1963-1989"
+  },
+  "ChangeInRecommendation": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.158,
+   "ventana": "primeros 120 meses"
+  },
+  "CitationsRD": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.204,
+   "ventana": "1963-1989"
+  },
+  "CompEquIss": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.478,
+   "ventana": "1963-1989"
+  },
+  "CompositeDebtIssuance": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.508,
+   "ventana": "1963-1989"
+  },
+  "ConsRecomm": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.45,
+   "ventana": "primeros 120 meses"
+  },
+  "ConvDebt": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.621,
+   "ventana": "1963-1989"
+  },
+  "CoskewACX": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.357,
+   "ventana": "1963-1989"
+  },
+  "Coskewness": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.281,
+   "ventana": "1963-1989"
+  },
+  "CredRatDG": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.377,
+   "ventana": "1963-1989"
+  },
+  "CustomerMomentum": {
+   "tema": "Seasonality",
+   "tema_mas_cercano": "Seasonality",
+   "corr": 0.22,
+   "ventana": "1963-1989"
+  },
+  "DebtIssuance": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.606,
+   "ventana": "1963-1989"
+  },
+  "DelBreadth": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.766,
+   "ventana": "1963-1989"
+  },
+  "DelCOA": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.738,
+   "ventana": "1963-1989"
+  },
+  "DelCOL": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.757,
+   "ventana": "1963-1989"
+  },
+  "DelDRC": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.246,
+   "ventana": "primeros 120 meses"
+  },
+  "DelEqu": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.797,
+   "ventana": "1963-1989"
+  },
+  "DelFINL": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.521,
+   "ventana": "1963-1989"
+  },
+  "DelLTI": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.273,
+   "ventana": "1963-1989"
+  },
+  "DelNetFin": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.421,
+   "ventana": "1963-1989"
+  },
+  "DivInit": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.325,
+   "ventana": "1963-1989"
+  },
+  "DivOmit": {
+   "tema": "Quality",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.224,
+   "ventana": "1963-1989"
+  },
+  "DivSeason": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.174,
+   "ventana": "1963-1989"
+  },
+  "DivYieldST": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.777,
+   "ventana": "1963-1989"
+  },
+  "DolVol": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.77,
+   "ventana": "1963-1989"
+  },
+  "DownRecomm": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.212,
+   "ventana": "primeros 120 meses"
+  },
+  "EBM": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.363,
+   "ventana": "1963-1989"
+  },
+  "EP": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.9,
+   "ventana": "1963-1989"
+  },
+  "EarnSupBig": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.251,
+   "ventana": "1963-1989"
+  },
+  "EarningsConsistency": {
+   "tema": "Quality",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.417,
+   "ventana": "1963-1989"
+  },
+  "EarningsForecastDisparity": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.393,
+   "ventana": "1963-1989"
+  },
+  "EarningsStreak": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.406,
+   "ventana": "1963-1989"
+  },
+  "EarningsSurprise": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.462,
+   "ventana": "1963-1989"
+  },
+  "EntMult": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.83,
+   "ventana": "1963-1989"
+  },
+  "EquityDuration": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.721,
+   "ventana": "1963-1989"
+  },
+  "ExchSwitch": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.566,
+   "ventana": "1963-1989"
+  },
+  "ExclExp": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.388,
+   "ventana": "1963-1989"
+  },
+  "FEPS": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.624,
+   "ventana": "1963-1989"
+  },
+  "FR": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.353,
+   "ventana": "1963-1989"
+  },
+  "FirmAge": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.563,
+   "ventana": "1963-1989"
+  },
+  "FirmAgeMom": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.68,
+   "ventana": "1963-1989"
+  },
+  "ForecastDispersion": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.634,
+   "ventana": "1963-1989"
+  },
+  "Frontier": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.596,
+   "ventana": "1963-1989"
+  },
+  "GP": {
+   "tema": "Quality",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.752,
+   "ventana": "1963-1989"
+  },
+  "Governance": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.575,
+   "ventana": "primeros 120 meses"
+  },
+  "GrAdExp": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.073,
+   "ventana": "1963-1989"
+  },
+  "GrLTNOA": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.525,
+   "ventana": "1963-1989"
+  },
+  "GrSaleToGrInv": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.283,
+   "ventana": "1963-1989"
+  },
+  "GrSaleToGrOverhead": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.122,
+   "ventana": "1963-1989"
+  },
+  "Herf": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.446,
+   "ventana": "1963-1989"
+  },
+  "HerfAsset": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.381,
+   "ventana": "1963-1989"
+  },
+  "HerfBE": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.383,
+   "ventana": "1963-1989"
+  },
+  "High52": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.634,
+   "ventana": "1963-1989"
+  },
+  "IO_ShortInterest": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.208,
+   "ventana": "1963-1989"
+  },
+  "IdioVol3F": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.822,
+   "ventana": "1963-1989"
+  },
+  "IdioVolAHT": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.83,
+   "ventana": "1963-1989"
+  },
+  "Illiquidity": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.522,
+   "ventana": "1963-1989"
+  },
+  "IndIPO": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.589,
+   "ventana": "1963-1989"
+  },
+  "IndMom": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.662,
+   "ventana": "1963-1989"
+  },
+  "IndRetBig": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.25,
+   "ventana": "1963-1989"
+  },
+  "IntMom": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.66,
+   "ventana": "1963-1989"
+  },
+  "IntanBM": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.693,
+   "ventana": "1963-1989"
+  },
+  "IntanCFP": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.757,
+   "ventana": "1963-1989"
+  },
+  "IntanEP": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.799,
+   "ventana": "1963-1989"
+  },
+  "IntanSP": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.638,
+   "ventana": "1963-1989"
+  },
+  "InvGrowth": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.642,
+   "ventana": "1963-1989"
+  },
+  "InvestPPEInv": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.809,
+   "ventana": "1963-1989"
+  },
+  "Investment": {
+   "tema": "Seasonality",
+   "tema_mas_cercano": "Seasonality",
+   "corr": 0.302,
+   "ventana": "1963-1989"
+  },
+  "LRreversal": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.68,
+   "ventana": "1963-1989"
+  },
+  "Leverage": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.83,
+   "ventana": "1963-1989"
+  },
+  "MRreversal": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.511,
+   "ventana": "1963-1989"
+  },
+  "MS": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.2,
+   "ventana": "1963-1989"
+  },
+  "MaxRet": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.839,
+   "ventana": "1963-1989"
+  },
+  "MeanRankRevGrowth": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.532,
+   "ventana": "1963-1989"
+  },
+  "Mom12m": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.789,
+   "ventana": "1963-1989"
+  },
+  "Mom12mOffSeason": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.845,
+   "ventana": "1963-1989"
+  },
+  "Mom6m": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.759,
+   "ventana": "1963-1989"
+  },
+  "Mom6mJunk": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.591,
+   "ventana": "1963-1989"
+  },
+  "MomOffSeason": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.757,
+   "ventana": "1963-1989"
+  },
+  "MomOffSeason06YrPlus": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.433,
+   "ventana": "1963-1989"
+  },
+  "MomOffSeason11YrPlus": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.18,
+   "ventana": "1963-1989"
+  },
+  "MomOffSeason16YrPlus": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.278,
+   "ventana": "1963-1989"
+  },
+  "MomRev": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.508,
+   "ventana": "1963-1989"
+  },
+  "MomSeason": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.212,
+   "ventana": "1963-1989"
+  },
+  "MomSeason06YrPlus": {
+   "tema": "Seasonality",
+   "tema_mas_cercano": "Seasonality",
+   "corr": 0.228,
+   "ventana": "1963-1989"
+  },
+  "MomSeason11YrPlus": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Seasonality",
+   "corr": 0.149,
+   "ventana": "1963-1989"
+  },
+  "MomSeason16YrPlus": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.197,
+   "ventana": "1963-1989"
+  },
+  "MomSeasonShort": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.496,
+   "ventana": "1963-1989"
+  },
+  "MomVol": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.68,
+   "ventana": "1963-1989"
+  },
+  "NOA": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.666,
+   "ventana": "1963-1989"
+  },
+  "NetDebtFinance": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.379,
+   "ventana": "1963-1989"
+  },
+  "NetDebtPrice": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.578,
+   "ventana": "1963-1989"
+  },
+  "NetEquityFinance": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.682,
+   "ventana": "1963-1989"
+  },
+  "NetPayoutYield": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.672,
+   "ventana": "1963-1989"
+  },
+  "NumEarnIncrease": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.501,
+   "ventana": "1963-1989"
+  },
+  "OPLeverage": {
+   "tema": "Quality",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.66,
+   "ventana": "1963-1989"
+  },
+  "OScore": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.309,
+   "ventana": "1963-1989"
+  },
+  "OperProf": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.591,
+   "ventana": "1963-1989"
+  },
+  "OperProfRD": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.485,
+   "ventana": "1963-1989"
+  },
+  "OptionVolume1": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.919,
+   "ventana": "primeros 120 meses"
+  },
+  "OptionVolume2": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.408,
+   "ventana": "primeros 120 meses"
+  },
+  "OrderBacklog": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.248,
+   "ventana": "1963-1989"
+  },
+  "OrderBacklogChg": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.266,
+   "ventana": "1963-1989"
+  },
+  "OrgCap": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.364,
+   "ventana": "1963-1989"
+  },
+  "PS": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.216,
+   "ventana": "1963-1989"
+  },
+  "PatentsRD": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.283,
+   "ventana": "1963-1989"
+  },
+  "PayoutYield": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.796,
+   "ventana": "1963-1989"
+  },
+  "PctAcc": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.386,
+   "ventana": "1963-1989"
+  },
+  "PctTotAcc": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.518,
+   "ventana": "primeros 120 meses"
+  },
+  "PredictedFE": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.809,
+   "ventana": "1963-1989"
+  },
+  "Price": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.599,
+   "ventana": "1963-1989"
+  },
+  "PriceDelayRsq": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.692,
+   "ventana": "1963-1989"
+  },
+  "PriceDelaySlope": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.366,
+   "ventana": "1963-1989"
+  },
+  "PriceDelayTstat": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.37,
+   "ventana": "1963-1989"
+  },
+  "ProbInformedTrading": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.213,
+   "ventana": "primeros 120 meses"
+  },
+  "RD": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.274,
+   "ventana": "1963-1989"
+  },
+  "RDAbility": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Value",
+   "corr": 0.126,
+   "ventana": "1963-1989"
+  },
+  "RDIPO": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.148,
+   "ventana": "1963-1989"
+  },
+  "RDS": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.411,
+   "ventana": "1963-1989"
+  },
+  "RDcap": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.462,
+   "ventana": "primeros 120 meses"
+  },
+  "REV6": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.583,
+   "ventana": "1963-1989"
+  },
+  "RIO_Disp": {
+   "tema": "Size",
+   "tema_mas_cercano": "Size",
+   "corr": 0.24,
+   "ventana": "1963-1989"
+  },
+  "RIO_MB": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.14,
+   "ventana": "1963-1989"
+  },
+  "RIO_Turnover": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.172,
+   "ventana": "1963-1989"
+  },
+  "RIO_Volatility": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.156,
+   "ventana": "1963-1989"
+  },
+  "RIVolSpread": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.315,
+   "ventana": "primeros 120 meses"
+  },
+  "RealizedVol": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.902,
+   "ventana": "1963-1989"
+  },
+  "Recomm_ShortInterest": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.566,
+   "ventana": "primeros 120 meses"
+  },
+  "ResidualMomentum": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.801,
+   "ventana": "1963-1989"
+  },
+  "ReturnSkew": {
+   "tema": "Short-Term Reversal",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.559,
+   "ventana": "1963-1989"
+  },
+  "ReturnSkew3F": {
+   "tema": "Short-Term Reversal",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.589,
+   "ventana": "1963-1989"
+  },
+  "RevenueSurprise": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.3,
+   "ventana": "1963-1989"
+  },
+  "RoE": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.668,
+   "ventana": "1963-1989"
+  },
+  "SP": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.64,
+   "ventana": "1963-1989"
+  },
+  "STreversal": {
+   "tema": "Short-Term Reversal",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.653,
+   "ventana": "1963-1989"
+  },
+  "ShareIss1Y": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.524,
+   "ventana": "1963-1989"
+  },
+  "ShareIss5Y": {
+   "tema": "Debt Issuance",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.394,
+   "ventana": "1963-1989"
+  },
+  "ShareRepurchase": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.411,
+   "ventana": "1963-1989"
+  },
+  "ShareVol": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.537,
+   "ventana": "1963-1989"
+  },
+  "ShortInterest": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.746,
+   "ventana": "1963-1989"
+  },
+  "Size": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Size",
+   "corr": 0.191,
+   "ventana": "1963-1989"
+  },
+  "SmileSlope": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.175,
+   "ventana": "primeros 120 meses"
+  },
+  "Spinoff": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.216,
+   "ventana": "1963-1989"
+  },
+  "SurpriseRD": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.212,
+   "ventana": "1963-1989"
+  },
+  "Tax": {
+   "tema": "Quality",
+   "tema_mas_cercano": "Quality",
+   "corr": 0.406,
+   "ventana": "1963-1989"
+  },
+  "TotalAccruals": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.594,
+   "ventana": "1963-1989"
+  },
+  "TrendFactor": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.491,
+   "ventana": "1963-1989"
+  },
+  "UpRecomm": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.131,
+   "ventana": "primeros 120 meses"
+  },
+  "VarCF": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.592,
+   "ventana": "1963-1989"
+  },
+  "VolMkt": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.877,
+   "ventana": "1963-1989"
+  },
+  "VolSD": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.79,
+   "ventana": "1963-1989"
+  },
+  "VolumeTrend": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.677,
+   "ventana": "1963-1989"
+  },
+  "XFIN": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.702,
+   "ventana": "1963-1989"
+  },
+  "betaVIX": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.149,
+   "ventana": "primeros 120 meses"
+  },
+  "cfp": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.54,
+   "ventana": "1963-1989"
+  },
+  "dCPVolSpread": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Seasonality",
+   "corr": 0.192,
+   "ventana": "primeros 120 meses"
+  },
+  "dNoa": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.71,
+   "ventana": "1963-1989"
+  },
+  "dVolCall": {
+   "tema": "Short-Term Reversal",
+   "tema_mas_cercano": "Short-Term Reversal",
+   "corr": 0.351,
+   "ventana": "primeros 120 meses"
+  },
+  "dVolPut": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Debt Issuance",
+   "corr": 0.128,
+   "ventana": "primeros 120 meses"
+  },
+  "fgr5yrLag": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.784,
+   "ventana": "1963-1989"
+  },
+  "grcapx": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.547,
+   "ventana": "1963-1989"
+  },
+  "grcapx3y": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.545,
+   "ventana": "1963-1989"
+  },
+  "hire": {
+   "tema": "Investment",
+   "tema_mas_cercano": "Investment",
+   "corr": 0.705,
+   "ventana": "1963-1989"
+  },
+  "iomom_cust": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.114,
+   "ventana": "primeros 120 meses"
+  },
+  "iomom_supp": {
+   "tema": "Sin tema",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.161,
+   "ventana": "primeros 120 meses"
+  },
+  "realestate": {
+   "tema": "Low Leverage",
+   "tema_mas_cercano": "Low Leverage",
+   "corr": 0.211,
+   "ventana": "1963-1989"
+  },
+  "retConglomerate": {
+   "tema": "Momentum",
+   "tema_mas_cercano": "Momentum",
+   "corr": 0.308,
+   "ventana": "1963-1989"
+  },
+  "roaq": {
+   "tema": "Profitability",
+   "tema_mas_cercano": "Profitability",
+   "corr": 0.498,
+   "ventana": "1963-1989"
+  },
+  "sfe": {
+   "tema": "Value",
+   "tema_mas_cercano": "Value",
+   "corr": 0.571,
+   "ventana": "1963-1989"
+  },
+  "sinAlgo": {
+   "tema": "Accruals",
+   "tema_mas_cercano": "Accruals",
+   "corr": 0.266,
+   "ventana": "1963-1989"
+  },
+  "skew1": {
+   "tema": "Profit Growth",
+   "tema_mas_cercano": "Profit Growth",
+   "corr": 0.533,
+   "ventana": "primeros 120 meses"
+  },
+  "std_turn": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.757,
+   "ventana": "1963-1989"
+  },
+  "tang": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.512,
+   "ventana": "1963-1989"
+  },
+  "zerotrade12M": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.843,
+   "ventana": "1963-1989"
+  },
+  "zerotrade1M": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.815,
+   "ventana": "1963-1989"
+  },
+  "zerotrade6M": {
+   "tema": "Low Risk",
+   "tema_mas_cercano": "Low Risk",
+   "corr": 0.829,
+   "ventana": "1963-1989"
+  }
+ },
+ "elegibles_por_anio": {
+  "2000": {
+   "total": 48,
+   "por_tema": {
+    "Value": 13,
+    "Low Risk": 8,
+    "Profit Growth": 4,
+    "Accruals": 4,
+    "Momentum": 4,
+    "Low Leverage": 4,
+    "Size": 3,
+    "Investment": 3,
+    "Sin tema": 2,
+    "Quality": 1,
+    "Profitability": 1,
+    "Short-Term Reversal": 1
+   },
+   "temas_con_mas_de_5": 2
+  },
+  "2005": {
+   "total": 83,
+   "por_tema": {
+    "Value": 17,
+    "Low Risk": 16,
+    "Low Leverage": 8,
+    "Investment": 7,
+    "Momentum": 7,
+    "Profit Growth": 6,
+    "Accruals": 5,
+    "Sin tema": 5,
+    "Size": 4,
+    "Profitability": 4,
+    "Quality": 2,
+    "Seasonality": 1,
+    "Short-Term Reversal": 1
+   },
+   "temas_con_mas_de_5": 6
+  },
+  "2010": {
+   "total": 164,
+   "por_tema": {
+    "Low Risk": 34,
+    "Value": 23,
+    "Investment": 18,
+    "Sin tema": 14,
+    "Profit Growth": 13,
+    "Momentum": 13,
+    "Low Leverage": 11,
+    "Accruals": 9,
+    "Size": 8,
+    "Profitability": 8,
+    "Debt Issuance": 5,
+    "Seasonality": 3,
+    "Quality": 3,
+    "Short-Term Reversal": 2
+   },
+   "temas_con_mas_de_5": 10
+  },
+  "2015": {
+   "total": 204,
+   "por_tema": {
+    "Low Risk": 36,
+    "Value": 25,
+    "Investment": 23,
+    "Sin tema": 22,
+    "Profit Growth": 18,
+    "Low Leverage": 16,
+    "Momentum": 15,
+    "Accruals": 11,
+    "Profitability": 11,
+    "Size": 10,
+    "Debt Issuance": 6,
+    "Quality": 5,
+    "Short-Term Reversal": 3,
+    "Seasonality": 3
+   },
+   "temas_con_mas_de_5": 11
+  },
+  "2020": {
+   "total": 211,
+   "por_tema": {
+    "Low Risk": 38,
+    "Value": 25,
+    "Investment": 23,
+    "Sin tema": 23,
+    "Profit Growth": 18,
+    "Low Leverage": 16,
+    "Momentum": 16,
+    "Profitability": 12,
+    "Accruals": 11,
+    "Size": 10,
+    "Debt Issuance": 6,
+    "Short-Term Reversal": 5,
+    "Quality": 5,
+    "Seasonality": 3
+   },
+   "temas_con_mas_de_5": 11
+  },
+  "2025": {
+   "total": 211,
+   "por_tema": {
+    "Low Risk": 38,
+    "Value": 25,
+    "Investment": 23,
+    "Sin tema": 23,
+    "Profit Growth": 18,
+    "Low Leverage": 16,
+    "Momentum": 16,
+    "Profitability": 12,
+    "Accruals": 11,
+    "Size": 10,
+    "Debt Issuance": 6,
+    "Short-Term Reversal": 5,
+    "Quality": 5,
+    "Seasonality": 3
+   },
+   "temas_con_mas_de_5": 11
+  }
+ },
+ "corr_asignacion_mediana": 0.5175000000000001,
+ "asignadas_con_corr_menor_0_2": 22,
+ "anios_publicacion": {
+  "count": 212.0,
+  "mean": 2003.8,
+  "std": 8.2,
+  "min": 1973.0,
+  "25%": 2001.0,
+  "50%": 2006.0,
+  "75%": 2009.0,
+  "max": 2016.0
+ }
+}

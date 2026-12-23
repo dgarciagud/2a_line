@@ -1,0 +1,802 @@
+{
+ "preregistro": "results/p37_preregistro.json",
+ "reglas": {
+  "S0": {
+   "total": {
+    "meses": 312,
+    "ret_anual": 0.025973822082078095,
+    "vol": 0.0260463237928962,
+    "sharpe": 0.9972164321001845,
+    "t_NW6": 4.976056228903566,
+    "max_dd": -0.05058370319190442
+   },
+   "2000_2012": {
+    "meses": 156,
+    "ret_anual": 0.028904091062962267,
+    "vol": 0.03178604624154716,
+    "sharpe": 0.9093326940795193,
+    "t_NW6": 3.5446963230634827,
+    "max_dd": -0.05058370319190442
+   },
+   "2013_2025": {
+    "meses": 156,
+    "ret_anual": 0.023043553101193923,
+    "vol": 0.018692398548014584,
+    "sharpe": 1.2327766841693784,
+    "t_NW6": 3.565835209818547,
+    "max_dd": -0.020249772394670296
+   }
+  },
+  "S1": {
+   "total": {
+    "meses": 312,
+    "ret_anual": 0.03043374513908486,
+    "vol": 0.03721021094422262,
+    "sharpe": 0.8178869285289582,
+    "t_NW6": 3.443635430494106,
+    "max_dd": -0.08540399177997349
+   },
+   "2000_2012": {
+    "meses": 156,
+    "ret_anual": 0.045410130552427826,
+    "vol": 0.044482416913744195,
+    "sharpe": 1.0208557381331718,
+    "t_NW6": 3.2106564447551986,
+    "max_dd": -0.0807722143319407
+   },
+   "2013_2025": {
+    "meses": 156,
+    "ret_anual": 0.015457359725741901,
+    "vol": 0.027601157405696373,
+    "sharpe": 0.5600257807504762,
+    "t_NW6": 1.60701643860027,
+    "max_dd": -0.08540399177997349
+   },
+   "dif_vs_S0": {
+    "sharpe": -0.17932950357122635,
+    "ret_anual": 0.004459923057006769,
+    "t_NW6": 0.7704833096726905,
+    "corr": 0.7192695905064281
+   }
+  },
+  "S5_PRINCIPAL": {
+   "total": {
+    "meses": 312,
+    "ret_anual": 0.028784093504153965,
+    "vol": 0.02804758075396495,
+    "sharpe": 1.0262594038555322,
+    "t_NW6": 5.1995315196209715,
+    "max_dd": -0.05445764789163188
+   },
+   "2000_2012": {
+    "meses": 156,
+    "ret_anual": 0.032019591909037456,
+    "vol": 0.03142079526846592,
+    "sharpe": 1.0190573356102317,
+    "t_NW6": 4.264571653412449,
+    "max_dd": -0.05445764789163188
+   },
+   "2013_2025": {
+    "meses": 156,
+    "ret_anual": 0.025548595099270474,
+    "vol": 0.024277282972629908,
+    "sharpe": 1.0523663264984733,
+    "t_NW6": 3.160170130554985,
+    "max_dd": -0.042133147836750595
+   },
+   "dif_vs_S0": {
+    "sharpe": 0.029042971755347646,
+    "ret_anual": 0.0028102714220758734,
+    "t_NW6": 1.366051610638875,
+    "corr": 0.913107100008219
+   }
+  },
+  "S1_M10": {
+   "total": {
+    "meses": 312,
+    "ret_anual": 0.043877730811609936,
+    "vol": 0.04733933339144511,
+    "sharpe": 0.9268768203554648,
+    "t_NW6": 4.889048246204177,
+    "max_dd": -0.07095600699129045
+   },
+   "2000_2012": {
+    "meses": 156,
+    "ret_anual": 0.0379748343737277,
+    "vol": 0.044503894812841054,
+    "sharpe": 0.8532923811147092,
+    "t_NW6": 3.024022125791984,
+    "max_dd": -0.07095600699129045
+   },
+   "2013_2025": {
+    "meses": 156,
+    "ret_anual": 0.049780627249492164,
+    "vol": 0.05010031568953637,
+    "sharpe": 0.9936190334203627,
+    "t_NW6": 3.9270004926859725,
+    "max_dd": -0.05649185224746622
+   },
+   "dif_vs_S0": {
+    "sharpe": -0.0703396117447197,
+    "ret_anual": 0.01790390872953184,
+    "t_NW6": 2.573484460754172,
+    "corr": 0.6279473101923974
+   }
+  },
+  "S5_M10": {
+   "total": {
+    "meses": 312,
+    "ret_anual": 0.02914333298249569,
+    "vol": 0.026709703608307912,
+    "sharpe": 1.091114053898779,
+    "t_NW6": 5.8175538132873035,
+    "max_dd": -0.05189436036272288
+   },
+   "2000_2012": {
+    "meses": 156,
+    "ret_anual": 0.032707547962107834,
+    "vol": 0.031487442863558576,
+    "sharpe": 1.038748942041315,
+    "t_NW6": 4.073437199621168,
+    "max_dd": -0.05189436036272288
+   },
+   "2013_2025": {
+    "meses": 156,
+    "ret_anual": 0.02557911800288355,
+    "vol": 0.02092436805167831,
+    "sharpe": 1.2224559393960712,
+    "t_NW6": 4.327426722913338,
+    "max_dd": -0.018524997286082034
+   },
+   "dif_vs_S0": {
+    "sharpe": 0.0938976217985944,
+    "ret_anual": 0.0031695109004175963,
+    "t_NW6": 1.5072825251479098,
+    "corr": 0.9164199978938474
+   }
+  }
+ },
+ "sensibilidad": {
+  "S5_sin_restriccion_publicacion": {
+   "meses": 312,
+   "ret_anual": 0.03739122624058244,
+   "vol": 0.027245846254392744,
+   "sharpe": 1.372364282300609,
+   "t_NW6": 5.593228251616255,
+   "max_dd": -0.04213314783675037
+  },
+  "S0_sin_restriccion_publicacion": {
+   "meses": 312,
+   "ret_anual": 0.030925191347784833,
+   "vol": 0.024764260702011938,
+   "sharpe": 1.2487831443832424,
+   "t_NW6": 5.089571867086473,
+   "max_dd": -0.035000045637324284
+  },
+  "S5_sin_STR": {
+   "meses": 312,
+   "ret_anual": 0.02980626271584491,
+   "vol": 0.027357863470000306,
+   "sharpe": 1.0894952651741037,
+   "t_NW6": 5.247874162151186,
+   "max_dd": -0.04965838829128988
+  },
+  "S0_sin_STR": {
+   "meses": 312,
+   "ret_anual": 0.026759426155634605,
+   "vol": 0.025236248270895698,
+   "sharpe": 1.0603567482927145,
+   "t_NW6": 5.095335818847338,
+   "max_dd": -0.04421089321342897
+  }
+ },
+ "por_tema_S5_menos_S0": {
+  "Accruals": {
+   "S0": 0.20751329833378368,
+   "S5": 0.04960431597734542,
+   "t_NW6_dif": -1.2148069028402195
+  },
+  "Investment": {
+   "S0": 0.5229159379728141,
+   "S5": 0.519162179962371,
+   "t_NW6_dif": 0.44854437139484216
+  },
+  "Low Leverage": {
+   "S0": -0.11064345941828989,
+   "S5": -0.05057555340597858,
+   "t_NW6_dif": 0.994713347626479
+  },
+  "Low Risk": {
+   "S0": 0.20508350859458482,
+   "S5": 0.39673220457306024,
+   "t_NW6_dif": 1.0155960460392601
+  },
+  "Momentum": {
+   "S0": 0.34709446005765526,
+   "S5": 0.3576721737723936,
+   "t_NW6_dif": -0.9199427265201118
+  },
+  "Profit Growth": {
+   "S0": 0.37634097148328227,
+   "S5": 0.3632573404486105,
+   "t_NW6_dif": 0.39501986514496723
+  },
+  "Profitability": {
+   "S0": 0.5669993832034497,
+   "S5": 0.656048000470107,
+   "t_NW6_dif": 2.355475454227909
+  },
+  "Quality": {
+   "S0": 0.22532566630343015,
+   "S5": 0.22532566630343015,
+   "t_NW6_dif": NaN
+  },
+  "Short-Term Reversal": {
+   "S0": 0.07412172477661662,
+   "S5": 0.07161038412933365,
+   "t_NW6_dif": -0.1648944043904251
+  },
+  "Sin tema": {
+   "S0": 0.5128284382124059,
+   "S5": 0.53829813010028,
+   "t_NW6_dif": 0.38110855153928686
+  },
+  "Size": {
+   "S0": 0.025584059388506615,
+   "S5": 0.10523104155407767,
+   "t_NW6_dif": 0.8330346095105501
+  },
+  "Value": {
+   "S0": 0.4057830912797293,
+   "S5": 0.398295032541954,
+   "t_NW6_dif": -0.5319449714218629
+  },
+  "Seasonality": {
+   "S0": 0.2399773517363289,
+   "S5": 0.2399773517363289,
+   "t_NW6_dif": NaN
+  },
+  "Debt Issuance": {
+   "S0": 0.4205236593433375,
+   "S5": 0.4359135693184623,
+   "t_NW6_dif": 0.009853279612834028
+  }
+ },
+ "PBO_entre_reglas_S16": {
+  "PBO": 0.532012432012432,
+  "n_comb": 12870,
+  "N": 5,
+  "T": 312,
+  "median_logit": 0.0,
+  "slope_oos_on_is": -0.6841217352780072,
+  "prob_oos_loss": 0.0003108003108003108
+ },
+ "DSR_mejor": {
+  "regla": "S5_M10",
+  "N": 5,
+  "dsr": 0.9999979634261683
+ },
+ "selecciones_S5": {
+  "2000": {
+   "Accruals": [
+    "Accruals",
+    "ChInvIA",
+    "GrSaleToGrInv",
+    "MeanRankRevGrowth"
+   ],
+   "Investment": [
+    "VolumeTrend",
+    "LRreversal",
+    "MRreversal"
+   ],
+   "Low Leverage": [
+    "Spinoff",
+    "Beta",
+    "BookLeverage"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "OScore",
+    "DebtIssuance",
+    "ExchSwitch",
+    "ShareVol"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "Mom12m",
+    "IndMom"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "REV6",
+    "EarningsSurprise",
+    "DivInit"
+   ],
+   "Profitability": [
+    "RoE"
+   ],
+   "Quality": [
+    "DivOmit"
+   ],
+   "Short-Term Reversal": [
+    "STreversal"
+   ],
+   "Sin tema": [
+    "Size",
+    "GrSaleToGrOverhead"
+   ],
+   "Size": [
+    "DolVol",
+    "BidAskSpread"
+   ],
+   "Value": [
+    "BM",
+    "ShareRepurchase",
+    "AOP",
+    "AnalystValue",
+    "IndIPO"
+   ]
+  },
+  "2005": {
+   "Accruals": [
+    "ChInvIA",
+    "ChInv",
+    "Accruals",
+    "GrSaleToGrInv",
+    "MeanRankRevGrowth"
+   ],
+   "Investment": [
+    "dNoa",
+    "VolumeTrend",
+    "LRreversal",
+    "GrLTNOA",
+    "MRreversal"
+   ],
+   "Low Leverage": [
+    "DownRecomm",
+    "RD",
+    "SurpriseRD",
+    "Spinoff",
+    "Beta"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "NOA",
+    "ShortInterest",
+    "OScore",
+    "ExclExp"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "Mom12m",
+    "High52",
+    "IndMom"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "REV6",
+    "EarningsSurprise",
+    "ConsRecomm",
+    "ChForecastAccrual"
+   ],
+   "Profitability": [
+    "PS",
+    "Coskewness",
+    "RoE",
+    "CredRatDG"
+   ],
+   "Quality": [
+    "Tax",
+    "DivOmit"
+   ],
+   "Seasonality": [
+    "Investment"
+   ],
+   "Short-Term Reversal": [
+    "STreversal"
+   ],
+   "Sin tema": [
+    "ChangeInRecommendation",
+    "AbnormalAccruals",
+    "Size",
+    "GrSaleToGrOverhead"
+   ],
+   "Size": [
+    "Illiquidity",
+    "DolVol",
+    "Price",
+    "BidAskSpread"
+   ],
+   "Value": [
+    "BM",
+    "ShareRepurchase",
+    "AccrualsBM",
+    "AgeIPO",
+    "AOP"
+   ]
+  },
+  "2010": {
+   "Accruals": [
+    "ChInvIA",
+    "Accruals",
+    "ChInv",
+    "GrSaleToGrInv",
+    "MomOffSeason06YrPlus"
+   ],
+   "Debt Issuance": [
+    "DelFINL",
+    "DelNetFin",
+    "ShareIss5Y",
+    "DelLTI"
+   ],
+   "Investment": [
+    "dNoa",
+    "MomOffSeason",
+    "ShareIss1Y",
+    "grcapx3y",
+    "VolumeTrend"
+   ],
+   "Low Leverage": [
+    "DownRecomm",
+    "MomSeason",
+    "RD",
+    "SurpriseRD",
+    "Spinoff"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "ShortInterest",
+    "XFIN",
+    "NOA",
+    "OScore"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "IndRetBig",
+    "FirmAgeMom",
+    "Mom6mJunk",
+    "MomRev"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "EarningsSurprise",
+    "ConsRecomm",
+    "ChForecastAccrual",
+    "MomSeasonShort"
+   ],
+   "Profitability": [
+    "IO_ShortInterest",
+    "PS",
+    "CompEquIss",
+    "OperProf",
+    "Coskewness"
+   ],
+   "Quality": [
+    "Tax",
+    "EarningsConsistency",
+    "DivOmit"
+   ],
+   "Seasonality": [
+    "MomSeason06YrPlus",
+    "CustomerMomentum",
+    "Investment"
+   ],
+   "Short-Term Reversal": [
+    "CPVolSpread",
+    "STreversal"
+   ],
+   "Sin tema": [
+    "ChangeInRecommendation",
+    "AbnormalAccruals",
+    "MS",
+    "MomSeason16YrPlus",
+    "betaVIX"
+   ],
+   "Size": [
+    "IntanSP",
+    "Illiquidity",
+    "Activism2",
+    "RIO_Disp",
+    "DolVol"
+   ],
+   "Value": [
+    "BM",
+    "sfe",
+    "AccrualsBM",
+    "ShareRepurchase",
+    "IntanCFP"
+   ]
+  },
+  "2015": {
+   "Accruals": [
+    "ChInvIA",
+    "ChInv",
+    "Accruals",
+    "MomOffSeason06YrPlus",
+    "GrSaleToGrInv"
+   ],
+   "Debt Issuance": [
+    "DelFINL",
+    "DelNetFin",
+    "ShareIss5Y",
+    "DelLTI",
+    "CitationsRD"
+   ],
+   "Investment": [
+    "dNoa",
+    "Recomm_ShortInterest",
+    "MomOffSeason",
+    "grcapx3y",
+    "ShareIss1Y"
+   ],
+   "Low Leverage": [
+    "DownRecomm",
+    "MomSeason",
+    "RD",
+    "BetaTailRisk",
+    "Spinoff"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "ShortInterest",
+    "XFIN",
+    "NOA",
+    "CompositeDebtIssuance"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "IndRetBig",
+    "retConglomerate",
+    "FirmAgeMom",
+    "ResidualMomentum"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "skew1",
+    "NumEarnIncrease",
+    "ChTax",
+    "EarningsSurprise"
+   ],
+   "Profitability": [
+    "EarningsStreak",
+    "IO_ShortInterest",
+    "PS",
+    "roaq",
+    "CompEquIss"
+   ],
+   "Quality": [
+    "Tax",
+    "OPLeverage",
+    "GP",
+    "EarningsConsistency",
+    "DivOmit"
+   ],
+   "Seasonality": [
+    "MomSeason06YrPlus",
+    "CustomerMomentum",
+    "Investment"
+   ],
+   "Short-Term Reversal": [
+    "CPVolSpread",
+    "dVolCall",
+    "STreversal"
+   ],
+   "Sin tema": [
+    "SmileSlope",
+    "DivSeason",
+    "dCPVolSpread",
+    "ChangeInRecommendation",
+    "AbnormalAccruals"
+   ],
+   "Size": [
+    "OptionVolume2",
+    "RIO_Disp",
+    "IntanSP",
+    "Illiquidity",
+    "Activism2"
+   ],
+   "Value": [
+    "BM",
+    "ShareRepurchase",
+    "AccrualsBM",
+    "sfe",
+    "IntanCFP"
+   ]
+  },
+  "2020": {
+   "Accruals": [
+    "ChInv",
+    "ChInvIA",
+    "Accruals",
+    "MomOffSeason06YrPlus",
+    "TotalAccruals"
+   ],
+   "Debt Issuance": [
+    "DelFINL",
+    "ShareIss5Y",
+    "DelNetFin",
+    "DelLTI",
+    "CitationsRD"
+   ],
+   "Investment": [
+    "dNoa",
+    "Recomm_ShortInterest",
+    "MomOffSeason",
+    "grcapx3y",
+    "ShareIss1Y"
+   ],
+   "Low Leverage": [
+    "DownRecomm",
+    "MomSeason",
+    "RD",
+    "BetaTailRisk",
+    "SurpriseRD"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "ShortInterest",
+    "XFIN",
+    "NOA",
+    "CompositeDebtIssuance"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "TrendFactor",
+    "IndRetBig",
+    "FirmAgeMom",
+    "retConglomerate"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "skew1",
+    "NumEarnIncrease",
+    "ChTax",
+    "REV6"
+   ],
+   "Profitability": [
+    "EarningsStreak",
+    "IO_ShortInterest",
+    "CompEquIss",
+    "PS",
+    "OrgCap"
+   ],
+   "Quality": [
+    "Tax",
+    "GP",
+    "OPLeverage",
+    "EarningsConsistency",
+    "DivOmit"
+   ],
+   "Seasonality": [
+    "MomSeason06YrPlus",
+    "CustomerMomentum",
+    "Investment"
+   ],
+   "Short-Term Reversal": [
+    "CPVolSpread",
+    "dVolCall",
+    "STreversal",
+    "ReturnSkew"
+   ],
+   "Sin tema": [
+    "SmileSlope",
+    "dCPVolSpread",
+    "DivSeason",
+    "ChangeInRecommendation",
+    "MomSeason16YrPlus"
+   ],
+   "Size": [
+    "OptionVolume2",
+    "RIO_Disp",
+    "IntanSP",
+    "Activism2",
+    "Illiquidity"
+   ],
+   "Value": [
+    "BM",
+    "ShareRepurchase",
+    "OptionVolume1",
+    "AccrualsBM",
+    "sfe"
+   ]
+  },
+  "2025": {
+   "Accruals": [
+    "InvGrowth",
+    "Accruals",
+    "ChInvIA",
+    "MomOffSeason06YrPlus",
+    "TotalAccruals"
+   ],
+   "Debt Issuance": [
+    "DelFINL",
+    "ShareIss5Y",
+    "DelNetFin",
+    "DelLTI",
+    "CitationsRD"
+   ],
+   "Investment": [
+    "dNoa",
+    "MomOffSeason",
+    "ShareIss1Y",
+    "grcapx3y",
+    "VolumeTrend"
+   ],
+   "Low Leverage": [
+    "DownRecomm",
+    "MomSeason",
+    "BetaTailRisk",
+    "RD",
+    "SurpriseRD"
+   ],
+   "Low Risk": [
+    "DivYieldST",
+    "XFIN",
+    "ShortInterest",
+    "NOA",
+    "OScore"
+   ],
+   "Momentum": [
+    "AnnouncementReturn",
+    "TrendFactor",
+    "IndRetBig",
+    "FirmAgeMom",
+    "ResidualMomentum"
+   ],
+   "Profit Growth": [
+    "AnalystRevision",
+    "NumEarnIncrease",
+    "ChTax",
+    "REV6",
+    "skew1"
+   ],
+   "Profitability": [
+    "EarningsStreak",
+    "IO_ShortInterest",
+    "CompEquIss",
+    "roaq",
+    "OrgCap"
+   ],
+   "Quality": [
+    "GP",
+    "Tax",
+    "OPLeverage",
+    "EarningsConsistency",
+    "DivOmit"
+   ],
+   "Seasonality": [
+    "MomSeason06YrPlus",
+    "CustomerMomentum",
+    "Investment"
+   ],
+   "Short-Term Reversal": [
+    "CPVolSpread",
+    "dVolCall",
+    "STreversal",
+    "ReturnSkew"
+   ],
+   "Sin tema": [
+    "SmileSlope",
+    "DivSeason",
+    "dCPVolSpread",
+    "ChangeInRecommendation",
+    "MomSeason16YrPlus"
+   ],
+   "Size": [
+    "RIO_Disp",
+    "IntanSP",
+    "Activism2",
+    "OptionVolume2",
+    "Illiquidity"
+   ],
+   "Value": [
+    "BM",
+    "ShareRepurchase",
+    "AccrualsBM",
+    "PayoutYield",
+    "sfe"
+   ]
+  }
+ },
+ "decision": "SELECCION_NO_AYUDA"
+}

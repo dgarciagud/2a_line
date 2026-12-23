@@ -1,0 +1,60 @@
+{
+ "vigente_desde": "2026-12-23",
+ "definicion": "p32 V0 sin cambios de reglas + capitalización corregida (p44)",
+ "sustituye_a": "p32 V0 con dato original (se conserva para reproducir p32-p43)",
+ "TODOS": {
+  "reproduce_p44_max_dif_2017_2026": 9.8879238130678e-17,
+  "filas": 86980,
+  "meses": 178.0,
+  "ret_anual": 0.008559919287958915,
+  "vol": 0.029178407105610253,
+  "sharpe": 0.2933648590540456,
+  "t_NW6": 1.4418078179976386,
+  "max_dd": -0.05218867529322946,
+  "DSR_N24": 0.19806686568801884,
+  "spanning_FF5_Mom": {
+   "alfa_anual": 0.0052346476300504504,
+   "t_alfa": 0.8508050148049244,
+   "meses": 177,
+   "betas": {
+    "Mkt-RF": -0.001,
+    "SMB": 0.018,
+    "HML": 0.04,
+    "RMW": 0.132,
+    "CMA": -0.003,
+    "Mom": 0.076
+   }
+  }
+ },
+ "LISTA_DARWINEX": {
+  "reproduce_p44_max_dif_2017_2026": 9.8879238130678e-17,
+  "filas": 65288,
+  "meses": 178.0,
+  "ret_anual": 0.006206617124206198,
+  "vol": 0.028047914733452188,
+  "sharpe": 0.2212862233499194,
+  "t_NW6": 1.0489029448315021,
+  "max_dd": -0.058054555614448056,
+  "DSR_N24": 0.13057793797248857,
+  "spanning_FF5_Mom": {
+   "alfa_anual": 0.0030624445478125333,
+   "t_alfa": 0.4438944258700761,
+   "meses": 177,
+   "betas": {
+    "Mkt-RF": -0.002,
+    "SMB": 0.006,
+    "HML": 0.023,
+    "RMW": 0.114,
+    "CMA": 0.012,
+    "Mom": 0.067
+   }
+  }
+ },
+ "sha256": {
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p33_rotacion.py": "983e79bfdef194d2bfbc6c1df5e668c5bb48f4293f2ec3c9ff4ca8ecfe91f618",
+  "src/p44_control_cap.py": "84f15ebf14cf0a0bae5895b9d7f1f111d5be5e828a5f28423e7529f16ccbd8fd",
+  "results/p44_correcciones.csv": "bc2f8555c5451688a7e7d67f509978365e6688659ee6d19c5fc0f61390f5c5d3",
+  "results/p44_series_netas.csv": "929b7710f16d254220b4739bfeddec5dccaf0f306a7e8af90a932ecf2435482b"
+ }
+}

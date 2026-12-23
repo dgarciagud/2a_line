@@ -1,0 +1,107 @@
+{
+ "id": "p38",
+ "titulo": "¿Ayuda la amplitud? Multitema de OSAP en grandes empresas (2000-2025) según cuántas señales construibles entran",
+ "fecha_preregistro": "2026-12-21",
+ "estado": "congelado antes de calcular ninguna serie de los conjuntos A o B ni la curva. Ya se conoce de p37 el multitema con las 212 (conjunto C): Sharpe bruto 1,00.",
+ "pregunta": "Si ampliamos nuestras señales de las 29 de estilo OSAP que ya construimos a todas las que se pueden construir con EDGAR y precios, ¿sube el Sharpe del multitema lo bastante como para que merezca la pena construirlas?",
+ "conjuntos": {
+  "A": "29 señales de OSAP que ya construimos (módulo fv de la réplica de Muse1): Accruals, AssetGrowth, BM, ChAssetTurnover, ChNWC, ChTax, Coskewness, EP, EarningsSurprise, GP, GrSaleToGrOverhead, High52, IdioVolAHT, Illiquidity, Investment, LRreversal, Mom12m, MomSeason, NOA, NetDebtFinance, PS, PayoutYield, PctAcc, PriceDelaySlope, ReturnSkew, RevenueSurprise, RoE, VolumeTrend, grcapx3y",
+  "B": "139 construibles: categorías de datos Accounting (89), Price (39) y Trading (11), menos 18 que piden datos que no tenemos o más historia de la disponible (lista en results/p38_hechos_previos.json). Es un máximo: no se ha comprobado una a una la cobertura de XBRL.",
+  "C": "los 212 predictores (referencia de p37)",
+  "lentas": "subconjunto con rebalanceo de 3 meses o más según OSAP (A 20, B 84, C 102): poca rotación, así que el bruto se acerca al neto"
+ },
+ "hechos_previos": {
+  "candidatas_medias_por_mes": {
+   "A": {
+    "2000": 9.0,
+    "2005": 16.0,
+    "2010": 25.0,
+    "2015": 28.0,
+    "2025": 28.666666666666668
+   },
+   "B": {
+    "2000": 35.0,
+    "2005": 56.0,
+    "2010": 113.0,
+    "2015": 132.0,
+    "2025": 137.0
+   },
+   "C": {
+    "2000": 48.0,
+    "2005": 82.83333333333333,
+    "2010": 161.0,
+    "2015": 199.5,
+    "2025": 197.08333333333334
+   }
+  },
+  "familias": {
+   "A": {
+    "Profit Growth": 5,
+    "Investment": 4,
+    "Low Risk": 4,
+    "Profitability": 3,
+    "Value": 3,
+    "Momentum": 2,
+    "Quality": 1,
+    "Accruals": 1,
+    "Sin tema": 1,
+    "Size": 1,
+    "Seasonality": 1,
+    "Low Leverage": 1,
+    "Debt Issuance": 1,
+    "Short-Term Reversal": 1
+   },
+   "B": {
+    "Low Risk": 27,
+    "Value": 18,
+    "Investment": 17,
+    "Momentum": 13,
+    "Profit Growth": 12,
+    "Accruals": 9,
+    "Low Leverage": 9,
+    "Profitability": 8,
+    "Size": 7,
+    "Sin tema": 5,
+    "Debt Issuance": 5,
+    "Quality": 4,
+    "Short-Term Reversal": 3,
+    "Seasonality": 2
+   },
+   "C": {
+    "Low Risk": 38,
+    "Value": 25,
+    "Investment": 23,
+    "Sin tema": 23,
+    "Profit Growth": 19,
+    "Low Leverage": 16,
+    "Momentum": 16,
+    "Profitability": 12,
+    "Accruals": 11,
+    "Size": 10,
+    "Debt Issuance": 6,
+    "Short-Term Reversal": 5,
+    "Quality": 5,
+    "Seasonality": 3
+   }
+  }
+ },
+ "construccion": "Igual que S0 de p37: familias = temas JKP (asignación de p37 con datos hasta 1989), igual peso dentro de cada familia y entre familias, elegibilidad desde el año siguiente a la publicación y con 60 meses de historia. Fuera de muestra 2000-01..2025-12, rentabilidades brutas. El código comprueba que C reproduce S0 de p37.",
+ "curva": "Para N en 10, 20, 29, 40, 60, 80, 100 y 120: 1.000 subconjuntos aleatorios de B (semilla 20261221); mediana y percentiles 10 y 90 del Sharpe.",
+ "medidas": [
+  "Sharpe, rentabilidad, vol., máxima caída de A, B y C, total y por subperiodo (2000-2012, 2013-2025)",
+  "diferencias emparejadas B-A, C-B y C-A con t NW(6)",
+  "lo mismo con solo las señales lentas",
+  "curva de Sharpe según N"
+ ],
+ "regla_de_decision": {
+  "AMPLITUD_AYUDA": "Sharpe(B) - Sharpe(A) >= 0,20 y t NW de la diferencia emparejada >= 2,0 -> merece la pena construir más señales (y se informará si la mejora se mantiene con las lentas)",
+  "AMPLITUD_NO_AYUDA": "cualquier otro caso"
+ },
+ "avisos": [
+  "Rentabilidades brutas: más señales con más rotación pueden ganar en bruto y perder en neto. Por eso se informa el subconjunto lento.",
+  "Las carteras de OSAP no son las nuestras. En nuestro panel cada señal es más ruidosa (proxies de XBRL), así que la ganancia real sería menor.",
+  "A no es una muestra al azar: sus 29 señales las eligió Muse1 en su día. Si A sale por encima de la mediana de la curva para N = 29, lo indicará.",
+  "Con un promedio a igual peso, el Sharpe crece con N solo mientras las señales nuevas no estén muy correlacionadas con las anteriores. En OSAP hay muchas variantes casi iguales, así que se espera que la curva se aplane pronto.",
+  "Construir unas 110 señales más es trabajo de días y no tendría holdout limpio en nuestro panel."
+ ]
+}

@@ -1,0 +1,11 @@
+  año 2017 entrenamiento 27038 filas
+  año 2018 entrenamiento 32939 filas
+  año 2019 entrenamiento 38934 filas
+  año 2020 entrenamiento 44921 filas
+  año 2021 entrenamiento 50931 filas
+  año 2022 entrenamiento 56938 filas
+  año 2023 entrenamiento 62592 filas
+  año 2024 entrenamiento 68255 filas
+  año 2025 entrenamiento 73973 filas
+  año 2026 entrenamiento 79791 filas
+ESCALON M0 | DECISION SE_MANTIENE_P32

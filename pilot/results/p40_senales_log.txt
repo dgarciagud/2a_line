@@ -1,0 +1,17 @@
+tramo1_WIKI 2012-12-31
+tramo1_WIKI 2013-12-31
+tramo1_WIKI 2014-12-31
+tramo1_WIKI 2015-12-31
+tramo1_WIKI 2016-12-30
+tramo1_WIKI 2017-12-29
+tramo1_WIKI filas 34906
+tramo2_AlgoSeek 2018-12-31
+tramo2_AlgoSeek 2019-12-31
+tramo2_AlgoSeek 2020-12-31
+tramo2_AlgoSeek filas 23697
+tramo3_Yahoo 2021-12-31
+tramo3_Yahoo 2022-12-30
+tramo3_Yahoo 2023-12-29
+tramo3_Yahoo 2024-12-31
+tramo3_Yahoo 2025-12-31
+tramo3_Yahoo filas 28377

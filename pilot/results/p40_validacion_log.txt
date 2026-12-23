@@ -1,0 +1,16 @@
+tramo 2: sec_id con historia WIKI unida 526 de 629
+aceptadas 21 ['Beta', 'Price', 'LRreversal', 'MRreversal', 'AnnouncementReturn', 'VolMkt', 'VolSD', 'std_turn', 'PriceDelayRsq', 'CoskewACX', 'betaVIX', 'IndRetBig', 'MomOffSeason', 'MomOffSeason06YrPlus', 'MomSeason06YrPlus', 'MomSeasonShort', 'ResidualMomentum', 'IntMom', 'BetaTailRisk', 'ReturnSkew3F', 'TrendFactor']
+fuera {
+ "ShareVol": "degenerada: clase minoritaria 1.1%",
+ "MomVol": "duplicada de ret_6_1 (|rho| 0.88)",
+ "PriceDelayTstat": "duplicada de PriceDelaySlope (|rho| 1.00)",
+ "IdioVol3F": "duplicada de rvol_21d (|rho| 0.83)",
+ "MomRev": "duplicada de ret_6_1 (|rho| 0.94)",
+ "RealizedVol": "duplicada de rvol_21d (|rho| 0.88)",
+ "Mom12mOffSeason": "duplicada de ret_12_1 (|rho| 0.84)",
+ "MaxRet": "duplicada de rmax5_21d (|rho| 0.89)",
+ "BetaFP": "duplicada de beta_252d (|rho| 0.87)",
+ "VolumeTrend": "construcción dudosa: corr con OSAP 0.14",
+ "IndMom": "construcción dudosa: corr con OSAP 0.29",
+ "PriceDelaySlope": "construcción dudosa: corr con OSAP 0.07"
+}

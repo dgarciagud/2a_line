@@ -1,0 +1,345 @@
+seg,ticker,date,factor,motivo
+tramo1_WIKI,BRKB,2012-01-31,,ninguno plausible
+tramo1_WIKI,CNP,2012-01-31,0.001,referencia
+tramo1_WIKI,EMN,2012-01-31,0.4892,referencia
+tramo1_WIKI,ETFC,2012-01-31,0.001,referencia
+tramo1_WIKI,QCOM,2012-01-31,0.001,referencia
+tramo1_WIKI,SPG,2012-01-31,0.0009999,referencia
+tramo1_WIKI,BRKB,2012-02-29,,ninguno plausible
+tramo1_WIKI,CNP,2012-02-29,0.001,referencia
+tramo1_WIKI,EL,2012-02-29,0.4976,referencia
+tramo1_WIKI,BRKB,2012-03-30,,ninguno plausible
+tramo1_WIKI,EL,2012-03-30,0.4976,referencia
+tramo1_WIKI,TJX,2012-03-30,0.4905,referencia
+tramo1_WIKI,BRKB,2012-04-30,,ninguno plausible
+tramo1_WIKI,EL,2012-04-30,0.4976,referencia
+tramo1_WIKI,TJX,2012-04-30,0.4905,referencia
+tramo1_WIKI,BRKB,2012-05-31,,ninguno plausible
+tramo1_WIKI,CNP,2012-05-31,0.001,referencia
+tramo1_WIKI,BRKB,2012-06-29,,ninguno plausible
+tramo1_WIKI,CNP,2012-06-29,0.001,referencia
+tramo1_WIKI,BRKB,2012-07-31,,ninguno plausible
+tramo1_WIKI,CNP,2012-07-31,0.001,referencia
+tramo1_WIKI,OMC,2012-07-31,0.5,referencia
+tramo1_WIKI,AMD,2012-08-31,9.992e-07,referencia
+tramo1_WIKI,BRKB,2012-08-31,,ninguno plausible
+tramo1_WIKI,CME,2012-08-31,0.2001,referencia
+tramo1_WIKI,DUK,2012-08-31,3,referencia
+tramo1_WIKI,MTB,2012-08-31,0.5,referencia
+tramo1_WIKI,OMC,2012-08-31,0.5,referencia
+tramo1_WIKI,PPL,2012-08-31,0.5,referencia
+tramo1_WIKI,AMD,2012-09-28,9.992e-07,referencia
+tramo1_WIKI,BFB,2012-09-28,0.6667,referencia
+tramo1_WIKI,BRKB,2012-09-28,,ninguno plausible
+tramo1_WIKI,CME,2012-09-28,0.2001,referencia
+tramo1_WIKI,DUK,2012-09-28,3,referencia
+tramo1_WIKI,MTB,2012-09-28,0.5,referencia
+tramo1_WIKI,OMC,2012-09-28,0.5,referencia
+tramo1_WIKI,ORCL,2012-09-28,1.002e-06,referencia
+tramo1_WIKI,PPL,2012-09-28,0.5,referencia
+tramo1_WIKI,AMD,2012-10-31,9.992e-07,referencia
+tramo1_WIKI,BFB,2012-10-31,0.6667,referencia
+tramo1_WIKI,BRKB,2012-10-31,,ninguno plausible
+tramo1_WIKI,CME,2012-10-31,0.2001,referencia
+tramo1_WIKI,COP,2012-10-31,970.6,referencia
+tramo1_WIKI,DUK,2012-10-31,3,referencia
+tramo1_WIKI,MTB,2012-10-31,0.5,referencia
+tramo1_WIKI,ORCL,2012-10-31,1.002e-06,referencia
+tramo1_WIKI,PPL,2012-10-31,0.5,referencia
+tramo1_WIKI,BFB,2012-11-30,0.6667,referencia
+tramo1_WIKI,BRKB,2012-11-30,,ninguno plausible
+tramo1_WIKI,COP,2012-11-30,970.6,referencia
+tramo1_WIKI,ORCL,2012-11-30,1.002e-06,referencia
+tramo1_WIKI,PNR,2012-11-30,2.114,cambio sin firma de error
+tramo1_WIKI,BRKB,2012-12-31,,ninguno plausible
+tramo1_WIKI,COP,2012-12-31,970.6,referencia
+tramo1_WIKI,PNR,2012-12-31,2.114,cambio sin firma de error
+tramo1_WIKI,BRKB,2013-01-31,,ninguno plausible
+tramo1_WIKI,COP,2013-01-31,970.6,referencia
+tramo1_WIKI,NKE,2013-01-31,0.4968,referencia
+tramo1_WIKI,PNR,2013-01-31,2.114,cambio sin firma de error
+tramo1_WIKI,BRKB,2013-02-28,,ninguno plausible
+tramo1_WIKI,CFN,2013-02-28,0.5,referencia
+tramo1_WIKI,CLX,2013-02-28,9.992e-07,referencia
+tramo1_WIKI,NKE,2013-02-28,0.4968,referencia
+tramo1_WIKI,PNR,2013-02-28,1.618,cambio confirmado
+tramo1_WIKI,BRKB,2013-03-28,,ninguno plausible
+tramo1_WIKI,CFN,2013-03-28,0.5,referencia
+tramo1_WIKI,CLX,2013-03-28,9.992e-07,referencia
+tramo1_WIKI,NKE,2013-03-28,0.4968,referencia
+tramo1_WIKI,PNR,2013-03-28,1.618,cambio confirmado
+tramo1_WIKI,BRKB,2013-04-30,,ninguno plausible
+tramo1_WIKI,CFN,2013-04-30,0.5,referencia
+tramo1_WIKI,CLX,2013-04-30,9.992e-07,referencia
+tramo1_WIKI,BRKB,2013-05-31,,ninguno plausible
+tramo1_WIKI,BSX,2013-05-31,0.4653,referencia
+tramo1_WIKI,COP,2013-05-31,994.7,referencia
+tramo1_WIKI,BRKB,2013-06-28,,ninguno plausible
+tramo1_WIKI,BSX,2013-06-28,0.4653,referencia
+tramo1_WIKI,COP,2013-06-28,994.7,referencia
+tramo1_WIKI,BEN,2013-07-31,0.3342,referencia
+tramo1_WIKI,BRKB,2013-07-31,,ninguno plausible
+tramo1_WIKI,BSX,2013-07-31,0.4653,referencia
+tramo1_WIKI,COP,2013-07-31,994.7,referencia
+tramo1_WIKI,BEN,2013-08-30,0.3342,referencia
+tramo1_WIKI,BRKB,2013-08-30,,ninguno plausible
+tramo1_WIKI,COP,2013-08-30,994.7,referencia
+tramo1_WIKI,BEN,2013-09-30,0.3342,referencia
+tramo1_WIKI,BRKB,2013-09-30,,ninguno plausible
+tramo1_WIKI,COP,2013-09-30,994.7,referencia
+tramo1_WIKI,BEN,2013-10-31,0.3342,referencia
+tramo1_WIKI,BRKB,2013-10-31,,ninguno plausible
+tramo1_WIKI,COP,2013-10-31,994.7,referencia
+tramo1_WIKI,BRKB,2013-11-29,,ninguno plausible
+tramo1_WIKI,COP,2013-11-29,996,referencia
+tramo1_WIKI,BRKB,2013-12-31,,ninguno plausible
+tramo1_WIKI,COP,2013-12-31,996,referencia
+tramo1_WIKI,BRKB,2014-01-31,,ninguno plausible
+tramo1_WIKI,COP,2014-01-31,996,referencia
+tramo1_WIKI,BRKB,2014-02-28,,ninguno plausible
+tramo1_WIKI,MA,2014-02-28,0.09917,referencia
+tramo1_WIKI,BRKB,2014-03-31,,ninguno plausible
+tramo1_WIKI,MA,2014-03-31,0.09917,referencia
+tramo1_WIKI,BRKB,2014-04-30,,ninguno plausible
+tramo1_WIKI,MA,2014-04-30,0.09917,referencia
+tramo1_WIKI,BRKB,2014-05-30,,ninguno plausible
+tramo1_WIKI,COP,2014-05-30,994.1,referencia
+tramo1_WIKI,UAA,2014-05-30,0.5,referencia
+tramo1_WIKI,BRKB,2014-06-30,,ninguno plausible
+tramo1_WIKI,COP,2014-06-30,994.1,referencia
+tramo1_WIKI,UAA,2014-06-30,0.5,referencia
+tramo1_WIKI,BRKB,2014-07-31,,ninguno plausible
+tramo1_WIKI,COP,2014-07-31,994.1,referencia
+tramo1_WIKI,UAA,2014-07-31,0.5,referencia
+tramo1_WIKI,BRKB,2014-08-29,,ninguno plausible
+tramo1_WIKI,COP,2014-08-29,995.2,referencia
+tramo1_WIKI,LM,2014-08-29,0.001009,referencia
+tramo1_WIKI,BRKB,2014-09-30,,ninguno plausible
+tramo1_WIKI,COP,2014-09-30,995.2,referencia
+tramo1_WIKI,LM,2014-09-30,0.001009,referencia
+tramo1_WIKI,VTR,2014-09-30,0.5,referencia
+tramo1_WIKI,BRKB,2014-10-31,,ninguno plausible
+tramo1_WIKI,COP,2014-10-31,995.2,referencia
+tramo1_WIKI,LM,2014-10-31,0.001009,referencia
+tramo1_WIKI,BRKB,2014-11-28,,ninguno plausible
+tramo1_WIKI,COP,2014-11-28,995.5,referencia
+tramo1_WIKI,LM,2014-11-28,0.001024,referencia
+tramo1_WIKI,BRKB,2014-12-31,,ninguno plausible
+tramo1_WIKI,COP,2014-12-31,995.5,referencia
+tramo1_WIKI,LM,2014-12-31,0.001024,referencia
+tramo1_WIKI,BRKB,2015-01-30,,ninguno plausible
+tramo1_WIKI,COP,2015-01-30,995.5,referencia
+tramo1_WIKI,LM,2015-01-30,0.001024,referencia
+tramo1_WIKI,BRKB,2015-02-27,,ninguno plausible
+tramo1_WIKI,LM,2015-02-27,0.001037,referencia
+tramo1_WIKI,BRKB,2015-03-31,,ninguno plausible
+tramo1_WIKI,LM,2015-03-31,0.001037,referencia
+tramo1_WIKI,BRKB,2015-04-30,,ninguno plausible
+tramo1_WIKI,LM,2015-04-30,0.001037,referencia
+tramo1_WIKI,BRKB,2015-05-29,,ninguno plausible
+tramo1_WIKI,COP,2015-05-29,993.7,referencia
+tramo1_WIKI,STX,2015-05-29,1.002e-06,referencia
+tramo1_WIKI,BRKB,2015-06-30,,ninguno plausible
+tramo1_WIKI,COP,2015-06-30,993.7,referencia
+tramo1_WIKI,STX,2015-06-30,1.002e-06,referencia
+tramo1_WIKI,BRKB,2015-07-31,,ninguno plausible
+tramo1_WIKI,COP,2015-07-31,993.7,referencia
+tramo1_WIKI,NFLX,2015-07-31,0.1434,referencia
+tramo1_WIKI,STX,2015-07-31,1.002e-06,referencia
+tramo1_WIKI,BRKB,2015-08-31,,ninguno plausible
+tramo1_WIKI,COP,2015-08-31,994,referencia
+tramo1_WIKI,NFLX,2015-08-31,0.1434,referencia
+tramo1_WIKI,WEC,2015-08-31,1.394,referencia
+tramo1_WIKI,XLNX,2015-08-31,0.0009975,referencia
+tramo1_WIKI,BRKB,2015-09-30,,ninguno plausible
+tramo1_WIKI,COP,2015-09-30,994,referencia
+tramo1_WIKI,NFLX,2015-09-30,0.1434,referencia
+tramo1_WIKI,WEC,2015-09-30,1.394,referencia
+tramo1_WIKI,XLNX,2015-09-30,0.0009975,referencia
+tramo1_WIKI,BRKB,2015-10-30,,ninguno plausible
+tramo1_WIKI,COP,2015-10-30,994,referencia
+tramo1_WIKI,WEC,2015-10-30,1.394,referencia
+tramo1_WIKI,BRKB,2015-11-30,,ninguno plausible
+tramo1_WIKI,COP,2015-11-30,994.6,referencia
+tramo1_WIKI,BRKB,2015-12-31,,ninguno plausible
+tramo1_WIKI,COP,2015-12-31,994.6,referencia
+tramo1_WIKI,BRKB,2016-01-29,,ninguno plausible
+tramo1_WIKI,COP,2016-01-29,994.6,referencia
+tramo1_WIKI,NKE,2016-01-29,0.4996,referencia
+tramo1_WIKI,BRKB,2016-02-29,,ninguno plausible
+tramo1_WIKI,GMCR,2016-02-29,0.5,referencia
+tramo1_WIKI,NKE,2016-02-29,0.4996,referencia
+tramo1_WIKI,BRKB,2016-03-31,,ninguno plausible
+tramo1_WIKI,HRL,2016-03-31,0.5,referencia
+tramo1_WIKI,NKE,2016-03-31,0.4996,referencia
+tramo1_WIKI,BRKB,2016-04-29,,ninguno plausible
+tramo1_WIKI,GRMN,2016-04-29,0.0009092,referencia
+tramo1_WIKI,HRL,2016-04-29,0.5,referencia
+tramo1_WIKI,BRKB,2016-05-31,,ninguno plausible
+tramo1_WIKI,COP,2016-05-31,995,referencia
+tramo1_WIKI,GRMN,2016-05-31,0.0009092,referencia
+tramo1_WIKI,HRL,2016-05-31,0.5,referencia
+tramo1_WIKI,UAA,2016-05-31,0.5,referencia
+tramo1_WIKI,BRKB,2016-06-30,,ninguno plausible
+tramo1_WIKI,COP,2016-06-30,995,referencia
+tramo1_WIKI,GRMN,2016-06-30,0.0009092,referencia
+tramo1_WIKI,UAA,2016-06-30,0.5,referencia
+tramo1_WIKI,BRKB,2016-07-29,,ninguno plausible
+tramo1_WIKI,COP,2016-07-29,995,referencia
+tramo1_WIKI,GRMN,2016-07-29,0.0009077,referencia
+tramo1_WIKI,UAA,2016-07-29,0.5,referencia
+tramo1_WIKI,BRKB,2016-08-31,,ninguno plausible
+tramo1_WIKI,COP,2016-08-31,995,referencia
+tramo1_WIKI,GRMN,2016-08-31,0.0009077,referencia
+tramo1_WIKI,NWL,2016-08-31,1.345,cambio sin firma de error
+tramo1_WIKI,UAA,2016-08-31,0.5,referencia
+tramo1_WIKI,BFB,2016-09-30,0.5,referencia
+tramo1_WIKI,BRKB,2016-09-30,,ninguno plausible
+tramo1_WIKI,CHTR,2016-09-30,1.902,cambio sin firma de error
+tramo1_WIKI,COP,2016-09-30,995,referencia
+tramo1_WIKI,GRMN,2016-09-30,0.0009077,referencia
+tramo1_WIKI,NWL,2016-09-30,1.345,cambio sin firma de error
+tramo1_WIKI,UAA,2016-09-30,0.5,referencia
+tramo1_WIKI,BFB,2016-10-31,0.5,referencia
+tramo1_WIKI,BRKB,2016-10-31,,ninguno plausible
+tramo1_WIKI,CHTR,2016-10-31,1.902,cambio sin firma de error
+tramo1_WIKI,COP,2016-10-31,995,referencia
+tramo1_WIKI,GRMN,2016-10-31,0.0009514,referencia
+tramo1_WIKI,NWL,2016-10-31,1.345,cambio sin firma de error
+tramo1_WIKI,UAA,2016-10-31,0.5,referencia
+tramo1_WIKI,YUM,2016-10-31,1.106e-06,referencia
+tramo1_WIKI,BFB,2016-11-30,0.5,referencia
+tramo1_WIKI,COP,2016-11-30,995.1,referencia
+tramo1_WIKI,GRMN,2016-11-30,0.0009514,referencia
+tramo1_WIKI,HBAN,2016-11-30,1.285,referencia
+tramo1_WIKI,UAA,2016-11-30,0.5,referencia
+tramo1_WIKI,YUM,2016-11-30,1.106e-06,referencia
+tramo1_WIKI,COP,2016-12-30,995.1,referencia
+tramo1_WIKI,GRMN,2016-12-30,0.0009514,referencia
+tramo1_WIKI,HBAN,2016-12-30,1.285,referencia
+tramo1_WIKI,UAA,2016-12-30,0.5,referencia
+tramo1_WIKI,YUM,2016-12-30,1.106e-06,referencia
+tramo1_WIKI,COP,2017-01-31,995.1,referencia
+tramo1_WIKI,GRMN,2017-01-31,0.0009514,referencia
+tramo1_WIKI,HBAN,2017-01-31,1.285,referencia
+tramo1_WIKI,UAA,2017-01-31,0.5,referencia
+tramo1_WIKI,YUM,2017-01-31,1.106e-06,referencia
+tramo1_WIKI,UAA,2017-02-28,0.5,referencia
+tramo1_WIKI,UAA,2017-03-31,0.5,referencia
+tramo1_WIKI,UAA,2017-04-28,0.5,referencia
+tramo1_WIKI,COP,2017-05-31,995,referencia
+tramo1_WIKI,UA,2017-05-31,,sin acuerdo
+tramo1_WIKI,COP,2017-06-30,995,referencia
+tramo1_WIKI,UA,2017-06-30,,sin acuerdo
+tramo1_WIKI,COP,2017-07-31,995,referencia
+tramo1_WIKI,UA,2017-07-31,,sin acuerdo
+tramo1_WIKI,COP,2017-08-31,981.4,referencia
+tramo1_WIKI,UA,2017-08-31,,sin acuerdo
+tramo1_WIKI,COP,2017-09-29,981.4,referencia
+tramo1_WIKI,COP,2017-10-31,981.4,referencia
+tramo1_WIKI,COP,2017-11-30,971.4,referencia
+tramo1_WIKI,COP,2017-12-29,971.4,referencia
+tramo1_WIKI,HPQ,2017-12-29,9.986,referencia
+tramo2_AlgoSeek,37863,2018-01-31,9.986,referencia
+tramo2_AlgoSeek,63599,2018-01-31,971.4,referencia
+tramo2_AlgoSeek,37863,2018-02-28,9.986,referencia
+tramo2_AlgoSeek,63599,2018-05-31,991.8,referencia
+tramo2_AlgoSeek,63599,2018-06-29,991.8,referencia
+tramo2_AlgoSeek,63599,2018-07-31,991.8,referencia
+tramo2_AlgoSeek,63599,2018-08-31,988.1,referencia
+tramo2_AlgoSeek,76406,2018-08-31,0.0009531,referencia
+tramo2_AlgoSeek,63599,2018-09-28,988.1,referencia
+tramo2_AlgoSeek,76406,2018-09-28,0.0009531,referencia
+tramo2_AlgoSeek,63599,2018-10-31,982.6,referencia
+tramo2_AlgoSeek,76406,2018-10-31,0.0009531,referencia
+tramo2_AlgoSeek,43127,2018-11-30,0.5,referencia
+tramo2_AlgoSeek,63599,2018-11-30,982.6,referencia
+tramo2_AlgoSeek,76406,2018-11-30,0.0009532,referencia
+tramo2_AlgoSeek,43127,2018-12-31,0.5,referencia
+tramo2_AlgoSeek,43480,2018-12-31,0.495,referencia
+tramo2_AlgoSeek,63599,2018-12-31,982.6,referencia
+tramo2_AlgoSeek,76406,2018-12-31,0.0009532,referencia
+tramo2_AlgoSeek,43127,2019-01-31,0.5,referencia
+tramo2_AlgoSeek,43480,2019-01-31,0.495,referencia
+tramo2_AlgoSeek,63599,2019-01-31,982.6,referencia
+tramo2_AlgoSeek,76406,2019-01-31,0.0009532,referencia
+tramo2_AlgoSeek,43480,2019-02-28,0.495,referencia
+tramo2_AlgoSeek,43480,2019-03-29,0.495,referencia
+tramo2_AlgoSeek,300669,2019-05-31,0.5,referencia
+tramo2_AlgoSeek,63599,2019-05-31,991.8,referencia
+tramo2_AlgoSeek,300669,2019-06-28,0.5,referencia
+tramo2_AlgoSeek,63599,2019-06-28,991.8,referencia
+tramo2_AlgoSeek,300669,2019-07-31,0.5,referencia
+tramo2_AlgoSeek,63599,2019-07-31,991.8,referencia
+tramo2_AlgoSeek,4547337,2019-08-30,0.5,referencia
+tramo2_AlgoSeek,63599,2019-08-30,980.1,referencia
+tramo2_AlgoSeek,4547337,2019-09-30,0.5,referencia
+tramo2_AlgoSeek,63599,2019-09-30,980.1,referencia
+tramo2_AlgoSeek,4547337,2019-10-31,0.5,referencia
+tramo2_AlgoSeek,63599,2019-10-31,980.1,referencia
+tramo2_AlgoSeek,63599,2019-11-29,975.7,referencia
+tramo2_AlgoSeek,63599,2019-12-31,975.7,referencia
+tramo2_AlgoSeek,63599,2020-01-31,975.7,referencia
+tramo2_AlgoSeek,36157,2020-02-28,9.984e-07,referencia
+tramo2_AlgoSeek,33915,2020-03-31,0.5,referencia
+tramo2_AlgoSeek,36157,2020-03-31,9.984e-07,referencia
+tramo2_AlgoSeek,33915,2020-04-30,0.5,referencia
+tramo2_AlgoSeek,36157,2020-04-30,9.984e-07,referencia
+tramo2_AlgoSeek,63599,2020-05-29,988.8,referencia
+tramo2_AlgoSeek,63599,2020-06-30,988.8,referencia
+tramo2_AlgoSeek,63599,2020-07-31,988.8,referencia
+tramo2_AlgoSeek,39549,2021-01-29,0.5,referencia
+tramo2_AlgoSeek,401113,2021-01-29,0.0008311,referencia
+tramo2_AlgoSeek,33091,2021-02-26,0.5,referencia
+tramo2_AlgoSeek,39549,2021-02-26,0.5,referencia
+tramo2_AlgoSeek,401113,2021-02-26,0.0008311,referencia
+tramo2_AlgoSeek,123898,2021-03-31,0.5,referencia
+tramo2_AlgoSeek,33091,2021-03-31,0.5,referencia
+tramo2_AlgoSeek,401113,2021-03-31,0.0008311,referencia
+tramo2_AlgoSeek,123898,2021-04-30,0.5,referencia
+tramo2_AlgoSeek,33091,2021-04-30,0.5,referencia
+tramo2_AlgoSeek,42457,2021-04-30,0.3335,referencia
+tramo2_AlgoSeek,123898,2021-05-28,0.5,referencia
+tramo2_AlgoSeek,42457,2021-05-28,0.3335,referencia
+tramo2_AlgoSeek,63599,2021-05-28,1038,referencia
+tramo2_AlgoSeek,42457,2021-06-30,0.3335,referencia
+tramo2_AlgoSeek,63599,2021-06-30,1038,referencia
+tramo2_AlgoSeek,63599,2021-07-30,1038,referencia
+tramo2_AlgoSeek,38046,2021-08-31,1.378,cambio confirmado
+tramo2_AlgoSeek,38046,2021-09-30,1.378,cambio confirmado
+tramo2_AlgoSeek,38046,2021-10-29,1.378,cambio confirmado
+tramo3_Yahoo,ADI,2021-12-31,1.322,cambio confirmado
+tramo3_Yahoo,ADI,2022-01-31,1.322,cambio confirmado
+tramo3_Yahoo,EXC,2022-02-28,0.7133,referencia
+tramo3_Yahoo,EXC,2022-03-31,0.7133,referencia
+tramo3_Yahoo,EXC,2022-04-29,0.7133,referencia
+tramo3_Yahoo,GOOG,2022-07-29,0.05,referencia
+tramo3_Yahoo,GOOGL,2022-07-29,0.05,referencia
+tramo3_Yahoo,GOOG,2022-08-31,0.05,referencia
+tramo3_Yahoo,GOOGL,2022-08-31,0.05,referencia
+tramo3_Yahoo,GOOG,2022-09-30,0.05,referencia
+tramo3_Yahoo,GOOGL,2022-09-30,0.05,referencia
+tramo3_Yahoo,PKG,2023-05-31,0.0009896,referencia
+tramo3_Yahoo,PKG,2023-06-30,0.0009896,referencia
+tramo3_Yahoo,PKG,2023-07-31,0.0009896,referencia
+tramo3_Yahoo,NTAP,2024-03-28,9.982,referencia
+tramo3_Yahoo,NTAP,2024-04-30,9.982,referencia
+tramo3_Yahoo,NTAP,2024-05-31,9.982,referencia
+tramo3_Yahoo,PKG,2024-05-31,0.0009911,referencia
+tramo3_Yahoo,PKG,2024-06-28,0.0009911,referencia
+tramo3_Yahoo,PKG,2024-07-31,0.0009911,referencia
+tramo3_Yahoo,TRMB,2025-01-31,0.3333,referencia
+tramo3_Yahoo,SMCI,2025-02-28,0.3333,referencia
+tramo3_Yahoo,TRMB,2025-02-28,0.3333,referencia
+tramo3_Yahoo,SMCI,2025-03-31,0.3333,referencia
+tramo3_Yahoo,TRMB,2025-03-31,0.3333,referencia
+tramo3_Yahoo,SMCI,2025-04-30,0.3333,referencia
+tramo3_Yahoo,COF,2025-08-29,1.438,cambio confirmado
+tramo3_Yahoo,COF,2025-09-30,1.438,cambio confirmado
+tramo3_Yahoo,COF,2025-10-31,1.438,cambio confirmado
+tramo3_Yahoo,AMD,2026-02-27,0.5,referencia
+tramo3_Yahoo,PKG,2026-02-27,0.001001,referencia
+tramo3_Yahoo,AMD,2026-03-31,0.5,referencia
+tramo3_Yahoo,PKG,2026-03-31,0.001001,referencia
+tramo3_Yahoo,AMD,2026-04-30,0.5,referencia
+tramo3_Yahoo,PKG,2026-04-30,0.001001,referencia

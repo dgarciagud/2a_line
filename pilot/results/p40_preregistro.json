@@ -1,0 +1,48 @@
+{
+ "id": "p40",
+ "titulo": "Multitema ampliado con señales de precio y negociación de OSAP construidas con nuestros datos",
+ "fecha_preregistro": "2026-12-22",
+ "estado": "congelado antes de calcular la rentabilidad de cualquier multitema ampliado. Antes se conocían: p32-p39 (incluido el holdout 2022-2026 de p32 en p36) y p38 (en OSAP, grandes empresas 2000-2025, más amplitud mejoró el Sharpe bruto +0,39). Para preparar la prueba se calcularon, sin medias ni Sharpe: la cobertura de las señales, sus correlaciones transversales y la correlación temporal de su largo-corto con el de OSAP (results/p40_validacion.json), y la cobertura y correlación del compuesto de cada variante con el de p32 (results/p40_hechos_previos.json).",
+ "pregunta": "¿Mejora la cartera multitema de p32 si se amplía con las señales de precio y negociación de OSAP que podemos construir?",
+ "senales": {
+  "construccion": "src/p40_osap_precio.py (etapa senales): definiciones de SignalDoc de OSAP con WIKI completo para la historia larga, volumen de los tramos, FF3 de Kenneth French, VIX de Yahoo (en lugar del VXO, que dejó de publicarse en 2021) y fechas de 8-K con el apartado 2.02 de EDGAR para AnnouncementReturn. Cada señal en la fecha T con datos hasta T.",
+  "punto_de_partida": "50 predictores de OSAP con Cat.Data Price o Trading",
+  "excluidas_antes_de_construir": "14 (8 ya excluidas en p38 y 6 más: BidAskSpread, zerotrade x3, BetaLiquidityPS, FirmAgeMom; motivos en p40_validacion.json)",
+  "ya_en_p32": "11 con la misma definición o casi (Mom12m, Mom6m, High52, IdioVolAHT, Coskewness, ReturnSkew, Illiquidity, STreversal, MomSeason, Size, DolVol)",
+  "construidas": 33,
+  "reglas_de_validacion": "fijadas en el código antes de calcularlas: degenerada si es discreta y su clase minoritaria tiene < 5 %; duplicada si |Spearman| transversal medio >= 0,80 con una característica de p32 o con una señal nueva anterior (orden por año de publicación); construcción dudosa si la correlación de su largo-corto con el de OSAP (LiqScreen ME > p20 NYSE) es < 0,30",
+  "resultado_validacion": {
+   "aceptadas": 21,
+   "fuera": "12: ShareVol (degenerada); MomVol, PriceDelayTstat, IdioVol3F, MomRev, RealizedVol, Mom12mOffSeason, MaxRet, BetaFP (duplicadas); VolumeTrend, IndMom, PriceDelaySlope (construcción dudosa)",
+   "calibracion": "nuestras características de p32 frente a sus equivalentes de OSAP: correlaciones de 0,24 a 0,73 (mediana ~0,54); las aceptadas, de 0,34 a 0,82"
+  },
+  "aceptadas": ["Beta", "Price", "LRreversal", "MRreversal", "AnnouncementReturn", "VolMkt", "VolSD", "std_turn", "PriceDelayRsq", "CoskewACX", "betaVIX", "IndRetBig", "MomOffSeason", "MomOffSeason06YrPlus", "MomSeason06YrPlus", "MomSeasonShort", "ResidualMomentum", "IntMom", "BetaTailRisk", "ReturnSkew3F", "TrendFactor"],
+  "familia": "la de p37 (tema JKP con mayor correlación de los largo-cortos de OSAP en 1963-1989; «Sin tema» si < 0,20). Las 42 características de p32 conservan su tema.",
+  "signo": "el de SignalDoc de OSAP",
+  "publicacion": "cada señal entra desde enero del año siguiente al de su publicación (IntMom 2013, BetaTailRisk 2015, ReturnSkew3F 2016, TrendFactor 2017; el resto, siempre)"
+ },
+ "variantes": {
+  "P32": "referencia: p32.puntua tal cual (13 temas, 42 características)",
+  "AMPLIO (principal)": "P32 + 21 aceptadas; 14 familias (13 temas + «Sin tema», solo betaVIX); misma normalización de p32 (recorte 1/99, rango gaussiano, sin media del sector, signo); tema = media si hay al menos la mitad de sus señales elegibles; compuesto = media de temas si hay >= 7",
+  "AMPLIO_LENTO (descriptiva)": "AMPLIO sin las señales nuevas con autocorrelación mensual de rangos < 0,5 (betaVIX, MomSeasonShort, IndRetBig, ReturnSkew3F, MomSeason06YrPlus, TrendFactor): 13 temas, 57 señales",
+  "SOLO_NUEVAS (descriptiva)": "solo las 21 aceptadas en sus 10 familias; compuesto si hay al menos 5 familias"
+ },
+ "cartera": "motor p32 V0 (p33.simula: 100 nombres por lado, nkeep 150, neutral a sector FF12 y beta, bruto 1, tope 1 %, banda 0,125 %, 0,02 $/acción + 6 pb), por tramo como p32 y p36; tenencias 2012-02..2026-11 (178 meses); brazos TODOS y LISTA_DARWINEX (re-puntuado dentro de la lista). Escalera L0 (terciles por señal), L1 (100/100 a igual peso), L2 (motor bruto), L3 (motor neto).",
+ "decision": {
+  "metrica": "L3 neto, brazo TODOS, 2012-02..2026-11",
+  "AMPLIO_AYUDA": "Sharpe(AMPLIO) - Sharpe(P32) >= 0,10 y t NW(6) de la diferencia con volatilidad igualada a P32 >= 2 -> AMPLIO sustituye a P32 como señal",
+  "INDICIO": "diferencia >= 0,10 con t < 2 -> se mantiene P32; AMPLIO pasa a comparación hacia delante en demo",
+  "NO_AYUDA": "diferencia < 0,10 -> se mantiene P32"
+ },
+ "diagnosticos": ["L0, L1, L2 y L3 por variante y brazo", "subperiodos 2012-2017, 2018-2021 y 2022-2026", "rotación y coste anual", "PBO CSCV (S=10) sobre las 4 variantes", "DSR de AMPLIO con N = 20 pruebas acumuladas en esta muestra", "alfa frente a FF5 + momentum de P32 y AMPLIO", "comprobación: P32 debe reproducir p33/p34 V0 en 2012-2021"],
+ "avisos": [
+  "Potencia baja: con 178 meses y una correlación de ~0,7-0,8 entre las carteras, el error típico de una diferencia de Sharpe es de ~0,15-0,20; para t >= 2 haría falta una mejora de ~0,3-0,4. Lo más probable, aunque la amplitud ayude, es INDICIO o NO_AYUDA.",
+  "No es a ciegas: toda la muestra 2012-2026 se ha usado ya, incluido el holdout de p36. La validación calculó largo-cortos de cada señal y solo guardó su correlación con OSAP; esa correlación usa las mismas rentabilidades, pero no su media.",
+  "Signos contrarios: Beta y BetaTailRisk entran con el signo de OSAP (+1, más beta es mejor), mientras que p32 usa beta_252d con -1 (Low Risk). Se aplica la regla tal cual; en parte se compensan, y el motor ya neutraliza la beta.",
+  "Seis señales nuevas son muy rápidas (autocorrelación de rangos de -0,02 a 0,45): pueden subir la rotación. Por eso se informa AMPLIO_LENTO.",
+  "Algunas familias de p37 son poco intuitivas (CoskewACX en Profit Growth, MomOffSeason06YrPlus en Accruals); se mantienen porque se fijaron con datos de 1963-1989.",
+  "El motor amplifica diferencias numéricas mínimas (p39: Sharpe ±0,01); diferencias de ese orden no significan nada."
+ ],
+ "codigo": "src/p40_osap_precio.py (senales, validacion) y src/p40_amplio.py (comprueba, backtest)",
+ "salidas": ["results/p40_resultado.json", "results/p40_resultado.md", "results/p40_series_netas.csv"]
+}

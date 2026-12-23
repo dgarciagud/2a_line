@@ -1,0 +1,663 @@
+{
+ "reglas": {
+  "rho_duplicado": 0.8,
+  "corr_min_osap": 0.3,
+  "minoria_min": 0.05
+ },
+ "excluidas_antes": {
+  "Mom6mJunk": "calificaciones crediticias",
+  "ProbInformedTrading": "datos intradía",
+  "ShortInterest": "posiciones cortas",
+  "retConglomerate": "segmentos de negocio",
+  "MomSeason11YrPlus": "más de 11 años de precios por acción en el tramo 3",
+  "MomSeason16YrPlus": "ídem",
+  "MomOffSeason11YrPlus": "ídem",
+  "MomOffSeason16YrPlus": "ídem",
+  "BidAskSpread": "necesita máximos y mínimos diarios, que no tenemos",
+  "zerotrade1M": "días sin negociación: siempre 0 en el S&P 500",
+  "zerotrade6M": "ídem",
+  "zerotrade12M": "ídem",
+  "BetaLiquidityPS": "factor de liquidez de Pastor-Stambaugh no accesible",
+  "FirmAgeMom": "edad de la empresa: casi no hay empresas jóvenes en el S&P 500 y no tenemos la fecha de alta en CRSP"
+ },
+ "ya_en_p32": {
+  "Mom12m": "ret_12_1",
+  "Mom6m": "ret_6_1",
+  "High52": "prc_highprc_252d",
+  "IdioVolAHT": "ivol_252d",
+  "Coskewness": "coskew",
+  "ReturnSkew": "rskew_21d",
+  "Illiquidity": "ami_126d",
+  "STreversal": "ret_1_0",
+  "MomSeason": "seas_2_5an",
+  "Size": "market_equity",
+  "DolVol": "dolvol_126d"
+ },
+ "cobertura_media": {
+  "AnnouncementReturn": 0.947,
+  "BetaTailRisk": 0.946,
+  "betaVIX": 0.999,
+  "CoskewACX": 0.99,
+  "IdioVol3F": 0.999,
+  "IndMom": 1.0,
+  "IndRetBig": 0.617,
+  "IntMom": 0.984,
+  "LRreversal": 0.96,
+  "MaxRet": 0.999,
+  "Mom12mOffSeason": 0.99,
+  "MomOffSeason": 0.956,
+  "MomOffSeason06YrPlus": 0.912,
+  "MomRev": 0.09,
+  "MomSeason06YrPlus": 0.918,
+  "MomSeasonShort": 0.984,
+  "MomVol": 0.326,
+  "Price": 1.0,
+  "PriceDelayRsq": 0.987,
+  "PriceDelaySlope": 0.987,
+  "PriceDelayTstat": 0.987,
+  "RealizedVol": 0.999,
+  "ResidualMomentum": 0.969,
+  "ReturnSkew3F": 0.999,
+  "ShareVol": 0.81,
+  "std_turn": 0.957,
+  "TrendFactor": 0.94,
+  "VolSD": 0.971,
+  "VolMkt": 0.974,
+  "VolumeTrend": 0.941,
+  "Beta": 0.977,
+  "BetaFP": 0.961,
+  "MRreversal": 0.975
+ },
+ "cobertura_por_tramo": {
+  "tramo1_WIKI": {
+   "AnnouncementReturn": 0.942,
+   "BetaTailRisk": 0.956,
+   "betaVIX": 1.0,
+   "CoskewACX": 0.994,
+   "IdioVol3F": 1.0,
+   "IndMom": 1.0,
+   "IndRetBig": 0.618,
+   "IntMom": 0.991,
+   "LRreversal": 0.977,
+   "MaxRet": 1.0,
+   "Mom12mOffSeason": 0.994,
+   "MomOffSeason": 0.968,
+   "MomOffSeason06YrPlus": 0.918,
+   "MomRev": 0.091,
+   "MomSeason06YrPlus": 0.924,
+   "MomSeasonShort": 0.991,
+   "MomVol": 0.327,
+   "Price": 1.0,
+   "PriceDelayRsq": 0.993,
+   "PriceDelaySlope": 0.993,
+   "PriceDelayTstat": 0.993,
+   "RealizedVol": 1.0,
+   "ResidualMomentum": 0.982,
+   "ReturnSkew3F": 1.0,
+   "ShareVol": 0.827,
+   "std_turn": 0.967,
+   "TrendFactor": 0.965,
+   "VolSD": 0.982,
+   "VolMkt": 0.978,
+   "VolumeTrend": 0.912,
+   "Beta": 0.985,
+   "BetaFP": 0.973,
+   "MRreversal": 0.987
+  },
+  "tramo2_AlgoSeek": {
+   "AnnouncementReturn": 0.943,
+   "BetaTailRisk": 0.889,
+   "betaVIX": 0.998,
+   "CoskewACX": 0.975,
+   "IdioVol3F": 0.998,
+   "IndMom": 1.0,
+   "IndRetBig": 0.615,
+   "IntMom": 0.958,
+   "LRreversal": 0.898,
+   "MaxRet": 0.998,
+   "Mom12mOffSeason": 0.973,
+   "MomOffSeason": 0.898,
+   "MomOffSeason06YrPlus": 0.857,
+   "MomRev": 0.084,
+   "MomSeason06YrPlus": 0.863,
+   "MomSeasonShort": 0.958,
+   "MomVol": 0.321,
+   "Price": 1.0,
+   "PriceDelayRsq": 0.966,
+   "PriceDelaySlope": 0.966,
+   "PriceDelayTstat": 0.966,
+   "RealizedVol": 0.998,
+   "ResidualMomentum": 0.922,
+   "ReturnSkew3F": 0.998,
+   "ShareVol": 0.761,
+   "std_turn": 0.91,
+   "TrendFactor": 0.847,
+   "VolSD": 0.927,
+   "VolMkt": 0.953,
+   "VolumeTrend": 0.92,
+   "Beta": 0.943,
+   "BetaFP": 0.907,
+   "MRreversal": 0.933
+  },
+  "tramo3_Yahoo": {
+   "AnnouncementReturn": 0.956,
+   "BetaTailRisk": 0.981,
+   "betaVIX": 1.0,
+   "CoskewACX": 0.998,
+   "IdioVol3F": 1.0,
+   "IndMom": 1.0,
+   "IndRetBig": 0.617,
+   "IntMom": 0.997,
+   "LRreversal": 0.992,
+   "MaxRet": 1.0,
+   "Mom12mOffSeason": 0.998,
+   "MomOffSeason": 0.988,
+   "MomOffSeason06YrPlus": 0.951,
+   "MomRev": 0.093,
+   "MomSeason06YrPlus": 0.956,
+   "MomSeasonShort": 0.997,
+   "MomVol": 0.329,
+   "Price": 1.0,
+   "PriceDelayRsq": 0.997,
+   "PriceDelaySlope": 0.997,
+   "PriceDelayTstat": 0.997,
+   "RealizedVol": 1.0,
+   "ResidualMomentum": 0.994,
+   "ReturnSkew3F": 1.0,
+   "ShareVol": 0.831,
+   "std_turn": 0.983,
+   "TrendFactor": 0.987,
+   "VolSD": 0.994,
+   "VolMkt": 0.986,
+   "VolumeTrend": 0.993,
+   "Beta": 0.995,
+   "BetaFP": 0.991,
+   "MRreversal": 0.996
+  }
+ },
+ "discretas_minoria": {
+  "MomRev": 0.4794204385177587,
+  "ShareVol": 0.010756808151333248
+ },
+ "filas_panel": 86980,
+ "filas_sin_senales": 0,
+ "max_rho_con_p32": {
+  "AnnouncementReturn": {
+   "rho": 0.3013277224188776,
+   "con": "prc_highprc_252d"
+  },
+  "BetaTailRisk": {
+   "rho": 0.6346567632594831,
+   "con": "beta_252d"
+  },
+  "betaVIX": {
+   "rho": 0.08517822179767497,
+   "con": "prc_highprc_252d"
+  },
+  "CoskewACX": {
+   "rho": 0.1952725138633297,
+   "con": "beta_252d"
+  },
+  "IdioVol3F": {
+   "rho": 0.8336574607427408,
+   "con": "rvol_21d"
+  },
+  "IndMom": {
+   "rho": 0.3954934807978656,
+   "con": "ret_6_1"
+  },
+  "IndRetBig": {
+   "rho": 0.30374093325712576,
+   "con": "ret_1_0"
+  },
+  "IntMom": {
+   "rho": 0.6850600274184505,
+   "con": "ret_12_1"
+  },
+  "LRreversal": {
+   "rho": 0.279765366400408,
+   "con": "ni_be"
+  },
+  "MaxRet": {
+   "rho": 0.8938923200131453,
+   "con": "rmax5_21d"
+  },
+  "Mom12mOffSeason": {
+   "rho": 0.8376636764259265,
+   "con": "ret_12_1"
+  },
+  "MomOffSeason": {
+   "rho": 0.3427321552229249,
+   "con": "be_me"
+  },
+  "MomOffSeason06YrPlus": {
+   "rho": 0.20902553701802482,
+   "con": "be_me"
+  },
+  "MomRev": {
+   "rho": 0.9351914855643586,
+   "con": "ret_6_1"
+  },
+  "MomSeason06YrPlus": {
+   "rho": 0.05518491369320264,
+   "con": "be_me"
+  },
+  "MomSeasonShort": {
+   "rho": 0.27124108068515285,
+   "con": "ret_12_1"
+  },
+  "MomVol": {
+   "rho": 0.8785450400759713,
+   "con": "ret_6_1"
+  },
+  "Price": {
+   "rho": 0.45174504806290633,
+   "con": "be_me"
+  },
+  "PriceDelayRsq": {
+   "rho": 0.4679402714184105,
+   "con": "beta_252d"
+  },
+  "PriceDelaySlope": {
+   "rho": 0.11328938485536325,
+   "con": "sale_me"
+  },
+  "PriceDelayTstat": {
+   "rho": 0.11355371899356287,
+   "con": "sale_me"
+  },
+  "RealizedVol": {
+   "rho": 0.8849199653258456,
+   "con": "rvol_21d"
+  },
+  "ResidualMomentum": {
+   "rho": 0.6168592910002434,
+   "con": "ret_12_1"
+  },
+  "ReturnSkew3F": {
+   "rho": 0.5799394455037401,
+   "con": "rskew_21d"
+  },
+  "ShareVol": {
+   "rho": 0.10192296315943279,
+   "con": "market_equity"
+  },
+  "std_turn": {
+   "rho": 0.6544468808120883,
+   "con": "ivol_252d"
+  },
+  "TrendFactor": {
+   "rho": 0.3019816413973953,
+   "con": "ret_6_1"
+  },
+  "VolSD": {
+   "rho": 0.5500819607260345,
+   "con": "dolvol_126d"
+  },
+  "VolMkt": {
+   "rho": 0.7111182661586866,
+   "con": "ivol_252d"
+  },
+  "VolumeTrend": {
+   "rho": 0.30110710727989104,
+   "con": "ivol_252d"
+  },
+  "Beta": {
+   "rho": 0.7357597895069902,
+   "con": "beta_252d"
+  },
+  "BetaFP": {
+   "rho": 0.868413555379161,
+   "con": "beta_252d"
+  },
+  "MRreversal": {
+   "rho": 0.23183142865106104,
+   "con": "sale_gr1"
+  }
+ },
+ "corr_con_OSAP": {
+  "AnnouncementReturn": {
+   "corr": 0.47438350541110375,
+   "meses": 167
+  },
+  "BetaTailRisk": {
+   "corr": 0.8029805653311701,
+   "meses": 167
+  },
+  "betaVIX": {
+   "corr": 0.7124793534271113,
+   "meses": 167
+  },
+  "CoskewACX": {
+   "corr": 0.5696566908410036,
+   "meses": 167
+  },
+  "IdioVol3F": {
+   "corr": 0.7165529142242736,
+   "meses": 167
+  },
+  "IndMom": {
+   "corr": 0.28687612814590974,
+   "meses": 167
+  },
+  "IndRetBig": {
+   "corr": 0.398357923027048,
+   "meses": 167
+  },
+  "IntMom": {
+   "corr": 0.6523614277132914,
+   "meses": 167
+  },
+  "LRreversal": {
+   "corr": 0.6804145895160663,
+   "meses": 167
+  },
+  "MaxRet": {
+   "corr": 0.7066607578618987,
+   "meses": 167
+  },
+  "Mom12mOffSeason": {
+   "corr": 0.6399953297819715,
+   "meses": 167
+  },
+  "MomOffSeason": {
+   "corr": 0.6066892587956964,
+   "meses": 167
+  },
+  "MomOffSeason06YrPlus": {
+   "corr": 0.5075224317767442,
+   "meses": 167
+  },
+  "MomRev": {
+   "corr": 0.40033264610680713,
+   "meses": 134
+  },
+  "MomSeason06YrPlus": {
+   "corr": 0.34125386508532946,
+   "meses": 167
+  },
+  "MomSeasonShort": {
+   "corr": 0.48527665894216543,
+   "meses": 167
+  },
+  "MomVol": {
+   "corr": 0.3659267928664644,
+   "meses": 167
+  },
+  "Price": {
+   "corr": 0.4680466802826407,
+   "meses": 167
+  },
+  "PriceDelayRsq": {
+   "corr": 0.4292912873739171,
+   "meses": 163
+  },
+  "PriceDelaySlope": {
+   "corr": 0.07393762242739844,
+   "meses": 163
+  },
+  "PriceDelayTstat": {
+   "corr": 0.06462835920043343,
+   "meses": 163
+  },
+  "RealizedVol": {
+   "corr": 0.6959624945771377,
+   "meses": 167
+  },
+  "ResidualMomentum": {
+   "corr": 0.5922354600825098,
+   "meses": 167
+  },
+  "ReturnSkew3F": {
+   "corr": 0.37647786293080154,
+   "meses": 167
+  },
+  "ShareVol": {
+   "corr": 0.11803129425609936,
+   "meses": 167
+  },
+  "std_turn": {
+   "corr": 0.5840774044003103,
+   "meses": 167
+  },
+  "TrendFactor": {
+   "corr": 0.3401557023883358,
+   "meses": 167
+  },
+  "VolSD": {
+   "corr": 0.477811784407784,
+   "meses": 167
+  },
+  "VolMkt": {
+   "corr": 0.7397670679179486,
+   "meses": 167
+  },
+  "VolumeTrend": {
+   "corr": 0.14350828924808018,
+   "meses": 162
+  },
+  "Beta": {
+   "corr": 0.8217261945248541,
+   "meses": 167
+  },
+  "BetaFP": {
+   "corr": 0.7960558257368607,
+   "meses": 167
+  },
+  "MRreversal": {
+   "corr": 0.33601606301398473,
+   "meses": 167
+  }
+ },
+ "calibracion_p32_con_OSAP": {
+  "ret_12_1~Mom12m": {
+   "corr": 0.6659056419426118,
+   "meses": 167
+  },
+  "ret_6_1~Mom6m": {
+   "corr": 0.5041753157378296,
+   "meses": 167
+  },
+  "prc_highprc_252d~High52": {
+   "corr": 0.7338572688123581,
+   "meses": 167
+  },
+  "ivol_252d~IdioVolAHT": {
+   "corr": 0.6103340674191854,
+   "meses": 167
+  },
+  "coskew~Coskewness": {
+   "corr": 0.706443677065768,
+   "meses": 167
+  },
+  "rskew_21d~ReturnSkew": {
+   "corr": 0.539631468659872,
+   "meses": 167
+  },
+  "ami_126d~Illiquidity": {
+   "corr": 0.3752086120476689,
+   "meses": 167
+  },
+  "ret_1_0~STreversal": {
+   "corr": 0.6173283606890222,
+   "meses": 167
+  },
+  "seas_2_5an~MomSeason": {
+   "corr": 0.4625456248600538,
+   "meses": 167
+  },
+  "market_equity~Size": {
+   "corr": 0.3646148187129263,
+   "meses": 167
+  },
+  "dolvol_126d~DolVol": {
+   "corr": 0.24017262366508754,
+   "meses": 167
+  }
+ },
+ "aceptadas": {
+  "Beta": {
+   "familia": "Low Leverage",
+   "anio_publicacion": 1973,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "Price": {
+   "familia": "Size",
+   "anio_publicacion": 1973,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "LRreversal": {
+   "familia": "Investment",
+   "anio_publicacion": 1985,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "MRreversal": {
+   "familia": "Investment",
+   "anio_publicacion": 1985,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 12.0
+  },
+  "AnnouncementReturn": {
+   "familia": "Momentum",
+   "anio_publicacion": 1996,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "VolMkt": {
+   "familia": "Low Risk",
+   "anio_publicacion": 1996,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 12.0
+  },
+  "VolSD": {
+   "familia": "Low Risk",
+   "anio_publicacion": 2001,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "std_turn": {
+   "familia": "Low Risk",
+   "anio_publicacion": 2001,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "PriceDelayRsq": {
+   "familia": "Low Risk",
+   "anio_publicacion": 2005,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 12.0
+  },
+  "CoskewACX": {
+   "familia": "Profit Growth",
+   "anio_publicacion": 2006,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "betaVIX": {
+   "familia": "Sin tema",
+   "anio_publicacion": 2006,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "IndRetBig": {
+   "familia": "Momentum",
+   "anio_publicacion": 2007,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "MomOffSeason": {
+   "familia": "Investment",
+   "anio_publicacion": 2008,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "MomOffSeason06YrPlus": {
+   "familia": "Accruals",
+   "anio_publicacion": 2008,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "MomSeason06YrPlus": {
+   "familia": "Seasonality",
+   "anio_publicacion": 2008,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "MomSeasonShort": {
+   "familia": "Profit Growth",
+   "anio_publicacion": 2008,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "ResidualMomentum": {
+   "familia": "Momentum",
+   "anio_publicacion": 2011,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "IntMom": {
+   "familia": "Profit Growth",
+   "anio_publicacion": 2012,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "BetaTailRisk": {
+   "familia": "Low Leverage",
+   "anio_publicacion": 2014,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 12.0
+  },
+  "ReturnSkew3F": {
+   "familia": "Short-Term Reversal",
+   "anio_publicacion": 2015,
+   "signo_osap": -1.0,
+   "periodo_cartera_osap": 1.0
+  },
+  "TrendFactor": {
+   "familia": "Momentum",
+   "anio_publicacion": 2016,
+   "signo_osap": 1.0,
+   "periodo_cartera_osap": 1.0
+  }
+ },
+ "fuera": {
+  "ShareVol": "degenerada: clase minoritaria 1.1%",
+  "MomVol": "duplicada de ret_6_1 (|rho| 0.88)",
+  "PriceDelayTstat": "duplicada de PriceDelaySlope (|rho| 1.00)",
+  "IdioVol3F": "duplicada de rvol_21d (|rho| 0.83)",
+  "MomRev": "duplicada de ret_6_1 (|rho| 0.94)",
+  "RealizedVol": "duplicada de rvol_21d (|rho| 0.88)",
+  "Mom12mOffSeason": "duplicada de ret_12_1 (|rho| 0.84)",
+  "MaxRet": "duplicada de rmax5_21d (|rho| 0.89)",
+  "BetaFP": "duplicada de beta_252d (|rho| 0.87)",
+  "VolumeTrend": "construcción dudosa: corr con OSAP 0.14",
+  "IndMom": "construcción dudosa: corr con OSAP 0.29",
+  "PriceDelaySlope": "construcción dudosa: corr con OSAP 0.07"
+ },
+ "autocorrelacion_rangos": {
+  "Beta": 0.9938294108361632,
+  "Price": 0.9941929533253926,
+  "LRreversal": 0.9467711165684071,
+  "MRreversal": 0.8098934285590745,
+  "AnnouncementReturn": 0.6535456744942267,
+  "VolMkt": 0.9847688945075296,
+  "VolSD": 0.9966238496379456,
+  "std_turn": 0.9907067393760466,
+  "PriceDelayRsq": 0.8966522648632895,
+  "CoskewACX": 0.8772282167355014,
+  "betaVIX": 0.0413029770438914,
+  "IndRetBig": -0.016131956907997756,
+  "MomOffSeason": 0.8800242030707358,
+  "MomOffSeason06YrPlus": 0.8871173020948883,
+  "MomSeason06YrPlus": -0.00835483542949875,
+  "MomSeasonShort": -0.008966323095412293,
+  "ResidualMomentum": 0.8661538007917167,
+  "IntMom": 0.8130089838673638,
+  "BetaTailRisk": 0.996090477763414,
+  "ReturnSkew3F": 0.020805146373862382,
+  "TrendFactor": 0.4526714858891347
+ }
+}

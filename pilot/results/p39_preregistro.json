@@ -1,0 +1,67 @@
+{
+ "id": "p39",
+ "titulo": "Escalera de modelos de la fase 4 de la sublínea 2.A con los 13 compuestos (temas) del multitema como entradas",
+ "fecha_preregistro": "2026-12-22",
+ "estado": "congelado antes de ajustar ningún modelo. Antes se conocían los resultados de p32-p38, incluidos los Sharpe L0 de cada tema 2012-2021 (p32) y el holdout 2022-2026 del promedio (p36). Para este preregistro solo se ha construido el panel unificado (results/p39_hechos_previos.json: filas, cobertura y correlación media entre temas), sin rentabilidades de ningún modelo.",
+ "pregunta": "¿Un modelo que aprende a combinar los 13 compuestos con información pasada predice y rinde mejor que su promedio a igual peso (p32)?",
+ "datos": {
+  "panel": "WIKI (señales 2012-01..2017-12), AlgoSeek (2018-01..2021-11) y Yahoo + EDGAR (2021-12..2026-10); S&P 500 con miembros históricos; ~470-500 acciones por fecha",
+  "entradas": "las 13 puntuaciones de tema de p32.puntua (recorte 1/99, rango gaussiano, sin media del sector, signo JKP, media de las características disponibles, re-estandarizado por fecha); faltante = 0 en M1-M3; LightGBM usa NaN nativo",
+  "objetivo": "rango transversal de la rentabilidad del mes siguiente, centrado (pct - 0,5); misma definición de rentabilidad y ejecución que el motor (cierre del día siguiente a la señal)",
+  "pesos": "1/N(t): cada mes pesa lo mismo",
+  "brazo_LISTA": "como en p32: temas re-puntuados dentro de la lista de Darwinex; el modelo se ajusta solo en TODOS y se aplica a las puntuaciones de LISTA"
+ },
+ "validacion": {
+  "esquema": "walk-forward anual; el modelo del año Y se ajusta con la señal de diciembre de Y-1",
+  "ventana": "creciente desde 2012-02; en la señal de diciembre Y-1 se conocen tenencias hasta noviembre Y-1; purga 1 mes -> entrenamiento hasta octubre Y-1 (2017: 57 meses)",
+  "fuera_de_muestra": "tenencias 2017-01..2026-11 (119 meses)",
+  "desviacion_de_la_guia": "la guía 2.A pide ventana de 10 años; con 15 años de panel dejaría solo 2022-2026 fuera de muestra. Principal = ventana creciente; sensibilidad = ventana móvil de 120 meses (difiere desde 2023)"
+ },
+ "escalera": {
+  "M0": "promedio a igual peso de los temas (compuesto de p32), sin ajuste",
+  "M1": "FM-Lewellen: media de los coeficientes de las regresiones transversales mensuales del objetivo sobre los 13 temas, aplicada a los temas actuales",
+  "M2": "OLS agrupada ponderada 1/N(t); control: debe dar casi lo mismo que M1 (corr de predicciones > 0,95) o hay un error",
+  "M3": "ridge ponderado; alpha en {0,1; 1; 10; 100; 1000; 10000} elegido por IC medio en los 24 últimos meses del entrenamiento (ajustado en el resto) y reajustado con todo el entrenamiento",
+  "M4": "LightGBM regresión, hiperparámetros fijos: 300 árboles, learning_rate 0,03, 15 hojas, profundidad 4, min_child_samples 500, subsample 0,8, reg_lambda 1, semilla 20261222; sin búsqueda"
+ },
+ "metrica_principal": "IC de Spearman por fecha fuera de muestra (predicción frente a rentabilidad del mes siguiente) y su serie mensual",
+ "regla_de_subida": "desde M0, se sube al escalón m (M1, M2, M3, M4 en orden) si el ΔIC mensual de m frente al escalón aceptado hasta ese momento tiene t NW(6) >= 2; si no, se mantiene el aceptado y se prueba el siguiente frente a él. El resultado es el escalón final.",
+ "cartera": "predicción del escalón re-estandarizada por fecha y llevada al motor p32 V0 (p33.simula: 100 nombres, nkeep 150, neutral a sector FF12 y beta, gross 1, tope 1 %, banda 0,125 %, 0,02 $/acción + 6 pb); simulación por tramo desde 2017-01 para todos los escalones; brazos TODOS y LISTA_DARWINEX. Descriptivo: largo-corto por deciles a igual peso, bruto y neto con 10 pb por operación.",
+ "decision": {
+  "SUSTITUYE": "escalón final distinto de M0 y, en L3 neto TODOS 2017-01..2026-11: Sharpe >= 0,30, Sharpe - Sharpe(M0) >= 0,10 y t NW(6) de la diferencia de rentabilidades con volatilidad igualada a M0 >= 2",
+  "SE_MANTIENE_P32": "en cualquier otro caso",
+  "nota": "la decisión se toma con el brazo TODOS; LISTA, deciles, subperiodos 2017-2021 y 2022-2026 son descriptivos"
+ },
+ "diagnosticos": [
+  "IC y t NW por escalón; ΔIC entre escalones consecutivos y frente a M0",
+  "FM multivariante 2012-2026 de los 13 temas (coeficiente medio y t NW): descriptivo, usa toda la muestra",
+  "valor de cada compuesto: ridge walk-forward sin ese tema (puesto a 0) y ΔIC completo - sin",
+  "coeficientes de M1 y M3 del último año y alpha de ridge por año",
+  "SHAP (pred_contrib de LightGBM) en 2017-2019, 2020-2022 y 2023-2026 solo si el escalón final es M4",
+  "alfa del L3 neto TODOS frente a FF5 + momentum (Kenneth French, mensual), t HAC(6), para M0 y el escalón final",
+  "PBO CSCV con S=10 sobre M0-M4 (L3 neto TODOS)",
+  "DSR del mejor escalón con N = 19 pruebas acumuladas en esta muestra (V0-V6, C1-C3, R1-R5, M1-M4)",
+  "comprobación: M0 simulado sobre los tramos completos, sin re-estandarizar, debe reproducir p33/p34 V0 en 2017-2021; frente a p36 R0 (compuesto calculado por p35.compuesto) se espera correlación ~1 con diferencias pequeñas por la sensibilidad numérica del motor",
+  "ruido numérico del motor: Sharpe de M0 con 5 perturbaciones de 1e-12 en la señal (rango)"
+ ],
+ "avisos": [
+  "No hay holdout limpio: 2022-2026 se usó en p36 y el diseño de los temas se apoya en resultados de toda la muestra. Un resultado positivo necesitaría validación hacia delante (demo).",
+  "Poca muestra para aprender 13 pesos: ~57-175 meses de entrenamiento con IC de tema de ~0,01-0,03. Lo esperable a priori es que M1-M3 empaten con M0 (DeMiguel, Garlappi y Uppal, 2009) y que M4 sobreajuste.",
+  "El IC mide orden en todo el universo; la cartera solo usa los extremos neutralizados: pueden discrepar.",
+  "Un modelo con pesos aprendidos puede rotar más y perder en neto lo que gane en bruto.",
+  "El cambio de fuente de precios en 2022 (Yahoo) se validó en p36 (corr 0,95 en L3), pero entra en la misma serie.",
+  "M0 entra al motor tal cual (sin re-estandarizar) para reproducir p32; M1-M4 entran re-estandarizados por fecha. Todos arrancan de cero en 2017-01 en el tramo 1."
+ ],
+ "codigo": "src/p39_escalera.py (etapas construir y backtest)",
+ "salidas": [
+  "results/p39_resultado.json",
+  "results/p39_resultado.md",
+  "results/p39_ic_mensual.csv",
+  "results/p39_series_netas.csv"
+ ],
+ "hechos_previos": {
+  "panel": "results/p39_hechos_previos.json: 86.980 filas (34.906 + 23.697 + 28.377), 178 fechas de señal; compuesto disponible en el 98,6-99,6 %; correlación transversal media entre temas 0,014",
+  "prueba_de_humo": "con rentabilidades barajadas dentro de cada fecha (2017-2018): IC de M1-M4 entre 0,001 y 0,004, corr de predicciones M1-M2 0,987; con predicciones aleatorias el motor da Sharpe neto -0,34 a -0,84",
+  "sensibilidad_del_motor": "una diferencia de 1e-15 en la señal (re-estandarizar el compuesto) cambia el neto mensual hasta 0,07 % y el Sharpe 2018-2021 de 0,039 a 0,030: el motor es dependiente de la trayectoria (banda y permanencia). Diferencias de Sharpe del orden de 0,01-0,05 entre escalones no significan nada; por eso la decisión exige +0,10 y t >= 2"
+ }
+}

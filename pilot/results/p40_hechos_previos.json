@@ -1,0 +1,71 @@
+{
+ "AMPLIO": {
+  "tramo1_WIKI": {
+   "temas": 14,
+   "senales": 63,
+   "cobertura_compuesto": 0.9950724803758666,
+   "temas_disponibles_media": 13.425485589869936,
+   "corr_media_con_P32": 0.8677158885514465
+  },
+  "tramo2_AlgoSeek": {
+   "temas": 14,
+   "senales": 63,
+   "cobertura_compuesto": 0.9948938684221631,
+   "temas_disponibles_media": 13.426678482508335,
+   "corr_media_con_P32": 0.8711194496676782
+  },
+  "tramo3_Yahoo": {
+   "temas": 14,
+   "senales": 63,
+   "cobertura_compuesto": 0.99753321351799,
+   "temas_disponibles_media": 13.641822602812137,
+   "corr_media_con_P32": 0.8722246816240401
+  }
+ },
+ "AMPLIO_LENTO": {
+  "tramo1_WIKI": {
+   "temas": 13,
+   "senales": 57,
+   "cobertura_compuesto": 0.9907179281498882,
+   "temas_disponibles_media": 12.427892052942187,
+   "corr_media_con_P32": 0.9201404729655184
+  },
+  "tramo2_AlgoSeek": {
+   "temas": 13,
+   "senales": 57,
+   "cobertura_compuesto": 0.99320589104106,
+   "temas_disponibles_media": 12.460817825041145,
+   "corr_media_con_P32": 0.9207310207018704
+  },
+  "tramo3_Yahoo": {
+   "temas": 13,
+   "senales": 57,
+   "cobertura_compuesto": 0.9958417027874688,
+   "temas_disponibles_media": 12.642034041653451,
+   "corr_media_con_P32": 0.929118467219727
+  }
+ },
+ "SOLO_NUEVAS": {
+  "tramo1_WIKI": {
+   "temas": 10,
+   "senales": 21,
+   "cobertura_compuesto": 0.990288202601272,
+   "temas_disponibles_media": 9.103964934395233,
+   "corr_media_con_P32": 0.16385370380295686
+  },
+  "tramo2_AlgoSeek": {
+   "temas": 10,
+   "senales": 21,
+   "cobertura_compuesto": 0.9702493986580579,
+   "temas_disponibles_media": 9.470059501202684,
+   "corr_media_con_P32": 0.21716465304228258
+  },
+  "tramo3_Yahoo": {
+   "temas": 10,
+   "senales": 21,
+   "cobertura_compuesto": 0.9974274940973323,
+   "temas_disponibles_media": 9.88769073545477,
+   "corr_media_con_P32": 0.22523858243568182
+  }
+ }
+}

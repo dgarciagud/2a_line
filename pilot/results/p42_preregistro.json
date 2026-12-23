@@ -1,0 +1,47 @@
+{
+ "id": "p42",
+ "titulo": "Escalera de modelos de p39 entrenada con la rentabilidad neutralizada por sector y beta",
+ "fecha_preregistro": "2026-12-22",
+ "estado": "congelado antes de ajustar ningún modelo con el objetivo neutralizado y rentabilidades reales. Solo se ha ejecutado el código con rentabilidades barajadas dentro de cada fecha.",
+ "no_es_a_ciegas": "la idea nace de p41, que mostró por fold el IC y el Sharpe neutralizados de los modelos de p39 en 2017-2026 (IC neutral de M1-M4 entre -0,003 y 0,003; positivo en 2024, 2025 y 2026). Es una prueba más sobre una muestra ya usada.",
+ "pregunta": "¿Supera al promedio de p32 un modelo de los 13 compuestos que aprende la rentabilidad sin sector ni beta, que es la que conserva el motor?",
+ "unico_cambio_frente_a_p39": "objetivo = rango transversal centrado del residuo de la rentabilidad del mes siguiente sobre dummies de sector FF12 y beta de 252 días (conocidos en T; beta ausente = mediana de la fecha). El alpha del ridge se elige con el IC frente a ese residuo.",
+ "igual_que_p39": "panel, 13 compuestos, pesos 1/N(t), walk-forward anual con ventana creciente y purga de 1 mes, 119 meses OOS (2017-01..2026-11), M0-M4 con los mismos hiperparámetros, motor p32 V0 y brazos TODOS y LISTA_DARWINEX (modelo ajustado solo en TODOS)",
+ "metrica_principal": "IC neutral por fecha: Spearman entre la predicción y la rentabilidad, ambas neutralizadas por sector y beta",
+ "regla_de_subida": "desde M0, en orden M1, M2, M3, M4: se sube si el dIC neutral mensual frente al escalón aceptado tiene t NW(6) >= 2",
+ "decision": {
+  "SUSTITUYE": "escalón final distinto de M0 y, en L3 neto TODOS: Sharpe >= 0,30, diferencia con M0 >= 0,10 y t NW(6) con volatilidad igualada >= 2",
+  "SE_MANTIENE_P32": "en cualquier otro caso",
+  "despues": "ni un resultado positivo pasa a la cuenta sin validación hacia delante en demo; si es negativo, se cierra la vía de ponderar los 13 compuestos con modelos en esta muestra (sin más variantes de objetivo o hiperparámetros)"
+ },
+ "informe": [
+  "por fold: IC neutral, Sharpe de L1 neutral y Sharpe L3 neto de cada modelo",
+  "efecto del cambio de objetivo: dIC neutral p42 - p39 por modelo",
+  "IC bruto; rotación y costes; coeficientes y alphas",
+  "PBO S=10 con 9 series (M0, M1-M4 de p42 y M1-M4 de p39)",
+  "DSR con N = 24",
+  "alfa frente a FF5 + momentum"
+ ],
+ "controles": [
+  "M0 reproduce p39 (cartera) y p41 (IC neutral)",
+  "correlación de predicciones M1-M2 >= 0,80; si no, se investiga (en p39 fue 0,90 con coeficientes casi nulos)"
+ ],
+ "pruebas_previas": {
+  "informacion_futura": "borrar las rentabilidades desde 2021 no cambia las predicciones de 2017-2020 (diferencia 0)",
+  "objetivo": "correlación con beta y medias sectoriales nulas (1e-16)",
+  "barajado": "IC neutral de M1-M4 entre 0,002 y 0,004; correlación M1-M2 0,98",
+  "M0": "reproduce p39 con diferencia 1e-16"
+ },
+ "potencia": "con los errores típicos de p39 (0,007-0,011), llegar a t = 2 exige un dIC de 0,015-0,022, entre 2 y 4 veces el IC del propio M0 (0,006). Lo esperable es quedarse en M0; no pasar no demuestra que los modelos no aporten nada.",
+ "codigo": {
+  "src/p42_objetivo_neutral.py": "ab20dd241bde47a854b16012bc2de09c0c4c0d48253f8654ed5d05209baa2576",
+  "src/p39_escalera.py": "e63fe97736a32a45886246ba45014590b4fddde81b506bd16a43285d83630e8a",
+  "src/p41_l1_neutral.py": "646cfcf88818914f45fac3b299db778dddb478ff048b53e7a9ca28d3c562d3f9"
+ },
+ "salidas": [
+  "results/p42_resultado.json",
+  "results/p42_resultado.md",
+  "results/p42_ic_neutral_mensual.csv",
+  "results/p42_series_netas.csv"
+ ]
+}

@@ -1,0 +1,440 @@
+  año 2017 entrenamiento 27038 filas
+  año 2018 entrenamiento 32939 filas
+  año 2019 entrenamiento 38934 filas
+  año 2020 entrenamiento 44921 filas
+  año 2021 entrenamiento 50931 filas
+  año 2022 entrenamiento 56938 filas
+  año 2023 entrenamiento 62592 filas
+  año 2024 entrenamiento 68255 filas
+  año 2025 entrenamiento 73973 filas
+  año 2026 entrenamiento 79791 filas
+año 2017
+año 2018
+año 2019
+año 2020
+año 2021
+año 2022
+año 2023
+año 2024
+año 2025
+año 2026
+IC base frente a p42, dif. máxima [1.11022302e-16 1.11022302e-16 1.38777878e-16 1.11022302e-16
+ 1.11022302e-16]
+
+ mda x1000 2017-2019
+modelo                   M0    M1    M2   M3   M4
+tema                                             
+Value                  -8.6 -12.6 -13.6 -9.8 -6.2
+Profitability           2.9  -5.3  -6.4 -3.4 -3.0
+Quality                 3.7  -1.0  -0.0 -1.3  2.3
+Profit Growth          -0.2   2.9   3.3  2.7  0.3
+Momentum                1.7  -0.3   1.5  2.7 -0.7
+Investment             -8.7  -7.7  -5.2 -8.0  3.2
+Debt Issuance          -5.5  -4.3  -7.2 -6.1  0.4
+Accruals               -3.9   1.3  -0.1 -0.5  3.1
+Low Leverage            4.7  -4.0  -3.9 -5.2  0.1
+Low Risk                5.6  13.2   9.5  8.4  6.2
+Seasonality             2.0   0.5   0.4  0.7  0.1
+Short-Term Reversal     4.6   2.5   2.0  2.2  0.2
+Size                  -10.2   2.0   2.5  4.2  2.4
+Profitability+Quality   6.3  -6.1  -6.0 -4.4 -0.7
+
+ mda x1000 2020-2022
+modelo                  M0    M1    M2   M3   M4
+tema                                            
+Value                 -0.2  -4.2  -3.6 -2.5 -3.8
+Profitability          4.5  -0.3  -2.4  6.0  2.3
+Quality                0.4   0.3   2.0  0.7  6.0
+Profit Growth          1.6   1.1   2.9  2.5 -0.1
+Momentum              -2.8   0.0  -2.2 -1.2  0.8
+Investment             2.5  -0.2  -0.1 -0.9 -2.3
+Debt Issuance         -3.1  -0.4  -0.9 -0.3 -3.4
+Accruals              -1.0   0.1   0.3  0.1  3.4
+Low Leverage           2.7  -3.9  -4.7 -3.5  1.6
+Low Risk               4.2  12.6  11.0  8.8  7.2
+Seasonality           -2.1  -1.4  -3.4 -1.2 -1.1
+Short-Term Reversal   -1.5  -0.2  -1.1 -0.7  1.7
+Size                   0.3  -2.0  -1.0 -1.1 -4.5
+Profitability+Quality  6.3  -0.2   0.1  7.4  5.6
+
+ mda x1000 2023-2025
+modelo                   M0    M1    M2    M3   M4
+tema                                              
+Value                   2.2   0.9   3.9   0.8  3.7
+Profitability           1.6   3.1   2.1   1.6  4.2
+Quality                 2.3   0.9   0.3   0.2  3.3
+Profit Growth           0.2   1.1   1.5   1.7 -0.2
+Momentum                6.4   5.0   3.2   3.5  2.1
+Investment             -7.0  -1.4  -0.6  -0.6  0.8
+Debt Issuance           3.3   0.3   1.8   1.2  6.0
+Accruals               -0.4  -1.5   0.1  -0.7  3.2
+Low Leverage            1.1  -0.2   0.4   0.2  2.4
+Low Risk               -0.4   4.8   5.4   6.1  4.1
+Seasonality             2.9  -0.9   1.9   1.3  0.9
+Short-Term Reversal    -2.5  -3.7  -3.1  -2.1  0.9
+Size                  -12.3  18.6  16.0  16.1  4.8
+Profitability+Quality   3.4   1.9   1.7   2.2  8.4
+
+ mda x1000 2026 (11 meses)
+modelo                   M0    M1    M2    M3   M4
+tema                                              
+Value                   8.7   6.7  12.7   1.0  9.4
+Profitability          -2.6  -1.6  -1.4  -1.6 -6.8
+Quality               -10.5   1.1  -0.5  -4.1 -2.7
+Profit Growth           0.2   2.0   1.4   3.3  2.3
+Momentum               11.5  11.9  12.3  15.4  6.7
+Investment              1.0   0.7   1.8   1.1  9.1
+Debt Issuance          -3.0  -0.8  -1.6  -1.0  1.0
+Accruals                0.2   0.9  -0.0   0.2  2.8
+Low Leverage           -6.2   0.1   0.3   0.1  4.8
+Low Risk                5.0   9.0   8.6   7.5  6.6
+Seasonality             1.5   1.3   3.1   1.3  4.8
+Short-Term Reversal     6.1   3.0   3.0   2.8  3.3
+Size                    1.9  -0.7   1.6   1.1 -4.3
+Profitability+Quality -12.2  -0.7  -1.8  -5.3 -4.1
+
+ mda x1000 2017-2026
+modelo                  M0    M1   M2   M3   M4
+tema                                           
+Value                 -1.2  -4.2 -2.8 -3.4 -1.0
+Profitability          2.5  -0.9 -2.2  1.2  0.4
+Quality                0.9   0.1  0.6 -0.5  3.3
+Profit Growth          0.5   1.7  2.5  2.4  0.2
+Momentum               2.7   2.5  1.9  2.9  1.3
+Investment            -3.9  -2.7 -1.6 -2.7  1.3
+Debt Issuance         -1.9  -1.4 -2.1 -1.6  1.0
+Accruals              -1.6   0.0  0.1 -0.3  3.2
+Low Leverage           2.0  -2.4 -2.4 -2.5  1.7
+Low Risk               3.3  10.1  8.6  7.7  5.9
+Seasonality            1.0  -0.4 -0.0  0.3  0.4
+Short-Term Reversal    0.8  -0.1 -0.4  0.1  1.2
+Size                  -6.5   5.5  5.4  5.9  0.4
+Profitability+Quality  3.7  -1.4 -1.4  1.1  3.6
+
+ t  2017-2019
+modelo                  M0   M1   M2   M3   M4
+tema                                          
+Value                 -1.6 -1.5 -1.6 -1.3 -1.1
+Profitability          1.4 -3.7 -4.2 -2.5 -1.7
+Quality                2.1 -1.1 -0.0 -1.1  1.8
+Profit Growth         -0.1  1.7  1.7  1.7  0.2
+Momentum               0.4 -0.0  0.2  0.3 -0.2
+Investment            -4.8 -3.8 -2.3 -2.6  1.5
+Debt Issuance         -2.7 -2.2 -2.7 -2.7  0.2
+Accruals              -2.0  1.7 -0.3 -0.9  2.3
+Low Leverage           1.5 -1.7 -1.6 -1.8  0.0
+Low Risk               1.6  1.5  1.4  1.3  1.9
+Seasonality            0.8  0.4  0.4  0.6  0.1
+Short-Term Reversal    1.3  1.6  1.6  1.8  0.1
+Size                  -3.3  0.9  1.3  2.1  1.4
+Profitability+Quality  1.8 -3.4 -3.8 -2.3 -0.3
+
+ t  2020-2022
+modelo                  M0   M1   M2   M3   M4
+tema                                          
+Value                 -0.0 -0.6 -1.1 -0.6 -1.1
+Profitability          0.8 -0.2 -1.6  1.7  0.9
+Quality                0.1  0.2  0.7  0.4  2.5
+Profit Growth          0.4  0.4  0.9  1.0 -0.1
+Momentum              -0.4  0.0 -0.3 -0.2  0.3
+Investment             0.5 -0.3 -0.2 -1.0 -1.0
+Debt Issuance         -1.2 -1.3 -0.8 -0.6 -1.3
+Accruals              -0.5  0.1  0.5  0.2  1.1
+Low Leverage           0.5 -1.8 -1.8 -2.1  0.8
+Low Risk               1.1  0.9  1.1  1.2  1.6
+Seasonality           -0.6 -0.8 -1.1 -0.6 -0.6
+Short-Term Reversal   -0.5 -0.1 -0.3 -0.3  0.7
+Size                   0.1 -0.4 -0.2 -0.3 -1.4
+Profitability+Quality  0.6 -0.1  0.0  1.2  1.9
+
+ t  2023-2025
+modelo                  M0   M1   M2   M3   M4
+tema                                          
+Value                  0.3  0.6  0.8  0.5  1.0
+Profitability          0.4  0.7  0.5  0.4  1.4
+Quality                1.3  1.1  1.3  0.4  1.4
+Profit Growth          0.1  0.7  0.6  0.7 -0.1
+Momentum               1.5  2.6  2.2  1.2  0.5
+Investment            -1.8 -1.6 -0.9 -1.1  0.4
+Debt Issuance          1.6  0.9  1.7  1.4  3.1
+Accruals              -0.1 -1.8  0.1 -0.7  1.6
+Low Leverage           0.4 -0.1  0.3  0.2  0.9
+Low Risk              -0.1  0.7  0.8  1.0  1.0
+Seasonality            0.7 -0.7  1.2  0.9  0.4
+Short-Term Reversal   -0.9 -1.8 -1.6 -1.3  0.5
+Size                  -3.7  4.6  4.4  4.7  2.0
+Profitability+Quality  0.7  0.4  0.4  0.5  4.1
+
+ t  2026 (11 meses)
+modelo                  M0   M1   M2   M3   M4
+tema                                          
+Value                  2.3  2.9  3.2  3.8  3.4
+Profitability         -2.0 -1.0 -0.9 -0.5 -4.5
+Quality               -7.5  3.6 -1.9 -2.9 -0.6
+Profit Growth          0.1  0.9  0.6  1.7  1.7
+Momentum               0.8  0.7  0.7  0.8  1.2
+Investment             0.3  0.5  0.6  0.8  2.5
+Debt Issuance         -0.9 -1.2 -0.9 -1.2  0.1
+Accruals               0.1  1.7 -0.1  0.5  0.5
+Low Leverage          -2.0  0.2  0.4  0.8  1.1
+Low Risk               1.6  1.4  1.5  1.6  1.3
+Seasonality            0.2  1.0  1.0  0.8  2.3
+Short-Term Reversal    1.0  1.1  1.0  1.2  1.2
+Size                   0.4 -0.1  0.2  0.2 -0.7
+Profitability+Quality -4.9 -0.5 -1.0 -1.9 -1.2
+
+ t  2017-2026
+modelo                  M0   M1   M2   M3   M4
+tema                                          
+Value                 -0.3 -1.1 -0.8 -1.1 -0.4
+Profitability          1.0 -0.5 -1.3  0.6  0.2
+Quality                0.5  0.3  0.7 -0.7  2.5
+Profit Growth          0.4  1.6  1.8  2.0  0.2
+Momentum               0.8  0.9  0.5  0.7  0.6
+Investment            -1.6 -2.7 -1.6 -2.2  1.1
+Debt Issuance         -1.4 -1.9 -1.7 -1.6  0.6
+Accruals              -1.1  0.1  0.2 -0.9  2.4
+Low Leverage           0.9 -2.2 -2.0 -2.2  1.4
+Low Risk               1.8  2.0  2.1  2.3  2.8
+Seasonality            0.5 -0.6 -0.0  0.4  0.4
+Short-Term Reversal    0.4 -0.1 -0.3  0.1  1.1
+Size                  -2.9  1.8  2.0  2.4  0.2
+Profitability+Quality  0.9 -0.8 -0.8  0.4  2.2
+
+ uso  2017-2019
+modelo                   M0    M1    M2    M3    M4
+tema                                               
+Value                  0.08  0.18  0.18  0.13  0.20
+Profitability          0.09  0.04  0.05  0.02  0.09
+Quality                0.07  0.01  0.01  0.02  0.09
+Profit Growth          0.09  0.08  0.12  0.08  0.06
+Momentum               0.09  0.07  0.18  0.20  0.11
+Investment             0.08  0.06  0.04  0.07  0.09
+Debt Issuance          0.08  0.05  0.09  0.07  0.14
+Accruals               0.07  0.00  0.00  0.00  0.08
+Low Leverage           0.09  0.03  0.03  0.06  0.16
+Low Risk               0.09  0.51  0.33  0.30  0.19
+Seasonality            0.09  0.02  0.03  0.03  0.07
+Short-Term Reversal    0.09  0.01  0.01  0.01  0.05
+Size                   0.09  0.03  0.03  0.04  0.11
+Profitability+Quality  0.23  0.05  0.05  0.04  0.17
+
+ uso  2020-2022
+modelo                   M0    M1    M2    M3    M4
+tema                                               
+Value                  0.08  0.04  0.01  0.02  0.10
+Profitability          0.08  0.01  0.01  0.05  0.07
+Quality                0.06  0.00  0.02  0.02  0.10
+Profit Growth          0.08  0.02  0.04  0.03  0.05
+Momentum               0.08  0.00  0.08  0.11  0.13
+Investment             0.08  0.00  0.00  0.00  0.08
+Debt Issuance          0.07  0.00  0.01  0.00  0.10
+Accruals               0.06  0.02  0.00  0.00  0.12
+Low Leverage           0.08  0.01  0.01  0.01  0.15
+Low Risk               0.08  0.62  0.47  0.30  0.24
+Seasonality            0.08  0.01  0.06  0.02  0.06
+Short-Term Reversal    0.08  0.05  0.07  0.04  0.10
+Size                   0.08  0.11  0.11  0.10  0.10
+Profitability+Quality  0.23  0.01  0.03  0.11  0.18
+
+ uso  2023-2025
+modelo                   M0    M1    M2    M3    M4
+tema                                               
+Value                  0.08  0.00  0.03  0.01  0.07
+Profitability          0.08  0.10  0.08  0.09  0.10
+Quality                0.07  0.01  0.00  0.01  0.11
+Profit Growth          0.08  0.07  0.15  0.11  0.07
+Momentum               0.08  0.01  0.01  0.04  0.11
+Investment             0.08  0.00  0.00  0.00  0.09
+Debt Issuance          0.08  0.00  0.02  0.01  0.08
+Accruals               0.07  0.00  0.01  0.01  0.12
+Low Leverage           0.08  0.00  0.01  0.01  0.11
+Low Risk               0.08  0.48  0.48  0.37  0.31
+Seasonality            0.08  0.01  0.02  0.01  0.07
+Short-Term Reversal    0.09  0.04  0.03  0.03  0.07
+Size                   0.08  0.12  0.09  0.10  0.10
+Profitability+Quality  0.22  0.07  0.07  0.13  0.20
+
+ uso  2026 (11 meses)
+modelo                   M0    M1    M2    M3    M4
+tema                                               
+Value                  0.08  0.03  0.09  0.00  0.09
+Profitability          0.08  0.04  0.03  0.09  0.07
+Quality                0.07  0.00  0.00  0.02  0.13
+Profit Growth          0.09  0.05  0.07  0.06  0.05
+Momentum               0.09  0.09  0.09  0.12  0.11
+Investment             0.08  0.01  0.04  0.01  0.10
+Debt Issuance          0.08  0.01  0.04  0.01  0.12
+Accruals               0.07  0.00  0.00  0.00  0.13
+Low Leverage           0.09  0.00  0.00  0.00  0.12
+Low Risk               0.08  0.40  0.34  0.24  0.31
+Seasonality            0.08  0.00  0.02  0.01  0.06
+Short-Term Reversal    0.09  0.01  0.01  0.01  0.07
+Size                   0.09  0.34  0.30  0.22  0.15
+Profitability+Quality  0.22  0.03  0.03  0.15  0.20
+
+ uso  2017-2026
+modelo                   M0    M1    M2    M3    M4
+tema                                               
+Value                  0.08  0.07  0.07  0.05  0.12
+Profitability          0.08  0.05  0.05  0.06  0.08
+Quality                0.07  0.01  0.01  0.01  0.10
+Profit Growth          0.09  0.06  0.10  0.08  0.06
+Momentum               0.08  0.03  0.09  0.11  0.12
+Investment             0.08  0.02  0.02  0.02  0.09
+Debt Issuance          0.08  0.02  0.04  0.02  0.11
+Accruals               0.07  0.01  0.01  0.00  0.11
+Low Leverage           0.08  0.01  0.02  0.02  0.14
+Low Risk               0.08  0.52  0.42  0.31  0.25
+Seasonality            0.08  0.01  0.04  0.02  0.07
+Short-Term Reversal    0.09  0.03  0.03  0.02  0.07
+Size                   0.08  0.11  0.10  0.09  0.11
+Profitability+Quality  0.23  0.04  0.05  0.10  0.19
+{
+"IC_neutral": {
+"2017-2019": {
+"M0": -0.007153430755956101,
+"M1": -0.008965146779636394,
+"M2": -0.01247370623546993,
+"M3": -0.010638551476242923,
+"M4": 0.0012563386463768614
+},
+"2020-2022": {
+"M0": 0.018102077076272313,
+"M1": 0.003263794082473491,
+"M2": 0.0008695840086697617,
+"M3": 0.007240732745666245,
+"M4": 0.002561058374628022
+},
+"2023-2025": {
+"M0": 0.0040670600868317934,
+"M1": 0.024145491296583207,
+"M2": 0.02807576038878911,
+"M3": 0.027053305372828053,
+"M4": 0.025553887988893194
+},
+"2026 (11 meses)": {
+"M0": 0.013575750159590427,
+"M1": 0.02629756584996795,
+"M2": 0.030451054770211487,
+"M3": 0.01492332632214234,
+"M4": 0.021793087717808562
+},
+"2017-2026": {
+"M0": 0.005797467919435485,
+"M1": 0.00801060683973763,
+"M2": 0.007797819968940577,
+"M3": 0.008535748812307686,
+"M4": 0.010899917859262392
+}
+},
+"estabilidad": {
+"M0": {
+"1-2": 0.3186813186813187,
+"2-3": -0.46703296703296704,
+"1-3": 0.13186813186813187,
+"mismo_signo_3_trienios": 4,
+"positivos_3": [
+"Low Leverage",
+"Profitability",
+"Quality"
+],
+"negativos_3": [
+"Accruals"
+]
+},
+"M1": {
+"1-2": 0.5439560439560439,
+"2-3": 0.07142857142857142,
+"1-3": 0.13186813186813187,
+"mismo_signo_3_trienios": 4,
+"positivos_3": [
+"Low Risk",
+"Profit Growth"
+],
+"negativos_3": [
+"Investment",
+"Low Leverage"
+]
+},
+"M2": {
+"1-2": 0.4945054945054945,
+"2-3": -0.14835164835164835,
+"1-3": 0.15934065934065936,
+"mismo_signo_3_trienios": 3,
+"positivos_3": [
+"Low Risk",
+"Profit Growth"
+],
+"negativos_3": [
+"Investment"
+]
+},
+"M3": {
+"1-2": 0.3186813186813187,
+"2-3": 0.14285714285714285,
+"1-3": 0.576923076923077,
+"mismo_signo_3_trienios": 3,
+"positivos_3": [
+"Low Risk",
+"Profit Growth"
+],
+"negativos_3": [
+"Investment"
+]
+},
+"M4": {
+"1-2": 0.21428571428571427,
+"2-3": -0.03846153846153846,
+"1-3": 0.03296703296703297,
+"mismo_signo_3_trienios": 5,
+"positivos_3": [
+"Accruals",
+"Low Leverage",
+"Low Risk",
+"Quality",
+"Short-Term Reversal"
+],
+"negativos_3": []
+}
+},
+"correlaciones_mayores": {
+"Profitability / Quality": 0.68,
+"Investment / Debt Issuance": 0.32,
+"Value / Low Leverage": -0.28,
+"Quality / Low Leverage": 0.27,
+"Value / Momentum": -0.27,
+"Value / Investment": 0.26
+},
+"min_q_BH_trienios": 0.0002922837908145413
+}
+celdas 195 |t|>=2: 24 q<0,10: 10 error permutación máx x1000 1.4428249768351045
+       periodo modelo           tema     mda       t     uso  error_perm       p    q_BH
+1    2017-2019     M0  Debt Issuance -0.0055 -2.6810  0.0793      0.0005  0.0073  0.1137
+2    2017-2019     M0     Investment -0.0087 -4.7748  0.0800      0.0005  0.0000  0.0003
+12   2017-2019     M0           Size -0.0102 -3.3387  0.0875      0.0005  0.0008  0.0182
+16   2017-2019     M1     Investment -0.0077 -3.7788  0.0550      0.0004  0.0002  0.0051
+21   2017-2019     M1  Profitability -0.0053 -3.6963  0.0418      0.0004  0.0002  0.0055
+29   2017-2019     M2  Debt Issuance -0.0072 -2.6702  0.0897      0.0005  0.0076  0.1137
+35   2017-2019     M2  Profitability -0.0064 -4.1682  0.0508      0.0004  0.0000  0.0012
+43   2017-2019     M3  Debt Issuance -0.0061 -2.6942  0.0685      0.0005  0.0071  0.1137
+44   2017-2019     M3     Investment -0.0080 -2.6152  0.0749      0.0005  0.0089  0.1159
+49   2017-2019     M3  Profitability -0.0034 -2.4608  0.0242      0.0003  0.0139  0.1590
+135  2020-2022     M4        Quality  0.0060  2.4985  0.0986      0.0006  0.0125  0.1520
+152  2023-2025     M0           Size -0.0123 -3.6903  0.0841      0.0005  0.0002  0.0055
+159  2023-2025     M1       Momentum  0.0050  2.6258  0.0140      0.0002  0.0086  0.1159
+166  2023-2025     M1           Size  0.0186  4.5870  0.1237      0.0008  0.0000  0.0003
+180  2023-2025     M2           Size  0.0160  4.3577  0.0913      0.0006  0.0000  0.0006
+194  2023-2025     M3           Size  0.0161  4.6555  0.1001      0.0006  0.0000  0.0003
+197  2023-2025     M4  Debt Issuance  0.0060  3.0544  0.0831      0.0006  0.0023  0.0440
+292  2017-2026     M0           Size -0.0065 -2.8556  0.0843      0.0003  0.0043  0.1714
+296  2017-2026     M1     Investment -0.0027 -2.6558  0.0187      0.0001  0.0079  0.1714
+297  2017-2026     M1   Low Leverage -0.0024 -2.2188  0.0124      0.0001  0.0265  0.1950
+312  2017-2026     M2       Low Risk  0.0086  2.1280  0.4165      0.0006  0.0333  0.1970
+324  2017-2026     M3     Investment -0.0027 -2.1702  0.0250      0.0002  0.0300  0.1950
+325  2017-2026     M3   Low Leverage -0.0025 -2.1944  0.0209      0.0001  0.0282  0.1950
+326  2017-2026     M3       Low Risk  0.0077  2.2865  0.3126      0.0006  0.0222  0.1950
+334  2017-2026     M3           Size  0.0059  2.3622  0.0942      0.0003  0.0182  0.1950
+336  2017-2026     M4       Accruals  0.0032  2.3604  0.1074      0.0003  0.0183  0.1950
+340  2017-2026     M4       Low Risk  0.0059  2.7758  0.2512      0.0005  0.0055  0.1714
+345  2017-2026     M4        Quality  0.0033  2.4643  0.1009      0.0003  0.0137  0.1950
