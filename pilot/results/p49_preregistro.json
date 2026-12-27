@@ -1,0 +1,70 @@
+{
+ "id": "p49",
+ "titulo": "Predecir el retorno residual y promediar dos carteras neutrales a factores (CPZ)",
+ "fecha_preregistro": "2026-12-24",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de los brazos nuevos. Visto: solo ejecuciones con rentabilidades barajadas entre acciones, rotación, costes y pesos.",
+ "conocido_de_antes": [
+  "V0 en CPZ (p46): Sharpe neto 1,42 en 1967-86, 0,88 en 1987-2000 y 0,40 en 2001-11",
+  "modelos entrenados en CPZ con objetivo neutral a beta (p47): más IC en 2012-2026 pero no más neto",
+  "IC y modelos del TFM sobre CPZ",
+  "competición JKP: los primeros usan objetivo residual y varias carteras"
+ ],
+ "hipotesis": "un modelo entrenado con el retorno que queda tras quitar factores comunes, invertido en carteras neutrales a esos factores, aporta rentabilidad que p32 no tiene",
+ "datos": {
+  "panel": "CPZ mensual 1967-01..2011-12, empresas reenlazadas entre tramos",
+  "aprende": "1.000 mayores cada mes",
+  "invierte": "500 mayores",
+  "prediccion": "1977-2011, reentrenando cada enero con todo lo anterior",
+  "desarrollo": "1977-1986: solo elige theta de cada brazo y el peso por riesgo de la mezcla",
+  "decision": "1987-2011 (300 meses)",
+  "coste": "10 pb por dólar negociado"
+ },
+ "brazos": {
+  "V0": "p32 llevado a CPZ",
+  "M (principal)": "26 características disponibles también en el motor 2012-2026; dos libros B1 (factores estadísticos) y B2 (componentes de características); media de ridge y LightGBM",
+  "MEZCLA": "V0 y M a igual riesgo: la cartera que se usaría",
+  "V0RES": "puntuación de V0 en las carteras de M (efecto de la construcción)",
+  "BRUTO": "mismos modelos sin residualizar (efecto del objetivo)",
+  "M46": "descriptivo: 46 características",
+  "MSINREV": "descriptivo: sin reversión a un mes"
+ },
+ "parametros": {
+  "fijos": "LightGBM de p47 (300 árboles, 8 hojas, tasa 0,03), ridge 0,02, ventana de 60 meses, número de factores por Marchenko-Pastur, tope 1,5 %, banda 0,05 %",
+  "ajustado": "theta en {0,25; 0,5; 1}, solo con 1977-1986"
+ },
+ "filtro_todo": [
+  "alfa neta de M frente a V0 con t de Newey-West >= 2 en 1987-2011",
+  "MEZCLA mejora el Sharpe neto de V0 en 2001-2011",
+  "Sharpe neto de MEZCLA >= 0,60 en 2001-2011"
+ ],
+ "decision": {
+  "PASA": "se preregistra aparte, sin cambiar nada, una única ejecución de MEZCLA en 2012-2026 (muestra ya usada) y seguimiento en demo",
+  "NO_AYUDA": "en otro caso; no se prueban variantes de esta idea en CPZ"
+ },
+ "potencia": {
+  "error_dif_sharpe": "hasta 0,32 frente a V0 (barajado, sin correlación entre carteras); por eso el criterio es la aportación (alfa) y no superar a V0",
+  "minimo_detectable": "una razón de información de unos 0,56 da un 80 % de probabilidad de t >= 2",
+  "umbral_0,60": "en 11 años el error de un Sharpe es de unos 0,30: el umbral puede fallar en los dos sentidos"
+ },
+ "pruebas": {
+  "informacion_futura": "alterar todo desde 1995-06 no cambia las carteras hasta esa fecha (0)",
+  "barajado": "Sharpe bruto entre -0,25 y 0,12; IC entre -0,0009 y 0,0012",
+  "neutralidad": "mercado y beta 1e-16"
+ },
+ "avisos": [
+  "CPZ no es una muestra virgen y las características se publicaron en parte durante la prueba",
+  "la señal y la compra usan el mismo cierre: infla la reversión; MSINREV mide cuánto",
+  "CPZ es mensual: los factores estadísticos salen de 60 meses, no de datos diarios como en la competición",
+  "las rentabilidades de CPZ son de empresas con datos completos; puede faltar parte de las bajas",
+  "techo externo: 0,6-0,8 bruto en mega caps 2003-2024 con 132 características (Cramer y otros, 2026)",
+  "se retira el horizonte de 6-12 meses: en modelos que miran cada acción por separado la señal cae con el plazo en mega caps (mismo artículo)",
+  "aunque pase, es un resultado de 1987-2011; la señal ha decaído desde entonces"
+ ],
+ "codigo": {
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "fecha": "2026-12-26 08:15 UTC",
+ "que": "se ejecuta la etapa 2 aunque la etapa 1 no pasó (p 0,22 frente a 0,025)",
+ "quien": "petición expresa del usuario, contra el plan congelado y la recomendación",
+ "escrito": "antes de ver ningún resultado de la etapa 2",
+ "condiciones": "las de la etapa 2 del preregistro, sin cambios",
+ "valor": "exploratoria: aunque cumpla las condiciones no equivale a un PASA del plan; como mucho, seguimiento en demo sin dinero",
+ "cuenta": "suma como prueba número 32 en 2012-2026",
+ "codigo": {
+  "src/p73_excepcion.py": "1cc2092d4e801d593d4a1e106e526a332b9dea87a8458c5bbd3043e24e7ae998",
+  "src/p73_completa.py": "528dce2f27284d10bddea3fea1b9a3c74988be52e68b721f74143d72de770a68"
+ }
+}

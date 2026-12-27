@@ -1,0 +1,91 @@
+{
+ "enlace": {
+  "tickers con precio en 2012-2016": 603,
+  "enlazados": 394,
+  "error típico de la rentabilidad mensual (mediana)": 0.00015570359055545066,
+  "repetidos": 1
+ },
+ "universo": {
+  "filas nuestras enlazadas": 0.6802023324434453,
+  "filas nuestras presentes en CPZ ese mes": 0.658599128846424,
+  "nuestras que están entre las 500 mayores de CPZ": 0.6215048475481242,
+  "500 de CPZ que tenemos": 0.5986779661016949
+ },
+ "escalera": {
+  "CPZ": {
+   "con CPZ": 1.0,
+   "con el escalón anterior": 1.0
+  },
+  "nuestra base": {
+   "con CPZ": 0.6068606775264068,
+   "con el escalón anterior": 0.6068606775264068
+  },
+  "+ un día más tarde": {
+   "con CPZ": 0.5634073801783056,
+   "con el escalón anterior": 0.9712646985949538
+  },
+  "+ beta real": {
+   "con CPZ": 0.5522194544603056,
+   "con el escalón anterior": 0.998196206500773
+  },
+  "+ neutral a sector": {
+   "con CPZ": 0.416413458071253,
+   "con el escalón anterior": 0.8390819339409493
+  },
+  "+ 13 temas y 42 características": {
+   "con CPZ": 0.45964688479978155,
+   "con el escalón anterior": 0.8487025702992863
+  },
+  "p32 (100/100, costes)": {
+   "con CPZ": 0.38591410339572063,
+   "con el escalón anterior": 0.9274257997462322
+  }
+ },
+ "descomposicion": {
+  "CPZ, sus 500": {
+   "CPZ, sus 500": 1.0,
+   "CPZ, empresas comunes": 0.8755358504667708,
+   "nuestras características, empresas comunes": 0.6844173126367101,
+   "nuestra base completa": 0.631714030670087
+  },
+  "CPZ, empresas comunes": {
+   "CPZ, sus 500": 0.8755358504667708,
+   "CPZ, empresas comunes": 1.0,
+   "nuestras características, empresas comunes": 0.8138001152907206,
+   "nuestra base completa": 0.7775899731181093
+  },
+  "nuestras características, empresas comunes": {
+   "CPZ, sus 500": 0.6844173126367101,
+   "CPZ, empresas comunes": 0.8138001152907206,
+   "nuestras características, empresas comunes": 1.0,
+   "nuestra base completa": 0.8680367712904699
+  },
+  "nuestra base completa": {
+   "CPZ, sus 500": 0.631714030670087,
+   "CPZ, empresas comunes": 0.7775899731181093,
+   "nuestras características, empresas comunes": 0.8680367712904699,
+   "nuestra base completa": 1.0
+  }
+ },
+ "compuesto_con_JKP": {
+  "CPZ, sus 500": 0.6915122558898761,
+  "CPZ, empresas comunes": 0.6454829701286733,
+  "nuestras características, empresas comunes": 0.7015035769994813,
+  "nuestra base completa": 0.6853471316444905,
+  "JKP": 1.0
+ },
+ "ausentes_CPZ_por_sector": {
+  "BusEq": 0.8765432098765432,
+  "Chems": 0.9545454545454546,
+  "Durbl": 0.8,
+  "Enrgy": 0.7894736842105263,
+  "Hlth": 0.8043478260869565,
+  "Manuf": 0.8367346938775511,
+  "Money": 0.14,
+  "NoDur": 0.7804878048780488,
+  "Other": 0.6875,
+  "Shops": 0.953125,
+  "Telcm": 0.8260869565217391,
+  "Utils": 0.05555555555555555
+ }
+}

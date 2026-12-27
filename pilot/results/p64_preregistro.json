@@ -1,0 +1,82 @@
+{
+ "id": "p64",
+ "titulo": "Posiciones cortas por acción como tema nuevo (CPZ + ShortInterest de OSAP)",
+ "fecha_preregistro": "2026-12-25 12:54 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real con esta señal en este motor. Solo se han hecho ejecuciones con el signo de cada mes al azar",
+ "conocido_de_antes": [
+  "OSAP, cartera pública de ShortInterest ponderada por tamaño, bruta: -0,76 en 2017-2020 y 0,70 en 2021-2025",
+  "p55: el grupo de negociación, que incluye cortos, 0,33 y luego -0,36, bruto",
+  "p37 calculó carteras con todas las señales de OSAP en 1990-2025, incluida esta",
+  "p51: IGUAL, neto, 0,69 en 1987-2011; 0,89 en 1987-2003 y 0,22 en 2004-2011",
+  "la idea viene de Vanguard y Man, que mencionan los cortos hoy: no es una idea ciega"
+ ],
+ "hipotesis": "las acciones muy vendidas en corto rinden menos que el resto y eso no está recogido en los 11 temas",
+ "datos": {
+  "universo": "500 mayores de CPZ, 1987-2011 (300 meses); tramo reciente 2004-2011",
+  "senal": "cortos / acciones en circulación, dato de mitad del mes anterior (OSAP, CC BY 4.0); rango gaussiano; sin dato = neutral",
+  "cobertura": "69 % en 1987-2003 (falta casi todo el Nasdaq) y 84 % en 2004-2011",
+  "coste": "10 pb por dólar negociado",
+  "prestamo": "SUPUESTO: 0,3 % anual por lo vendido en corto y 3 % en el 10 % de acciones más vendidas. No es una tarifa de Darwinex",
+  "ritmo": "theta = 1 en todas; no se elige nada",
+  "no_se_mira": "2012-2016 en CPZ ni 2012-2026"
+ },
+ "versiones": {
+  "IGUAL": "referencia, 11 temas a igual peso",
+  "TEMA12 (PRINCIPAL, única que decide)": "IGUAL con 'pocos cortos' como tema número 12, a igual peso",
+  "TEMA12_ROT (control)": "lo mismo con la rotación de la acción, que se parece 0,52 a los cortos",
+  "VETO (descriptiva)": "IGUAL sin comprar el 10 % más vendido en corto",
+  "VETO_ROT (descriptiva)": "el mismo veto con rotación",
+  "CORTOS (descriptiva)": "solo la señal"
+ },
+ "por_que_no_es_VETO": "se había propuesto como uso principal, pero en IGUAL esas compras son solo el 2,9 % de la cartera: para subir 0,10 el Sharpe tendrían que rendir unos 12 puntos anuales menos que el resto. No puede dar la mejora que buscamos",
+ "filtro_todo": [
+  "TEMA12 - IGUAL >= 0,10 de Sharpe, neto de costes y préstamo, 1987-2011",
+  "p < 0,025 (bootstrap por bloques)",
+  "mejora > 0 en 2004-2011",
+  "TEMA12 gana a TEMA12_ROT en 1987-2011"
+ ],
+ "decision": {
+  "PASA": "etapa B: preguntar a FINRA por el uso en un DARWIN y registrarse en su API; después, preregistro aparte y una sola ejecución de p32 con este tema en 2018-2026. Con datos de la web de FINRA no se hace",
+  "NO_PASA": "se cierran las posiciones cortas como señal; no se pasa a VETO, CORTOS, otros cortes, otros pesos ni días para cubrir, y no se piden datos a FINRA"
+ },
+ "potencia": {
+  "error_mejora": {
+   "1987-2011": 0.045,
+   "2004-2011": 0.114
+  },
+  "mejora_verdadera_para_80%": 0.14,
+  "sharpe_que_debe_tener_CORTOS_solo": "aproximadamente 0,65 neto para llegar justo a 0,10; 0,85 para tener un 80 % de probabilidad de pasar",
+  "2004-2011": "solo se pide el signo: si la señal no valiera nada, saldría positivo la mitad de las veces"
+ },
+ "pruebas": {
+  "IGUAL frente al motor de p49": "1,7e-17",
+  "neutralidad_mercado_y_beta": "3e-16",
+  "senal_plantada": "la mejora crece con la prima plantada (0,045 y 0,099) y más que en el control (0,017 y 0,040)",
+  "parecido_CORTOS_IGUAL": {
+   "1987-2003": 0.15,
+   "2004-2011": 0.07
+  }
+ },
+ "avisos": [
+  "1987-2011 ya se ha usado en p49-p58: no es una muestra virgen; por eso p < 0,025",
+  "el artículo original usa 1976-1993: parte de la muestra lo favorece",
+  "TEMA12 vende más acciones ya muy vendidas (7,8 % de la cartera frente a 4,8 %)",
+  "OSAP mide sobre datos de Compustat; en vivo se usarían los de FINRA",
+  "aunque pase, una mejora de 0,10 no lleva p32 de 0,25 a 0,60",
+  "lo más probable es que no pase"
+ ],
+ "cuenta_de_pruebas": "no usa 2012-2026; siguen 29 confirmatorias. La etapa B sería la número 30",
+ "codigo": {
+  "src/p64_cortos.py": "76cbd25ef6977f33fa31e90291c409d0b94d24f343c7517ceb0ac345e40a016c",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/raw/osap_firma/cortos.parquet": "2832cae27ec541121c20330ae1963d5f7295e5a8d858799876ce9067ed796ea0",
+  "data/processed/p56/enlace.parquet": "b23e23a168454be8612c00f522568c3b606c8edf9d7e28d7a7c4d935ad3a34e2"
+ }
+}

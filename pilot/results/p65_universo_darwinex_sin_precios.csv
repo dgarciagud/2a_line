@@ -1,0 +1,666 @@
+asset,ticker,nombre,bolsa,cik,en_panel_p32,antes_S&P500,puesto_tamano,sic,actividad,estado,corto_permitido,margen_CFD_%,ficha_SEC,fundamentales_SEC
+AAPL,AAPL,Apple Inc,NASDAQ,320193,True,False,1.0,3571.0,Electronic Computers,CA,True,20.0,True,True
+GOOGL,GOOGL,Alphabet Inc Class A,NASDAQ,1652044,True,False,2.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,True
+GOOG,GOOG,Alphabet Inc Class C,NASDAQ,1652044,True,False,2.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,True
+MSFT,MSFT,Microsoft Corp,NASDAQ,789019,True,False,3.0,7372.0,Services-Prepackaged Software,WA,True,20.0,True,True
+NVDA,NVDA,NVIDIA Corporation,NASDAQ,1045810,True,False,4.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+AMZN,AMZN,"Amazon.com, Inc.",NASDAQ,1018724,True,False,5.0,5961.0,Retail-Catalog & Mail-Order Houses,DE,True,20.0,True,True
+AVGO,AVGO,Broadcom Inc,NASDAQ,1730168,True,False,7.0,3674.0,Semiconductors & Related Devices,,True,20.0,True,True
+META,META,"Meta Platforms, Inc. Common Stock",NASDAQ,1326801,True,False,8.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,True
+TSLA,TSLA,Tesla Inc,NASDAQ,1318605,True,False,9.0,3711.0,Motor Vehicles & Passenger Car Bodies,TX,True,20.0,True,True
+LLY,LLY,Eli Lilly And Co,NYSE,59478,True,False,10.0,2834.0,Pharmaceutical Preparations,IN,True,20.0,True,True
+WMT,WMT,Walmart Inc,NASDAQ,104169,True,False,11.0,5331.0,Retail-Variety Stores,DE,True,20.0,True,True
+MU,MU,"Micron Technology, Inc.",NASDAQ,723125,True,False,12.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+JPM,JPM,JPMorgan Chase & Co,NYSE,19617,True,False,13.0,6021.0,National Commercial Banks,DE,True,20.0,True,True
+AMD,AMD,Advanced Micro Devices Inc,NASDAQ,2488,True,False,14.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+XOM,XOM,ExxonMobil Holdings Corp,NYSE,2115436,True,False,15.0,2911.0,Petroleum Refining,TX,True,20.0,True,True
+JNJ,JNJ,Johnson & Johnson,NYSE,200406,True,False,16.0,2834.0,Pharmaceutical Preparations,NJ,True,20.0,True,True
+MA,MA,Mastercard Inc,NYSE,1141391,True,False,17.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+CSCO,CSCO,Cisco Systems Inc,NASDAQ,858877,True,False,19.0,3576.0,Computer Communications Equipment,DE,True,20.0,True,True
+ABBV,ABBV,AbbVie Inc,NYSE,1551152,True,False,20.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,True
+COST,COST,Costco Wholesale Corporation,NASDAQ,909832,True,False,21.0,5331.0,Retail-Variety Stores,WA,True,20.0,True,True
+CVX,CVX,Chevron Corp,NYSE,93410,True,False,22.0,2911.0,Petroleum Refining,DE,True,20.0,True,True
+PANW,PANW,Palo Alto Networks Inc,NASDAQ,1327567,True,False,23.0,3577.0,"Computer Peripheral Equipment, NEC",DE,True,20.0,True,True
+PG,PG,Procter & Gamble Co,NYSE,80424,True,False,24.0,2840.0,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",OH,True,20.0,True,True
+KO,KO,Coca-Cola Co,NYSE,21344,True,False,25.0,2080.0,Beverages,DE,True,20.0,True,True
+ORCL,ORCL,Oracle Corporation,NYSE,1341439,True,False,26.0,7372.0,Services-Prepackaged Software,,True,20.0,True,True
+GE,GE,General Electric Co,NYSE,40545,True,False,27.0,3600.0,Electronic & Other Electrical Equipment (No Computer Equip),NY,True,20.0,True,True
+MRK,MRK,Merck & Co Inc,NYSE,310158,True,False,28.0,2834.0,Pharmaceutical Preparations,NJ,True,20.0,True,True
+HD,HD,Home Depot Inc,NYSE,354950,True,False,29.0,5211.0,Retail-Lumber & Other Building Materials Dealers,DE,True,20.0,True,True
+BAC,BAC,Bank of America Corp,NYSE,70858,True,False,30.0,6021.0,National Commercial Banks,DE,True,20.0,True,True
+UNH,UNH,UnitedHealth Group Inc,NYSE,731766,True,False,31.0,6324.0,Hospital & Medical Service Plans,DE,True,20.0,True,True
+INTC,INTC,Intel Corp,NASDAQ,50863,True,False,33.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+ANET,ANET,Arista Networks Inc,NYSE,1596532,True,False,34.0,3576.0,Computer Communications Equipment,DE,True,20.0,True,True
+PM,PM,Philip Morris International Inc.,NYSE,1413329,True,False,35.0,2111.0,Cigarettes,VA,True,20.0,True,True
+RTX,RTX,RTX Corp,NYSE,101829,True,False,36.0,3724.0,Aircraft Engines & Engine Parts,DE,True,20.0,True,True
+TMO,TMO,Thermo Fisher Scientific Inc.,NYSE,97745,True,False,37.0,3829.0,"Measuring & Controlling Devices, NEC",DE,True,20.0,True,True
+CAT,CAT,Caterpillar Inc,NYSE,18230,True,False,38.0,3531.0,Construction Machinery & Equip,DE,True,20.0,True,True
+NFLX,NFLX,"Netflix, Inc.",NASDAQ,1065280,True,False,39.0,7841.0,Services-Video Tape Rental,DE,True,20.0,True,True
+IBM,IBM,International Business Machines Corp,NYSE,51143,True,False,40.0,3570.0,Computer & office Equipment,NY,True,20.0,True,True
+TXN,TXN,Texas Instruments Incorporated,NASDAQ,97476,True,False,41.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+CRWD,CRWD,Crowdstrike Holdings Inc,NASDAQ,1535527,True,False,42.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+MS,MS,Morgan Stanley,NYSE,895421,True,False,43.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,True
+AMGN,AMGN,"Amgen, Inc.",NASDAQ,318154,True,False,44.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,True
+WFC,WFC,Wells Fargo & Co,NYSE,72971,True,False,45.0,6021.0,National Commercial Banks,DE,True,20.0,True,True
+DELL,DELL,Dell Technologies Inc,NYSE,1571996,True,False,46.0,3571.0,Electronic Computers,TX,True,20.0,True,True
+GS,GS,Goldman Sachs Group Inc,NYSE,886982,True,False,47.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,True
+AMAT,AMAT,"Applied Materials, Inc.",NASDAQ,6951,True,False,48.0,3674.0,Semiconductors & Related Devices,DC,True,20.0,True,True
+DIS,DIS,Walt Disney Co,NYSE,1744489,True,False,50.0,7990.0,Services-Miscellaneous Amusement & Recreation,DE,True,20.0,True,True
+LRCX,LRCX,Lam Research Corporation,NASDAQ,707549,True,False,51.0,3559.0,"Special Industry Machinery, NEC",DE,True,20.0,True,True
+VZ,VZ,Verizon Communications Inc,NYSE,732712,True,False,53.0,4813.0,Telephone Communications (No Radiotelephone),DE,True,20.0,True,True
+AXP,AXP,American Express Co,NYSE,4962,True,False,54.0,6199.0,Finance Services,NY,True,20.0,True,True
+GILD,GILD,"Gilead Sciences, Inc.",NASDAQ,882095,True,False,55.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,True
+APH,APH,Amphenol Corp,NYSE,820313,True,False,57.0,3678.0,Electronic Connectors,DE,True,20.0,True,True
+PEP,PEP,"PepsiCo, Inc.",NASDAQ,77476,True,False,58.0,2080.0,Beverages,NC,True,20.0,True,True
+BLK,BLK,"BlackRock, Inc.",NYSE,2012383,True,False,59.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,True
+ABT,ABT,Abbott Laboratories,NYSE,1800,True,False,60.0,2834.0,Pharmaceutical Preparations,IL,True,20.0,True,True
+TMUS,TMUS,T-Mobile Us Inc,NASDAQ,1283699,True,False,61.0,4812.0,Radiotelephone Communications,DE,True,20.0,True,True
+KLAC,KLAC,KLA-Tencor Corp,NASDAQ,319201,True,False,62.0,3827.0,Optical Instruments & Lenses,DE,True,20.0,True,True
+QCOM,QCOM,"QUALCOMM, Inc.",NASDAQ,804328,True,False,63.0,3663.0,Radio & Tv Broadcasting & Communications Equipment,DE,True,20.0,True,True
+NEE,NEE,NextEra Energy Inc,NYSE,753308,True,False,64.0,4911.0,Electric Services,FL,True,20.0,True,True
+ADI,ADI,"Analog Devices, Inc.",NASDAQ,6281,True,False,65.0,3674.0,Semiconductors & Related Devices,MA,True,20.0,True,True
+DE,DE,Deere & Company,NYSE,315189,True,False,66.0,3523.0,Farm Machinery & Equipment,DE,True,20.0,True,True
+UNP,UNP,Union Pacific Corporation,NYSE,100885,True,False,67.0,4011.0,"Railroads, Line-Haul Operating",UT,True,20.0,True,True
+DHR,DHR,Danaher Corporation,NYSE,313616,True,False,69.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",DE,True,20.0,True,True
+SCHW,SCHW,Charles Schwab Corporation Common Stock,NYSE,316709,True,False,70.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,True
+T,T,AT&T Inc.,NYSE,732717,True,False,71.0,4813.0,Telephone Communications (No Radiotelephone),DE,True,20.0,True,True
+COP,COP,ConocoPhillips,NYSE,1163165,True,False,72.0,2911.0,Petroleum Refining,DE,True,20.0,True,True
+TJX,TJX,TJX Companies Inc,NYSE,109198,True,False,73.0,5651.0,Retail-Family Clothing Stores,DE,True,20.0,True,True
+PFE,PFE,Pfizer Inc,NYSE,78003,True,False,74.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,True
+ISRG,ISRG,"Intuitive Surgical, Inc.",NASDAQ,1035267,True,False,75.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",DE,True,20.0,True,True
+FTNT,FTNT,Fortinet Inc,NASDAQ,1262039,True,False,76.0,3577.0,"Computer Peripheral Equipment, NEC",DE,True,20.0,True,True
+LMT,LMT,Lockheed Martin Corporation,NYSE,936468,True,False,77.0,3760.0,Guided Missiles & Space Vehicles & Parts,MD,True,20.0,True,True
+MRVL,MRVL,Marvell Technology Inc,NASDAQ,1835632,True,False,79.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+CB,CB,Chubb Ltd,NYSE,896159,True,False,80.0,6331.0,"Fire, Marine & Casualty Insurance",V8,True,20.0,True,True
+ACN,ACN,Accenture Plc,NYSE,1467373,True,False,82.0,7389.0,"Services-Business Services, NEC",L2,True,20.0,True,True
+SPGI,SPGI,S&P Global Inc,NYSE,64040,True,False,83.0,7320.0,"Services-Consumer Credit Reporting, Collection Agencies",NY,True,20.0,True,True
+WDC,WDC,Western Digital Corp,NASDAQ,106040,True,False,84.0,3572.0,Computer Storage Devices,DE,True,20.0,True,True
+PGR,PGR,Progressive Corp,NYSE,80661,True,False,85.0,6331.0,"Fire, Marine & Casualty Insurance",OH,True,20.0,True,True
+VRTX,VRTX,Vertex Pharmaceuticals Incorporated,NASDAQ,875320,True,False,86.0,2834.0,Pharmaceutical Preparations,MA,True,20.0,True,True
+ETN,ETN,Eaton Corporation PLC,NYSE,1551182,True,False,87.0,3590.0,Misc Industrial & Commercial Machinery & Equipment,,True,20.0,True,True
+MO,MO,Altria Group Inc,NYSE,764180,True,False,88.0,2111.0,Cigarettes,VA,True,20.0,True,True
+BA,BA,Boeing Co,NYSE,12927,True,False,89.0,3721.0,Aircraft,DE,True,20.0,True,True
+PLD,PLD,Prologis Inc,NYSE,1045609,True,False,90.0,6798.0,Real Estate Investment Trusts,MD,True,20.0,True,True
+MCK,MCK,McKesson Corporation,NYSE,927653,True,False,91.0,5122.0,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",DE,True,20.0,True,True
+UBER,UBER,Uber Technologies Inc,NYSE,1543151,True,False,92.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+ADP,ADP,Automatic Data Processing,NASDAQ,8670,True,False,93.0,7374.0,Services-Computer Processing & Data Preparation,DE,True,20.0,True,True
+CRM,CRM,Salesforce Inc,NYSE,1108524,True,False,94.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+LOW,LOW,"Lowe's Companies, Inc.",NYSE,60667,True,False,95.0,5211.0,Retail-Lumber & Other Building Materials Dealers,NC,True,20.0,True,True
+SBUX,SBUX,Starbucks Corporation,NASDAQ,829224,True,False,96.0,5810.0,Retail-Eating & Drinking Places,WA,True,20.0,True,True
+PH,PH,Parker-Hannifin Corp,NYSE,76334,True,False,97.0,3490.0,Miscellaneous Fabricated Metal Products,OH,True,20.0,True,True
+MDT,MDT,Medtronic Plc,NYSE,1613103,True,False,99.0,3845.0,Electromedical & Electrotherapeutic Apparatus,,True,20.0,True,True
+BMY,BMY,Bristol-Myers Squibb Co,NYSE,14272,True,False,100.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,True
+CME,CME,CME Group Inc,NASDAQ,1156375,True,False,101.0,6200.0,"Security & Commodity Brokers, Dealers, Exchanges & Services",DE,True,20.0,True,True
+SYK,SYK,Stryker Corporation,NYSE,310764,True,False,102.0,3841.0,Surgical & Medical Instruments & Apparatus,MI,True,20.0,True,True
+BKNG,BKNG,Booking Holdings Inc,NASDAQ,1075531,True,False,103.0,4700.0,Transportation Services,DE,True,20.0,True,True
+NEM,NEM,Newmont Mining Corp,NYSE,1164727,True,False,104.0,1040.0,Gold and Silver Ores,DE,True,20.0,True,True
+REGN,REGN,Regeneron Pharmaceuticals Inc,NASDAQ,872589,True,False,105.0,2834.0,Pharmaceutical Preparations,NY,True,20.0,True,True
+HCA,HCA,HCA Healthcare Inc,NYSE,860730,True,False,107.0,8062.0,"Services-General Medical & Surgical Hospitals, NEC",,True,20.0,True,True
+SO,SO,Southern Co,NYSE,92122,True,False,108.0,4911.0,Electric Services,DE,True,20.0,True,True
+MAR,MAR,Marriott International Inc,NASDAQ,1048286,True,False,111.0,7011.0,Hotels & Motels,DE,True,20.0,True,True
+COF,COF,Capital One Financial Corp.,NYSE,927628,True,False,112.0,6021.0,National Commercial Banks,DE,True,20.0,True,True
+GD,GD,General Dynamics Corporation,NYSE,40533,True,False,113.0,3730.0,Ship & Boat Building & Repairing,DE,True,20.0,True,True
+CVS,CVS,CVS Health Corp,NYSE,64803,True,False,114.0,5912.0,Retail-Drug Stores and Proprietary Stores,DE,True,20.0,True,True
+VLO,VLO,Valero Energy Corporation,NYSE,1035002,True,False,115.0,2911.0,Petroleum Refining,DE,True,20.0,True,True
+MRSH,MRSH,"Marsh & McLennan Companies, Inc.",NYSE,62709,True,False,116.0,6411.0,"Insurance Agents, Brokers & Service",DE,True,20.0,True,True
+ICE,ICE,Intercontinental Exchange Inc,NYSE,1571949,True,False,117.0,6200.0,"Security & Commodity Brokers, Dealers, Exchanges & Services",DE,True,20.0,True,True
+MRNA,MRNA,Moderna Inc,NASDAQ,1682852,True,False,118.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,True
+PWR,PWR,Quanta Services Inc,NYSE,1050915,True,False,119.0,1731.0,Electrical Work,DE,True,20.0,True,True
+DUK,DUK,Duke Energy Corp,NYSE,1326160,True,False,120.0,4931.0,Electric & Other Services Combined,DE,True,20.0,True,True
+MPC,MPC,Marathon Petroleum Corp,NYSE,1510295,True,False,121.0,2911.0,Petroleum Refining,DE,True,20.0,True,True
+HWM,HWM,Howmet Aerospace Inc,NYSE,4281,True,False,123.0,3350.0,Rolling Drawing & Extruding of  Nonferrous Metals,DE,True,20.0,True,True
+UPS,UPS,"United Parcel Service, Inc.",NYSE,1090727,True,False,125.0,4210.0,Trucking & Courier Services (No Air),DE,True,20.0,True,True
+CMCSA,CMCSA,Comcast Corporation,NASDAQ,1166691,True,False,126.0,4841.0,Cable & Other Pay Television Services,PA,True,20.0,True,True
+MMM,MMM,3M Co,NYSE,66740,True,False,127.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+WM,WM,"Waste Management, Inc.",NYSE,823768,True,False,128.0,4953.0,Refuse Systems,DE,True,20.0,True,True
+BNY,BNY,Bank of New York Mellon Corp,NYSE,1390777,True,False,129.0,6022.0,State Commercial Banks,DE,True,20.0,True,True
+AMT,AMT,American Tower Corp,NYSE,1053507,True,False,130.0,6798.0,Real Estate Investment Trusts,DE,True,20.0,True,True
+MSI,MSI,Motorola Solutions Inc,NYSE,68505,True,False,131.0,3663.0,Radio & Tv Broadcasting & Communications Equipment,DE,True,20.0,True,True
+GLW,GLW,Corning Incorporated,NYSE,24741,True,False,132.0,3357.0,Drawing & Insulating of  Nonferrous Wire,NY,True,20.0,True,True
+WMB,WMB,Williams Companies Inc,NYSE,107263,True,False,133.0,4922.0,Natural Gas Transmission,DE,True,20.0,True,True
+CSX,CSX,CSX Corporation,NYSE,277948,True,False,134.0,4011.0,"Railroads, Line-Haul Operating",VA,True,20.0,True,True
+CTAS,CTAS,Cintas Corp,NASDAQ,723254,True,False,135.0,2320.0,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",WA,True,20.0,True,True
+EMR,EMR,Emerson Electric Co.,NYSE,32604,True,False,136.0,3600.0,Electronic & Other Electrical Equipment (No Computer Equip),MO,True,20.0,True,True
+MNST,MNST,Monster Beverage Corp,NASDAQ,865752,True,False,137.0,2086.0,Bottled & Canned Soft Drinks & Carbonated Waters,,True,20.0,True,True
+BX,BX,Blackstone Group Inc/The,NYSE,1393818,True,False,138.0,6282.0,Investment Advice,DE,True,20.0,True,True
+ECL,ECL,Ecolab Inc,NYSE,31462,True,False,139.0,2840.0,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",DE,True,20.0,True,True
+JCI,JCI,Johnson Controls International PLC,NYSE,833444,True,False,140.0,3585.0,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,L2,True,20.0,True,True
+KKR,KKR,KKR & Co Inc,NYSE,1404912,True,False,141.0,6282.0,Investment Advice,,True,20.0,True,True
+SHW,SHW,Sherwin-Williams Co,NYSE,89800,True,False,142.0,5200.0,"Retail-Building Materials, Hardware, Garden Supply",OH,True,20.0,True,True
+ELV,ELV,Elevance Health Inc,NYSE,1156039,True,False,143.0,6324.0,Hospital & Medical Service Plans,IN,True,20.0,True,True
+MCO,MCO,Moody's Corp,NYSE,1059556,True,False,144.0,7320.0,"Services-Consumer Credit Reporting, Collection Agencies",DE,True,20.0,True,True
+USB,USB,U.S. Bancorp,NYSE,36104,True,False,145.0,6021.0,National Commercial Banks,DE,True,50.0,True,True
+NOW,NOW,ServiceNow Inc,NYSE,1373715,True,False,146.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+RCL,RCL,Royal Caribbean Group,NYSE,884887,True,False,147.0,4400.0,Water Transportation,,True,20.0,True,True
+NOC,NOC,Northrop Grumman Corporation,NYSE,1133421,True,False,148.0,3812.0,"Search, Detection, Navigation, Guidance, Aeronautical Sys",,True,20.0,True,True
+ADBE,ADBE,Adobe Systems Incorporated,NASDAQ,796343,True,False,149.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+SNPS,SNPS,Synopsys Inc,NASDAQ,883241,True,False,150.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+MDLZ,MDLZ,MONDELEZ INTERNATIONAL INC Common Stock,NASDAQ,1103982,True,False,151.0,2000.0,Food and Kindred Products,IL,True,20.0,True,True
+PNC,PNC,PNC Financial Services Group Inc,NYSE,713676,True,False,152.0,6021.0,National Commercial Banks,PA,True,20.0,True,True
+ITW,ITW,Illinois Tool Works Inc.,NYSE,49826,True,False,153.0,3560.0,General Industrial Machinery & Equipment,DE,True,20.0,True,True
+HLT,HLT,Hilton Hotels Corporation Common Stock,NASDAQ,1585689,True,False,154.0,7011.0,Hotels & Motels,DE,True,20.0,True,True
+TRV,TRV,Travelers Cos Inc,NYSE,86312,True,False,155.0,6331.0,"Fire, Marine & Casualty Insurance",MN,True,20.0,True,True
+GM,GM,General Motors Company,NASDAQ,1467858,True,False,158.0,3711.0,Motor Vehicles & Passenger Car Bodies,,True,20.0,True,True
+CDNS,CDNS,Cadence Design Systems Inc,NASDAQ,813672,True,False,159.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+EOG,EOG,EOG Resources Inc,NYSE,821189,True,False,160.0,1311.0,Crude Petroleum & Natural Gas,DE,True,20.0,True,True
+CL,CL,Colgate-Palmolive Company,NYSE,21665,True,False,161.0,2844.0,"Perfumes, Cosmetics & Other Toilet Preparations",DE,True,20.0,True,True
+INTU,INTU,Intuit Inc.,NASDAQ,896878,True,False,162.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+KMI,KMI,Kinder Morgan Inc,NYSE,1506307,True,False,163.0,4922.0,Natural Gas Transmission,DE,True,20.0,True,True
+RSG,RSG,Republic Services Inc,NYSE,1060391,True,False,164.0,4953.0,Refuse Systems,DE,True,20.0,True,True
+NSC,NSC,Norfolk Southern Corp.,NYSE,702165,True,False,165.0,4011.0,"Railroads, Line-Haul Operating",VA,True,20.0,True,True
+HON,HON,Honeywell International Inc.,NASDAQ,773840,True,False,166.0,3724.0,Aircraft Engines & Engine Parts,DE,True,20.0,True,True
+DDOG,DDOG,Datadog Inc,NASDAQ,1561550,True,False,167.0,7372.0,Services-Prepackaged Software,NV,True,20.0,True,True
+AJG,AJG,Arthur J Gallagher & Co,NYSE,354190,True,False,168.0,6411.0,"Insurance Agents, Brokers & Service",DE,True,20.0,True,True
+FCX,FCX,Freeport-McMoRan Inc,NYSE,831259,True,False,169.0,1000.0,Metal Mining,DE,True,20.0,True,True
+FDX,FDX,FedEx Corporation,NYSE,1048911,True,False,170.0,4513.0,Air Courier Services,DE,True,20.0,True,True
+SPG,SPG,Simon Property Group Inc,NYSE,1063761,True,False,171.0,6798.0,Real Estate Investment Trusts,IN,True,20.0,True,True
+ORLY,ORLY,O'Reilly Automotive Inc,NASDAQ,898173,True,False,172.0,5531.0,Retail-Auto & Home Supply Stores,,True,20.0,True,True
+TGT,TGT,Target Corporation,NYSE,27419,True,False,173.0,5331.0,Retail-Variety Stores,MN,True,20.0,True,True
+TDG,TDG,TransDigm Group Inc,NYSE,1260221,True,False,175.0,3728.0,"Aircraft Parts & Auxiliary Equipment, NEC",DE,True,20.0,True,True
+URI,URI,United Rentals Inc,NYSE,1067701,True,False,177.0,7359.0,"Services-Equipment Rental & Leasing, NEC",DE,True,20.0,True,True
+MPWR,MPWR,Monolithic Power Systems Inc,NASDAQ,1280452,True,False,178.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+AON,AON,Aon PLC,NYSE,315293,True,False,180.0,6411.0,"Insurance Agents, Brokers & Service",L2,True,20.0,True,True
+CI,CI,The Cigna Group,NYSE,1739940,True,False,181.0,6324.0,Hospital & Medical Service Plans,DE,True,20.0,True,True
+SLB,SLB,SLB Ltd,NYSE,87347,True,False,182.0,1389.0,"Oil & Gas Field Services, NEC",P8,True,20.0,True,True
+AEP,AEP,American Electric Power Company Inc,NASDAQ,4904,True,False,183.0,4911.0,Electric Services,NY,True,20.0,True,True
+COR,COR,AmerisourceBergen Corp,NYSE,1140859,True,False,184.0,5122.0,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",DE,True,20.0,True,True
+BSX,BSX,Boston Scientific Corporation,NYSE,885725,True,False,186.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+TRGP,TRGP,Targa Resources Corp,NYSE,1389170,True,False,187.0,4922.0,Natural Gas Transmission,,True,20.0,True,True
+GWW,GWW,W W Grainger Inc,NYSE,277135,True,False,188.0,5000.0,Wholesale-Durable Goods,IL,True,20.0,True,True
+HPE,HPE,Hewlett Packard Enterprise Co,NYSE,1645590,True,False,189.0,3570.0,Computer & office Equipment,DE,True,20.0,True,True
+APD,APD,"Air Products & Chemicals, Inc.",NYSE,2969,True,False,190.0,2810.0,Industrial Inorganic Chemicals,DE,True,20.0,True,True
+ALL,ALL,Allstate Corp,NYSE,899051,True,False,191.0,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+CAH,CAH,Cardinal Health Inc,NYSE,721371,True,False,192.0,5122.0,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",OH,True,20.0,True,True
+NDAQ,NDAQ,Nasdaq Inc,NASDAQ,1120193,True,False,194.0,6200.0,"Security & Commodity Brokers, Dealers, Exchanges & Services",DE,True,20.0,True,True
+CMI,CMI,Cummins Inc.,NYSE,26172,True,False,196.0,3510.0,Engines & Turbines,IN,True,20.0,True,True
+NUE,NUE,Nucor Corp,NYSE,73309,True,False,197.0,3312.0,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",DE,True,20.0,True,True
+ROST,ROST,"Ross Stores, Inc.",NASDAQ,745732,True,False,198.0,5651.0,Retail-Family Clothing Stores,DE,True,20.0,True,True
+PSA,PSA,Public Storage,NYSE,1393311,True,False,200.0,6798.0,Real Estate Investment Trusts,MD,True,20.0,True,True
+EW,EW,Edwards Lifesciences Corp,NYSE,1099800,True,False,201.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",DE,True,20.0,True,True
+FAST,FAST,Fastenal Company,NASDAQ,815556,True,False,202.0,5200.0,"Retail-Building Materials, Hardware, Garden Supply",MN,True,20.0,True,True
+CVNA,CVNA,Carvana Co,NYSE,1690820,True,False,204.0,5500.0,Retail-Auto Dealers & Gasoline Stations,DE,True,20.0,True,True
+D,D,Dominion Energy Inc,NYSE,715957,True,False,205.0,4911.0,Electric Services,VA,True,20.0,True,True
+MET,MET,Metlife Inc,NYSE,1099219,True,False,207.0,6311.0,Life Insurance,DE,True,20.0,True,True
+IDXX,IDXX,IDEXX Laboratories Inc,NASDAQ,874716,True,False,208.0,2835.0,In Vitro & In Vivo Diagnostic Substances,DE,True,20.0,True,True
+BDX,BDX,Becton Dickinson and Co,NYSE,10795,True,False,209.0,3841.0,Surgical & Medical Instruments & Apparatus,NJ,True,20.0,True,True
+AFL,AFL,Aflac Inc,NYSE,4977,True,False,210.0,6321.0,Accident & Health Insurance,GA,True,20.0,True,True
+LITE,LITE,Lumentum Holdings Inc,NASDAQ,1633978,True,False,211.0,3669.0,"Communications Equipment, NEC",DE,True,20.0,True,True
+PCAR,PCAR,PACCAR Inc,NASDAQ,75362,True,False,213.0,3711.0,Motor Vehicles & Passenger Car Bodies,DE,True,20.0,True,True
+DAL,DAL,"Delta Air Lines, Inc.",NYSE,27904,True,False,215.0,4512.0,"Air Transportation, Scheduled",DE,True,20.0,True,True
+AME,AME,AMETEK Inc,NYSE,1037868,True,False,217.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",DE,True,20.0,True,True
+OXY,OXY,Occidental Petroleum Corporation,NYSE,797468,True,False,220.0,1311.0,Crude Petroleum & Natural Gas,DE,True,20.0,True,True
+KEYS,KEYS,Keysight Technologies Inc,NYSE,1601046,True,False,221.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",DE,True,20.0,True,True
+HUM,HUM,Humana Inc,NYSE,49071,True,False,222.0,6324.0,Hospital & Medical Service Plans,DE,True,20.0,True,True
+A,A,Agilent Technologies Inc,NYSE,1090872,True,False,223.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,True
+SRE,SRE,Sempra,NYSE,1032208,True,False,224.0,4932.0,Gas & Other Services Combined,CA,True,20.0,True,True
+F,F,Ford Motor Co,NYSE,37996,True,False,225.0,3711.0,Motor Vehicles & Passenger Car Bodies,DE,True,20.0,True,True
+XEL,XEL,Xcel Energy Inc,NYSE,72903,True,False,226.0,4931.0,Electric & Other Services Combined,MN,True,20.0,True,True
+TFC,TFC,Truist Financial Corp,NYSE,92230,True,False,227.0,6021.0,National Commercial Banks,NC,True,100.0,True,True
+LHX,LHX,L3Harris Technologies Inc,NYSE,202058,True,False,228.0,3812.0,"Search, Detection, Navigation, Guidance, Aeronautical Sys",DE,True,20.0,True,True
+COHR,COHR,Coherent Corp,NYSE,820318,True,False,230.0,3827.0,Optical Instruments & Lenses,PA,True,20.0,True,True
+VST,VST,Vistra Corp,NYSE,1692819,True,False,231.0,4911.0,Electric Services,DE,True,20.0,True,True
+DVN,DVN,Devon Energy Corp,NYSE,1090012,True,False,232.0,1311.0,Crude Petroleum & Natural Gas,DE,True,20.0,True,True
+NKE,NKE,NIKE Inc,NYSE,320187,True,False,233.0,3021.0,Rubber & Plastics Footwear,OR,True,20.0,True,True
+ETR,ETR,Entergy Corp,NYSE,65984,True,False,234.0,4911.0,Electric Services,DE,True,20.0,True,True
+FANG,FANG,Diamondback Energy Inc,NASDAQ,1539838,True,False,237.0,1311.0,Crude Petroleum & Natural Gas,DE,True,20.0,True,True
+WAB,WAB,Westinghouse Air Brake Technol,NYSE,943452,True,False,238.0,3743.0,Railroad Equipment,DE,True,20.0,True,True
+AZO,AZO,"AutoZone, Inc.",NYSE,866787,True,False,239.0,5531.0,Retail-Auto & Home Supply Stores,NV,True,20.0,True,True
+BKR,BKR,Baker Hughes Co,NASDAQ,1701605,True,False,240.0,3533.0,Oil & Gas Field Machinery & Equipment,DE,True,20.0,True,True
+WAT,WAT,Waters Corp,NYSE,1000697,True,False,241.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,True
+PYPL,PYPL,Paypal Holdings Inc,NASDAQ,1633917,True,False,243.0,7389.0,"Services-Business Services, NEC",,True,20.0,True,True
+CMG,CMG,Chipotle Mexican Grill Inc,NYSE,1058090,True,False,245.0,5812.0,Retail-Eating  Places,,True,20.0,True,True
+MSCI,MSCI,MSCI Inc,NYSE,1408198,True,False,247.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+LYV,LYV,Live Nation Entertainment Inc,NYSE,1335258,True,False,248.0,7900.0,Services-Amusement & Recreation Services,DE,True,20.0,True,True
+XYZ,XYZ,"Block, Inc",NYSE,1512673,True,False,249.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+IQV,IQV,Iqvia Holdings Inc,NYSE,1478242,True,False,250.0,8731.0,Services-Commercial Physical & Biological Research,DE,True,20.0,True,True
+ADSK,ADSK,"Autodesk, Inc.",NASDAQ,769397,True,False,252.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+KDP,KDP,Keurig Dr Pepper Inc,NASDAQ,1418135,True,False,253.0,2080.0,Beverages,DE,True,20.0,True,True
+EXC,EXC,Exelon Corporation,NYSE,1109357,True,False,254.0,4931.0,Electric & Other Services Combined,PA,True,20.0,True,True
+YUM,YUM,Yum! Brands Inc,NYSE,1041061,True,False,255.0,5812.0,Retail-Eating  Places,NC,True,20.0,True,True
+BIIB,BIIB,Biogen Inc,NASDAQ,875045,True,False,256.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,True
+VEEV,VEEV,Veeva Systems Inc,NYSE,1393052,True,False,257.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+ROP,ROP,Roper Technologies Inc,NASDAQ,882835,True,False,258.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",DE,True,20.0,True,True
+ROK,ROK,Rockwell Automation,NYSE,1024478,True,False,260.0,3829.0,"Measuring & Controlling Devices, NEC",DE,True,20.0,True,True
+EBAY,EBAY,eBay Inc,NASDAQ,1065088,True,False,262.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+STT,STT,State Street Corp,NYSE,93751,True,False,263.0,6022.0,State Commercial Banks,MA,True,20.0,True,True
+FITB,FITB,Fifth Third Bancorp,NASDAQ,35527,True,False,264.0,6022.0,State Commercial Banks,OH,True,50.0,True,True
+AMP,AMP,Ameriprise Financial Inc,NYSE,820027,True,False,265.0,6282.0,Investment Advice,DE,True,20.0,True,True
+CARR,CARR,Carrier Global Corp,NYSE,1783180,True,False,267.0,3585.0,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,DE,True,20.0,True,True
+WDAY,WDAY,Workday Inc,NYSE,1327811,True,False,269.0,7374.0,Services-Computer Processing & Data Preparation,DE,True,20.0,True,True
+CCL,CCL,Carnival Corp Ltd,NYSE,815097,True,False,270.0,4400.0,Water Transportation,D0,True,20.0,True,True
+KR,KR,Kroger Co,NYSE,56873,True,False,271.0,5411.0,Retail-Grocery Stores,OH,True,20.0,True,True
+NTAP,NTAP,NetApp Inc.,NASDAQ,1002047,True,False,272.0,3572.0,Computer Storage Devices,CA,True,20.0,True,True
+CBRE,CBRE,CBRE Group Inc,NYSE,1138118,True,False,273.0,6500.0,Real Estate,DE,True,20.0,True,True
+MLM,MLM,Martin Marietta Materials Inc,NYSE,916076,True,False,274.0,1400.0,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),NC,True,20.0,True,True
+PAYX,PAYX,Paychex Inc,NASDAQ,723531,True,False,276.0,8700.0,"Services-Engineering, Accounting, Research, Management",DE,True,20.0,True,True
+AIG,AIG,American International Group Inc,NYSE,5272,True,False,277.0,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+TTWO,TTWO,"TAKE-TWO INTERACTIVE SOFTWARE, INC Common Stock",NASDAQ,946581,True,False,279.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+CCI,CCI,Crown Castle Inc,NYSE,1051470,True,False,280.0,6798.0,Real Estate Investment Trusts,DE,True,20.0,True,True
+WEC,WEC,WEC Energy Group Inc,NYSE,783325,True,False,282.0,4931.0,Electric & Other Services Combined,WI,True,20.0,True,True
+SYY,SYY,Sysco Holdings Corp,NYSE,96021,True,False,283.0,5140.0,Wholesale-Groceries & Related Products,DE,True,20.0,True,True
+PRU,PRU,Prudential Financial Inc,NYSE,1137774,True,False,284.0,6311.0,Life Insurance,NJ,True,20.0,True,True
+EL,EL,Estee Lauder Companies Inc,NYSE,1001250,True,False,285.0,2844.0,"Perfumes, Cosmetics & Other Toilet Preparations",DE,True,20.0,True,True
+CIEN,CIEN,Ciena Corp,NYSE,936395,True,False,286.0,3661.0,Telephone & Telegraph Apparatus,MD,True,20.0,True,True
+PEG,PEG,Public Service Enterprise Grou,NYSE,788784,True,False,287.0,4931.0,Electric & Other Services Combined,NJ,True,20.0,True,True
+IBKR,IBKR,Interactive Brokers Group Inc,NASDAQ,1381197,True,False,288.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,True
+VMC,VMC,Vulcan Materials Co,NYSE,1396009,True,False,291.0,1400.0,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),NJ,True,20.0,True,True
+MCHP,MCHP,Microchip Technology Inc.,NASDAQ,827054,True,False,293.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+AXON,AXON,Axon Enterprise Inc,NASDAQ,1069183,True,False,297.0,3480.0,"Ordnance & Accessories, (No Vehicles/Guided Missiles)",DE,True,20.0,True,True
+ODFL,ODFL,Old Dominion Freight Line Inc,NASDAQ,878927,True,False,299.0,4213.0,Trucking (No Local),VA,True,20.0,True,True
+DHI,DHI,D. R. Horton Inc,NYSE,882184,True,False,301.0,1531.0,Operative Builders,DE,True,20.0,True,True
+UAL,UAL,United Continental Holdings Inc,NASDAQ,100517,True,False,302.0,4512.0,"Air Transportation, Scheduled",DE,True,20.0,True,True
+HIG,HIG,Hartford Insurance Group Inc/T,NYSE,874766,True,False,303.0,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+TER,TER,Teradyne Inc,NASDAQ,97210,True,False,305.0,3825.0,Instruments For Meas & Testing of  Electricity & Elec Signals,MA,True,20.0,True,True
+KMB,KMB,Kimberly Clark Corp,NASDAQ,55785,True,False,306.0,2670.0,Converted Paper & Paperboard Prods (No Contaners/Boxes),DE,True,20.0,True,True
+ZTS,ZTS,Zoetis Inc,NYSE,1555280,True,False,307.0,2834.0,Pharmaceutical Preparations,,True,20.0,True,True
+RMD,RMD,ResMed Inc,NYSE,943819,True,False,308.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+MTD,MTD,Mettler-Toledo International I,NYSE,1037646,True,False,310.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,True
+IR,IR,Ingersoll Rand Inc,NYSE,1699150,True,False,315.0,3560.0,General Industrial Machinery & Equipment,DE,True,20.0,True,True
+CNC,CNC,Centene Corp,NYSE,1071739,True,False,317.0,6324.0,Hospital & Medical Service Plans,DE,True,20.0,True,True
+FOXA,FOXA,Twenty-First Century Fox Inc Class A,NASDAQ,1754301,True,False,318.0,4833.0,Television Broadcasting Stations,DE,True,20.0,True,True
+STLD,STLD,Steel Dynamics Inc,NASDAQ,1022671,True,False,319.0,3312.0,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",IN,True,20.0,True,True
+JBL,JBL,Jabil Inc,NYSE,898293,True,False,322.0,3672.0,Printed Circuit Boards,DE,True,20.0,True,True
+LH,LH,Labcorp Holdings Inc,NYSE,920148,True,False,323.0,8071.0,Services-Medical Laboratories,,True,20.0,True,True
+TDY,TDY,Teledyne Technologies Inc,NYSE,1094285,True,False,324.0,3812.0,"Search, Detection, Navigation, Guidance, Aeronautical Sys",DE,True,20.0,True,True
+VRSN,VRSN,VeriSign Inc,NASDAQ,1014473,True,False,325.0,7371.0,Services-Computer Programming Services,DE,True,20.0,True,True
+AWK,AWK,American Water Works Co Inc,NYSE,1410636,True,False,326.0,4941.0,Water Supply,DE,True,20.0,True,True
+EQT,EQT,EQT Corp,NYSE,33213,True,False,328.0,1311.0,Crude Petroleum & Natural Gas,PA,True,20.0,True,True
+DG,DG,Dollar General Corp.,NYSE,29534,True,False,330.0,5331.0,Retail-Variety Stores,TN,True,20.0,True,True
+DXCM,DXCM,Dexcom Inc,NASDAQ,1093557,True,False,331.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+EME,EME,EMCOR Group Inc,NYSE,105634,True,False,333.0,1731.0,Electrical Work,DE,True,20.0,True,True
+CPAY,CPAY,Corpay Inc,NYSE,1175454,True,False,334.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+DGX,DGX,Quest Diagnostics Inc,NYSE,1022079,True,False,335.0,8071.0,Services-Medical Laboratories,DE,True,20.0,True,True
+CPRT,CPRT,Copart Inc,NASDAQ,900075,True,False,336.0,5500.0,Retail-Auto Dealers & Gasoline Stations,DE,True,20.0,True,True
+RJF,RJF,Raymond James Financial Inc,NYSE,720005,True,False,338.0,6211.0,"Security Brokers, Dealers & Flotation Companies",FL,True,20.0,True,True
+ADM,ADM,Archer Daniels Midland Co,NYSE,7084,True,False,339.0,2070.0,Fats & Oils,DE,True,20.0,True,True
+COIN,COIN,Coinbase Global Inc,NASDAQ,1679788,True,False,340.0,6199.0,Finance Services,TX,True,20.0,True,True
+HPQ,HPQ,HP Inc,NYSE,47217,True,False,341.0,3570.0,Computer & office Equipment,DE,True,20.0,True,True
+KHC,KHC,Kraft Heinz Co,NYSE,1637459,True,False,342.0,2030.0,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",DE,True,20.0,True,True
+CASY,CASY,Casey's General Stores Inc,NASDAQ,726958,True,False,343.0,5500.0,Retail-Auto Dealers & Gasoline Stations,IA,True,20.0,True,True
+EXPE,EXPE,Expedia Group Inc,NASDAQ,1324424,True,False,344.0,4700.0,Transportation Services,DE,True,20.0,True,True
+DTE,DTE,DTE Energy Co,NYSE,936340,True,False,345.0,4911.0,Electric Services,MI,True,20.0,True,True
+NTRS,NTRS,Northern Trust Corp,NASDAQ,73124,True,False,349.0,6022.0,State Commercial Banks,DE,True,20.0,True,True
+FOX,FOX,Twenty-First Century Fox Inc Class B,NASDAQ,1754301,True,False,318.0,4833.0,Television Broadcasting Stations,DE,True,20.0,True,True
+FLEX,FLEX,Flex Ltd,NASDAQ,866374,True,False,,3672.0,Printed Circuit Boards,U0,True,20.0,True,True
+WRB,WRB,W R Berkley Corp,NYSE,11544,True,False,351.0,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+CINF,CINF,Cincinnati Financial Corp,NASDAQ,20286,True,False,352.0,6331.0,"Fire, Marine & Casualty Insurance",OH,True,20.0,True,True
+DRI,DRI,Darden Restaurants Inc,NYSE,940944,True,False,353.0,5812.0,Retail-Eating  Places,FL,True,20.0,True,True
+VRSK,VRSK,Verisk Analytics Inc,NASDAQ,1442145,True,False,354.0,7374.0,Services-Computer Processing & Data Preparation,DE,True,20.0,True,True
+MTB,MTB,M&T Bank Corporation,NYSE,36270,True,False,355.0,6022.0,State Commercial Banks,NY,True,20.0,True,True
+DLTR,DLTR,"Dollar Tree, Inc.",NASDAQ,935703,True,False,357.0,5331.0,Retail-Variety Stores,VA,True,20.0,True,True
+HBAN,HBAN,Huntington Bancshares Inc/OH,NASDAQ,49196,True,False,356.0,6021.0,National Commercial Banks,MD,True,20.0,True,True
+OTIS,OTIS,Otis Worldwide Corp,NYSE,1781335,True,False,359.0,3600.0,Electronic & Other Electrical Equipment (No Computer Equip),DE,False,20.0,True,True
+CTSH,CTSH,Cognizant Technology Solutions Corp,NASDAQ,1058290,True,False,360.0,7371.0,Services-Computer Programming Services,,True,20.0,True,True
+CNP,CNP,CenterPoint Energy Inc,NYSE,1130310,True,False,362.0,4911.0,Electric Services,TX,True,20.0,True,True
+ON,ON,ON Semiconductor Corp,NASDAQ,1097864,True,False,363.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+WST,WST,West Pharmaceutical Services I,NYSE,105770,True,False,364.0,3841.0,Surgical & Medical Instruments & Apparatus,PA,True,20.0,True,True
+FE,FE,FirstEnergy Corp,NYSE,1031296,True,False,366.0,4911.0,Electric Services,OH,True,20.0,True,True
+ES,ES,Eversource Energy,NYSE,72741,True,False,368.0,4911.0,Electric Services,MA,True,20.0,True,True
+EXPD,EXPD,Expeditors International of Washington Inc,NYSE,746515,True,False,371.0,4731.0,Arrangement of  Transportation of  Freight & Cargo,WA,True,20.0,True,True
+CHD,CHD,Church & Dwight Co Inc,NYSE,313927,True,False,372.0,2840.0,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",DE,True,20.0,True,True
+DOV,DOV,Dover Corp,NYSE,29905,True,False,373.0,3530.0,"Construction, Mining & Materials Handling Machinery & Equip",NY,True,20.0,True,True
+PPG,PPG,"PPG Industries, Inc.",NYSE,79879,True,False,374.0,2851.0,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",PA,True,20.0,True,True
+ULTA,ULTA,Ulta Beauty Inc,NASDAQ,1403568,True,False,376.0,5990.0,"Retail-Retail Stores, NEC",,True,20.0,True,True
+HAL,HAL,Halliburton Company,NYSE,45012,True,False,378.0,1389.0,"Oil & Gas Field Services, NEC",DE,True,20.0,True,True
+FFIV,FFIV,F5 Inc,NASDAQ,1048695,True,False,379.0,3576.0,Computer Communications Equipment,WA,True,20.0,True,True
+TPR,TPR,Tapestry Inc,NYSE,1116132,True,False,380.0,3100.0,Leather & Leather Products,MD,True,20.0,True,True
+PPL,PPL,PPL Corp,NYSE,922224,True,False,381.0,4911.0,Electric Services,,True,20.0,True,True
+EIX,EIX,Edison International,NYSE,827052,True,False,382.0,4911.0,Electric Services,CA,True,20.0,True,True
+OMC,OMC,Omnicom Group Inc.,NYSE,29989,True,False,383.0,7311.0,Services-Advertising Agencies,NY,True,20.0,True,True
+BRO,BRO,Brown & Brown Inc,NYSE,79282,True,False,385.0,6411.0,"Insurance Agents, Brokers & Service",FL,True,20.0,True,True
+STE,STE,STERIS PLC,NYSE,1757898,True,False,386.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",L2,True,20.0,True,True
+GPN,GPN,Global Payments Inc,NYSE,1123360,True,False,389.0,7389.0,"Services-Business Services, NEC",GA,True,20.0,True,True
+HUBB,HUBB,Hubbell Inc,NYSE,48898,True,False,393.0,3670.0,Electronic Components & Accessories,CT,True,20.0,True,True
+CDW,CDW,CDW Corp/DE,NASDAQ,1402057,True,False,394.0,5961.0,Retail-Catalog & Mail-Order Houses,DE,True,20.0,True,True
+CFG,CFG,Citizens Financial Group Inc,NYSE,759944,True,False,395.0,6022.0,State Commercial Banks,DE,True,100.0,True,True
+INCY,INCY,Incyte Corp,NASDAQ,879169,True,False,396.0,8731.0,Services-Commercial Physical & Biological Research,DE,True,20.0,True,True
+RL,RL,Ralph Lauren Corp,NYSE,1037038,True,False,398.0,2320.0,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",DE,True,20.0,True,True
+NRG,NRG,NRG Energy Inc,NYSE,1013871,True,False,401.0,4911.0,Electric Services,DE,True,20.0,True,True
+LVS,LVS,Las Vegas Sands Corp.,NYSE,1300514,True,False,402.0,7011.0,Hotels & Motels,NV,True,20.0,True,True
+TSN,TSN,"Tyson Foods, Inc.",NYSE,100493,True,False,404.0,2015.0,Poultry Slaughtering and Processing,DE,True,20.0,True,True
+XYL,XYL,Xylem Inc/NY,NYSE,1524472,True,False,405.0,3561.0,Pumps & Pumping Equipment,IN,True,20.0,True,True
+BR,BR,Broadridge Financial Solutions,NYSE,1383312,True,False,409.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+CMS,CMS,CMS Energy Corp,NYSE,811156,True,False,411.0,4931.0,Electric & Other Services Combined,MI,True,20.0,True,True
+CHTR,CHTR,Charter Communications Inc,NASDAQ,1091667,True,False,415.0,4841.0,Cable & Other Pay Television Services,,True,20.0,True,True
+L,L,Loews Corp,NYSE,60086,True,False,416.0,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+LUV,LUV,Southwest Airlines Co,NYSE,92380,True,False,417.0,4512.0,"Air Transportation, Scheduled",TX,True,20.0,True,True
+PTC,PTC,PTC Inc,NASDAQ,857005,True,False,418.0,7372.0,Services-Prepackaged Software,MA,True,20.0,True,True
+PFG,PFG,Principal Financial Group Inc,NASDAQ,1126328,True,False,419.0,6321.0,Accident & Health Insurance,DE,True,20.0,True,True
+PHM,PHM,PulteGroup Inc,NYSE,822416,True,False,420.0,1531.0,Operative Builders,MI,True,20.0,True,True
+NI,NI,NiSource Inc,NYSE,1111711,True,False,422.0,4931.0,Electric & Other Services Combined,DE,True,20.0,True,True
+JBHT,JBHT,JB Hunt Transport Services Inc,NASDAQ,728535,True,False,423.0,4213.0,Trucking (No Local),AR,True,20.0,True,True
+RF,RF,Regions Financial Corp,NYSE,1281761,True,False,424.0,6021.0,National Commercial Banks,DE,True,20.0,True,True
+PKG,PKG,Packaging Corp of America,NYSE,75677,True,False,425.0,2650.0,Paperboard Containers & Boxes,,True,20.0,True,True
+WSM,WSM,Williams-Sonoma Inc,NYSE,719955,True,False,426.0,5700.0,"Retail-Home Furniture, Furnishings & Equipment Stores",DE,True,20.0,True,True
+TROW,TROW,T Rowe Price Group Inc,NASDAQ,1113169,True,False,431.0,6282.0,Investment Advice,MD,True,20.0,True,True
+EFX,EFX,Equifax Inc,NYSE,33185,True,False,432.0,7320.0,"Services-Consumer Credit Reporting, Collection Agencies",GA,True,20.0,True,True
+ZBH,ZBH,Zimmer Biomet Holdings Inc,NYSE,1136869,True,False,433.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",DE,True,20.0,True,True
+DD,DD,DuPont de Nemours Inc.,NYSE,1666700,True,False,434.0,2821.0,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",DE,True,20.0,True,True
+SYF,SYF,Synchrony Financial,NYSE,1601712,True,False,437.0,6199.0,Finance Services,NY,True,20.0,True,True
+EVRG,EVRG,Evergy Inc,NASDAQ,1711269,True,False,439.0,4931.0,Electric & Other Services Combined,,True,20.0,True,True
+IFF,IFF,International Flavors & Fragra,NYSE,51253,True,False,441.0,2860.0,Industrial Organic Chemicals,NY,True,20.0,True,True
+GEN,GEN,Gen Digital Inc,NASDAQ,849399,True,False,443.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+FTV,FTV,Fortive Corp,NYSE,1659166,True,False,444.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",DE,True,20.0,True,True
+BBY,BBY,Best Buy Co Inc,NYSE,764478,True,False,445.0,5731.0,"Retail-Radio, Tv & Consumer Electronics Stores",MN,True,20.0,True,True
+TPL,TPL,Texas Pacific Land Corp,NYSE,1811074,True,False,448.0,6792.0,Oil Royalty Traders,DE,True,20.0,True,True
+KEY,KEY,KeyCorp,NYSE,91576,True,False,449.0,6021.0,National Commercial Banks,OH,True,100.0,True,True
+TSCO,TSCO,Tractor Supply Co,NASDAQ,916365,True,False,453.0,5200.0,"Retail-Building Materials, Hardware, Garden Supply",DE,True,20.0,True,True
+DOW,DOW,Dow Inc.,NYSE,1751788,True,False,454.0,2821.0,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",DE,True,20.0,True,True
+ROL,ROL,Rollins Inc,NYSE,84839,True,False,458.0,7340.0,Services-To Dwellings & Other Buildings,DE,True,20.0,True,True
+LNT,LNT,Alliant Energy Corp,NASDAQ,352541,True,False,459.0,4931.0,Electric & Other Services Combined,WI,True,20.0,True,True
+SWKS,SWKS,Skyworks Solutions Inc,NASDAQ,4127,True,False,460.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+SNA,SNA,Snap-on Inc,NYSE,91440,True,False,464.0,3420.0,"Cutlery, Handtools & General Hardware",DE,True,20.0,True,True
+NDSN,NDSN,Nordson Corp,NASDAQ,72331,True,False,466.0,3569.0,"General Industrial Machinery & Equipment, NEC",OH,True,20.0,True,True
+RVTY,RVTY,Revvity Inc,NYSE,31791,True,False,470.0,3826.0,Laboratory Analytical Instruments,MA,True,20.0,True,True
+CRL,CRL,Charles River Laboratories Int,NYSE,1100682,True,False,476.0,8731.0,Services-Commercial Physical & Biological Research,,True,20.0,True,True
+J,J,Jacobs Solutions Inc,NYSE,52988,True,False,478.0,1600.0,Heavy Construction Other Than Bldg Const - Contractors,DE,True,20.0,True,True
+AKAM,AKAM,Akamai Technologies Inc,NASDAQ,1086222,True,False,479.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+CHRW,CHRW,CH Robinson Worldwide Inc,NASDAQ,1043277,True,False,480.0,4731.0,Arrangement of  Transportation of  Freight & Cargo,DE,True,20.0,True,True
+LDOS,LDOS,Leidos Holdings Inc,NYSE,1336920,True,False,481.0,7373.0,Services-Computer Integrated Systems Design,,True,20.0,True,True
+IEX,IEX,IDEX Corp,NYSE,832101,True,False,482.0,3561.0,Pumps & Pumping Equipment,DE,True,20.0,True,True
+BALL,BALL,Ball Corp,NYSE,9389,True,False,484.0,3411.0,Metal Cans,IN,True,20.0,True,True
+GIS,GIS,"General Mills, Inc.",NYSE,40704,True,False,489.0,2040.0,Grain Mill Products,DE,True,20.0,True,True
+GPC,GPC,Genuine Parts Co,NYSE,40987,True,False,493.0,5013.0,Wholesale-Motor Vehicle Supplies & New Parts,GA,True,20.0,True,True
+TYL,TYL,Tyler Technologies Inc,NYSE,860731,True,False,498.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+CF,CF,CF Industries Holdings Inc,NYSE,1324404,True,False,500.0,2870.0,Agricultural Chemicals,DE,True,20.0,True,True
+FSLR,FSLR,First Solar Inc,NASDAQ,1274494,True,False,502.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+BEN,BEN,Franklin Templeton Inc,NYSE,38777,True,False,504.0,6282.0,Investment Advice,DE,True,20.0,True,True
+IP,IP,International Paper Co,NYSE,51434,True,False,505.0,2621.0,Paper Mills,NY,True,20.0,True,True
+ZBRA,ZBRA,Zebra Technologies Corp,NASDAQ,877212,True,False,514.0,3560.0,General Industrial Machinery & Equipment,,True,20.0,True,True
+LYB,LYB,LyondellBasell Industries NV,NYSE,1489393,True,False,519.0,2860.0,Industrial Organic Chemicals,P7,True,20.0,True,True
+SWK,SWK,"Stanley Black & Decker, Inc.",NYSE,93556,True,False,520.0,3420.0,"Cutlery, Handtools & General Hardware",CT,True,20.0,True,True
+HAS,HAS,Hasbro Inc,NASDAQ,46080,True,False,524.0,3944.0,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)",RI,True,20.0,True,True
+LEN,LEN,Lennar Corporation,NYSE,920760,True,False,525.0,1520.0,General Bldg Contractors - Residential Bldgs,DE,True,20.0,True,True
+AIZ,AIZ,Assurant Inc,NYSE,1267238,True,False,527.0,6399.0,"Insurance Carriers, NEC",DE,True,20.0,True,True
+MAS,MAS,Masco Corp,NYSE,62996,True,False,530.0,3430.0,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",DE,True,20.0,True,True
+NWSA,NWSA,News Corp,NASDAQ,1564708,True,False,533.0,2711.0,Newspapers: Publishing or  Publishing & Printing,DE,True,20.0,True,True
+GNRC,GNRC,Generac Holdings Inc,NYSE,1474735,True,False,539.0,3621.0,Motors & Generators,DE,True,20.0,True,True
+APA,APA,APA Corp,NASDAQ,1841666,True,False,541.0,1311.0,Crude Petroleum & Natural Gas,DE,True,20.0,True,True
+TXT,TXT,Textron Inc,NYSE,217346,True,False,542.0,3720.0,Aircraft & Parts,DE,True,20.0,True,True
+SJM,SJM,J M Smucker Co/The,NYSE,91419,True,False,544.0,2033.0,"Canned, Fruits, Veg, Preserves, Jams & Jellies",OH,True,20.0,True,True
+BAX,BAX,Baxter International Inc,NYSE,10456,True,False,547.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+FICO,FICO,Fair Isaac Corp,NYSE,814547,True,False,550.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+TRMB,TRMB,Trimble Inc,NASDAQ,864749,True,False,560.0,3829.0,"Measuring & Controlling Devices, NEC",DE,True,20.0,True,True
+AVY,AVY,Avery Dennison Corp,NYSE,8818,True,False,563.0,2670.0,Converted Paper & Paperboard Prods (No Contaners/Boxes),DE,True,20.0,True,True
+CSGP,CSGP,CoStar Group Inc,NASDAQ,1057352,True,False,571.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+FIS,FIS,Fidelity National Information Services Inc,NYSE,1136893,True,False,574.0,7389.0,"Services-Business Services, NEC",,True,20.0,True,True
+CLX,CLX,Clorox Co,NYSE,21076,True,False,579.0,2842.0,"Specialty Cleaning, Polishing and Sanitation Preparations",DE,True,20.0,True,True
+GDDY,GDDY,GoDaddy Inc,NYSE,1609711,True,False,581.0,7373.0,Services-Computer Integrated Systems Design,DE,True,20.0,True,True
+HII,HII,Huntington Ingalls Industries,NYSE,1501585,True,False,584.0,3730.0,Ship & Boat Building & Repairing,DE,True,20.0,True,True
+DPZ,DPZ,Domino's Pizza Inc,NASDAQ,1286681,True,False,586.0,5140.0,Wholesale-Groceries & Related Products,DE,True,20.0,True,True
+IVZ,IVZ,Invesco Ltd,NYSE,914208,True,False,590.0,6282.0,Investment Advice,D0,True,20.0,True,True
+LII,LII,Lennox International Inc,NYSE,1069202,True,False,596.0,3585.0,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,DE,True,20.0,True,True
+PNW,PNW,Pinnacle West Capital Corp,NYSE,764622,True,False,599.0,4911.0,Electric Services,AZ,True,20.0,True,True
+UHS,UHS,Universal Health Services Inc,NYSE,352915,True,False,611.0,8062.0,"Services-General Medical & Surgical Hospitals, NEC",DE,True,20.0,True,True
+COO,COO,Cooper Cos Inc/The,NASDAQ,711404,True,False,629.0,3851.0,Ophthalmic Goods,DE,True,20.0,True,True
+IT,IT,Gartner Inc,NYSE,749251,True,False,632.0,8741.0,Services-Management Services,DE,True,20.0,True,True
+JKHY,JKHY,Jack Henry & Associates Inc,NASDAQ,779152,True,False,631.0,7373.0,Services-Computer Integrated Systems Design,DE,True,20.0,True,True
+FDS,FDS,FactSet Research Systems Inc,NYSE,1013237,True,False,636.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,True
+GL,GL,Globe Life Inc,NYSE,320335,True,False,640.0,6311.0,Life Insurance,DE,True,20.0,True,True
+DVA,DVA,DaVita Inc,NYSE,927066,True,False,655.0,8090.0,"Services-Misc Health & Allied Services, NEC",DE,True,20.0,True,True
+ALGN,ALGN,"Align Technology, Inc.",NASDAQ,1097149,True,False,656.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",DE,True,20.0,True,True
+DECK,DECK,Deckers Outdoor Corp,NYSE,910521,True,False,663.0,3021.0,Rubber & Plastics Footwear,DE,True,20.0,True,True
+PODD,PODD,Insulet Corp,NASDAQ,1145197,True,False,672.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+ALB,ALB,Albemarle Corp,NYSE,915913,True,False,681.0,2821.0,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",VA,True,20.0,True,True
+HSIC,HSIC,Henry Schein Inc,NASDAQ,1000228,True,False,686.0,5047.0,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",DE,True,20.0,True,True
+NCLH,NCLH,Norwegian Cruise Line Holdings,NASDAQ,1513761,True,False,729.0,4400.0,Water Transportation,D0,True,20.0,True,True
+MGM,MGM,MGM Resorts International,NYSE,789570,True,False,733.0,7011.0,Hotels & Motels,DE,True,20.0,True,True
+AOS,AOS,A O Smith Corp,NYSE,91142,True,False,734.0,3630.0,Household Appliances,DE,True,20.0,True,True
+WYNN,WYNN,Wynn Resorts Ltd,NASDAQ,1174922,True,False,739.0,7011.0,Hotels & Motels,,True,20.0,True,True
+TTD,TTD,Trade Desk Inc/The,NASDAQ,1671933,True,False,807.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",NV,True,20.0,True,True
+MOS,MOS,Mosaic Co/The,NYSE,1285785,True,False,814.0,2870.0,Agricultural Chemicals,,True,20.0,True,True
+TAP,TAP,Molson Coors Beverage Co,NYSE,24545,True,False,834.0,2082.0,Malt Beverages,DE,True,20.0,True,True
+CTVA,CTVA,Corteva Inc,NYSE,1755672,True,False,967.0,100.0,Agricultural Production-Crops,DE,True,20.0,True,True
+BLDR,BLDR,Builders FirstSource Inc,NYSE,1316835,True,False,980.0,5211.0,Retail-Lumber & Other Building Materials Dealers,DE,True,20.0,True,True
+MCD,MCD,McDonald's Corp,NYSE,63908,True,False,1908.0,5812.0,Retail-Eating  Places,DE,True,20.0,True,True
+ARES,ARES,Ares Management Corp,NYSE,1176948,True,False,,6282.0,Investment Advice,DE,True,20.0,True,True
+BRKb,BRK-B,Berkshire Hathaway Inc,NYSE,1067983,True,False,,6331.0,"Fire, Marine & Casualty Insurance",DE,True,20.0,True,True
+C,C,Citigroup Inc,NYSE,831001,True,False,,6021.0,National Commercial Banks,DE,True,20.0,True,True
+STZ,STZ,"Constellation Brands, Inc. Class A",NYSE,16918,True,False,,2080.0,Beverages,DE,True,20.0,True,True
+V,V,Visa Inc,NYSE,1403161,True,False,,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+NET,NET,Cloudflare Inc,NYSE,1477333,False,False,78.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+HEI,HEI,HEICO Corp,NYSE,46619,False,False,236.0,3724.0,Aircraft Engines & Engine Parts,FL,True,20.0,True,False
+ZS,ZS,Zscaler Inc,NASDAQ,1713683,False,False,242.0,7371.0,Services-Computer Programming Services,DE,True,20.0,True,False
+P,P,Everpure Inc,NYSE,1474432,False,False,244.0,3572.0,Computer Storage Devices,DE,True,20.0,True,False
+OKTA,OKTA,Okta Inc,NASDAQ,1660134,False,False,266.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+ILMN,ILMN,"Illumina, Inc.",NASDAQ,1110803,False,True,300.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,True
+MSTR,MSTR,Strategy Inc,NASDAQ,1050446,False,False,350.0,6199.0,Finance Services,DE,True,20.0,True,False
+TWLO,TWLO,Twilio Inc,NYSE,1447669,False,False,358.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+LSCC,LSCC,Lattice Semiconductor Corp,NASDAQ,855658,False,False,369.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,False
+ZM,ZM,Zoom Communications Inc,NASDAQ,1585521,False,False,370.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,False
+THC,THC,Tenet Healthcare Corp,NYSE,70318,False,False,384.0,8062.0,"Services-General Medical & Surgical Hospitals, NEC",NV,True,20.0,True,True
+UTHR,UTHR,United Therapeutics Corp,NASDAQ,1082554,False,False,388.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,False
+GH,GH,Guardant Health Inc,NASDAQ,1576280,False,False,390.0,8071.0,Services-Medical Laboratories,DE,True,20.0,True,False
+USFD,USFD,US Foods Holding Corp,NYSE,1665918,False,False,392.0,5140.0,Wholesale-Groceries & Related Products,IL,True,20.0,True,False
+MKL,MKL,Markel Group Inc,NYSE,1096343,False,False,399.0,6331.0,"Fire, Marine & Casualty Insurance",VA,True,20.0,True,False
+ALNY,ALNY,Alnylam Pharmaceuticals Inc,NASDAQ,1178670,False,False,400.0,2834.0,Pharmaceutical Preparations,,True,20.0,True,False
+MDB,MDB,MongoDB Inc,NASDAQ,1441816,False,False,403.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+XPO,XPO,XPO Inc,NYSE,1166003,False,False,408.0,4700.0,Transportation Services,,True,20.0,True,False
+WWD,WWD,Woodward Inc,NASDAQ,108312,False,False,412.0,3620.0,Electrical Industrial Apparatus,DE,True,20.0,True,False
+ENTG,ENTG,Entegris Inc,NASDAQ,1101302,False,False,413.0,3089.0,"Plastics Products, NEC",DE,True,20.0,True,False
+RGLD,RGLD,Royal Gold Inc,NASDAQ,85535,False,False,414.0,6795.0,Mineral Royalty Traders,DE,True,20.0,True,False
+RS,RS,Reliance Inc,NYSE,861884,False,False,421.0,5051.0,Wholesale-Metals Service Centers & of fices,DE,True,20.0,True,False
+ITT,ITT,ITT Inc,NYSE,216228,False,False,427.0,3561.0,Pumps & Pumping Equipment,,True,20.0,True,False
+LPLA,LPLA,LPL Financial Holdings Inc,NASDAQ,1397911,False,False,436.0,6200.0,"Security & Commodity Brokers, Dealers, Exchanges & Services",DE,True,20.0,True,False
+SSNC,SSNC,SS&C Technologies Holdings Inc,NASDAQ,1402436,False,False,446.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+SNX,SNX,TD SYNNEX Corp,NYSE,1177394,False,False,447.0,5045.0,Wholesale-Computers & Peripheral Equipment & Software,DE,True,20.0,True,False
+MEDP,MEDP,Medpace Holdings Inc,NASDAQ,1668397,False,False,463.0,8731.0,Services-Commercial Physical & Biological Research,DE,True,20.0,True,False
+PFGC,PFGC,Performance Food Group Co,NYSE,1618673,False,False,471.0,5141.0,"Wholesale-Groceries, General Line",DE,True,20.0,True,False
+H,H,Hyatt Hotels Corp,NYSE,1468174,False,False,475.0,7011.0,Hotels & Motels,IL,True,20.0,True,False
+NBIX,NBIX,Neurocrine Biosciences Inc,NASDAQ,914475,False,False,487.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,False
+EXEL,EXEL,Exelixis Inc,NASDAQ,939767,False,False,492.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,False
+RGA,RGA,Reinsurance Group of America I,NYSE,898174,False,False,497.0,6311.0,Life Insurance,MO,True,20.0,True,False
+JLL,JLL,Jones Lang LaSalle Inc,NYSE,1037976,False,False,499.0,6531.0,Real Estate Agents & Managers (For Others),MD,True,20.0,True,False
+ARMK,ARMK,Aramark,NYSE,1584509,False,False,503.0,5812.0,Retail-Eating  Places,DE,True,20.0,True,False
+EWBC,EWBC,East West Bancorp Inc,NASDAQ,1069157,False,False,506.0,6022.0,State Commercial Banks,DE,True,100.0,True,False
+CACI,CACI,CACI International Inc,NYSE,16058,False,False,507.0,7373.0,Services-Computer Integrated Systems Design,DE,True,20.0,True,False
+WCC,WCC,WESCO International Inc,NYSE,929008,False,False,509.0,5063.0,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies ",,True,20.0,True,False
+CSL,CSL,Carlisle Cos Inc,NYSE,790051,False,False,511.0,3060.0,"Fabricated Rubber Products, NEC",DE,True,20.0,True,False
+MTZ,MTZ,MasTec Inc,NYSE,15615,False,False,518.0,1623.0,"Water, Sewer, Pipeline, Comm & Power Line Construction",FL,True,20.0,True,False
+DT,DT,Dynatrace Inc,NYSE,1773383,False,False,521.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+DOCU,DOCU,DocuSign Inc,NASDAQ,1261333,False,False,528.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+TRU,TRU,TransUnion,NYSE,1552033,False,False,545.0,7320.0,"Services-Consumer Credit Reporting, Collection Agencies",DE,True,20.0,True,False
+ARCC,ARCC,Ares Capital Corp,NASDAQ,1287750,False,False,,,,MD,True,20.0,True,False
+NTNX,NTNX,Nutanix Inc,NASDAQ,1618732,False,False,546.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+EQH,EQH,Equitable Holdings Inc,NYSE,1333986,False,False,548.0,6411.0,"Insurance Agents, Brokers & Service",DE,True,20.0,True,False
+SGI,SGI,Somnigroup International Inc,NYSE,1206264,False,False,551.0,2510.0,Household Furniture,DE,True,20.0,True,False
+BURL,BURL,Burlington Stores Inc,NYSE,1579298,False,False,552.0,5311.0,Retail-Department Stores,DE,True,20.0,True,False
+MANH,MANH,Manhattan Associates Inc,NASDAQ,1056696,False,False,556.0,7372.0,Services-Prepackaged Software,GA,True,20.0,True,False
+WTRG,WTRG,Essential Utilities Inc,NYSE,78128,False,False,558.0,4941.0,Water Supply,PA,True,20.0,True,False
+W,W,Wayfair Inc,NYSE,1616707,False,False,561.0,5961.0,Retail-Catalog & Mail-Order Houses,,True,20.0,True,False
+CCK,CCK,Crown Holdings Inc,NYSE,1219601,False,False,564.0,3411.0,Metal Cans,PA,True,20.0,True,False
+PNFP,PNFP,Pinnacle Financial Partners In,NYSE,2082866,False,False,565.0,6021.0,National Commercial Banks,GA,True,50.0,True,False
+CG,CG,Carlyle Group Inc/The,NASDAQ,1527166,False,False,566.0,6282.0,Investment Advice,DE,True,20.0,True,False
+RPM,RPM,RPM International Inc,NYSE,110621,False,False,568.0,2851.0,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",DE,True,20.0,True,False
+PEN,PEN,Penumbra Inc,NYSE,1321732,False,False,573.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,False
+MKSI,MKSI,MKS Inc,NASDAQ,1049502,False,False,576.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",MA,True,20.0,True,False
+NYT,NYT,New York Times Co/The,NYSE,71691,False,False,577.0,2711.0,Newspapers: Publishing or  Publishing & Printing,NY,True,20.0,True,False
+BAH,BAH,Booz Allen Hamilton Holding Co,NYSE,1443646,False,False,583.0,8742.0,Services-Management Consulting Services,DE,True,20.0,True,False
+EHC,EHC,Encompass Health Corp,NYSE,785161,False,False,587.0,8060.0,Services-Hospitals,DE,True,20.0,True,False
+BMRN,BMRN,BioMarin Pharmaceutical Inc,NASDAQ,1048477,False,False,592.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,False
+BJ,BJ,BJ's Wholesale Club Holdings I,NYSE,1531152,False,False,597.0,5331.0,Retail-Variety Stores,DE,True,20.0,True,False
+AFG,AFG,American Financial Group Inc/O,NYSE,1042046,False,False,598.0,6331.0,"Fire, Marine & Casualty Insurance",OH,True,20.0,True,False
+UNM,UNM,Unum Group,NYSE,5513,False,True,600.0,6321.0,Accident & Health Insurance,DE,True,20.0,True,True
+PINS,PINS,Pinterest Inc,NYSE,1506293,False,False,601.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,False
+MOH,MOH,Molina Healthcare Inc,NYSE,1179929,False,True,604.0,6324.0,Hospital & Medical Service Plans,DE,True,20.0,True,True
+TOL,TOL,Toll Brothers Inc,NYSE,794170,False,False,606.0,1531.0,Operative Builders,DE,True,20.0,True,False
+HALO,HALO,Halozyme Therapeutics Inc,NASDAQ,1159036,False,False,607.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,False
+RGEN,RGEN,Repligen Corp,NASDAQ,730272,False,False,610.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,False
+TXRH,TXRH,Texas Roadhouse Inc,NASDAQ,1289460,False,False,612.0,5812.0,Retail-Eating  Places,DE,True,20.0,True,False
+FNF,FNF,Fidelity National Financial In,NYSE,1331875,False,False,613.0,6361.0,Title Insurance,,True,20.0,True,False
+ALLY,ALLY,Ally Financial Inc,NYSE,40729,False,False,615.0,6022.0,State Commercial Banks,DE,True,20.0,True,False
+RRX,RRX,Regal Rexnord Corp,NYSE,82811,False,False,616.0,3569.0,"General Industrial Machinery & Equipment, NEC",WI,True,20.0,True,False
+EVR,EVR,Evercore Inc,NYSE,1360901,False,False,617.0,6282.0,Investment Advice,DE,True,20.0,True,False
+GGG,GGG,Graco Inc,NYSE,42888,False,False,618.0,3561.0,Pumps & Pumping Equipment,MN,True,20.0,True,False
+PAYC,PAYC,Paycom Software Inc,NYSE,1590955,False,True,630.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,True
+GWRE,GWRE,Guidewire Software Inc,NYSE,1528396,False,False,633.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+DKS,DKS,Dick's Sporting Goods Inc,NYSE,1089063,False,False,635.0,5940.0,Retail-Miscellaneous Shopping Goods Stores,DE,True,20.0,True,False
+WSO,WSO,Watsco Inc,NYSE,105016,False,False,638.0,5070.0,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies,FL,True,20.0,True,False
+CHWY,CHWY,Chewy Inc,NYSE,1766502,False,False,639.0,5961.0,Retail-Catalog & Mail-Order Houses,DE,True,20.0,True,False
+GMED,GMED,Globus Medical Inc,NYSE,1237831,False,False,641.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,False
+FLS,FLS,Flowserve Corp,NYSE,30625,False,True,643.0,3561.0,Pumps & Pumping Equipment,NY,True,20.0,True,True
+OGE,OGE,OGE Energy Corp,NYSE,1021635,False,False,649.0,4911.0,Electric Services,OK,True,20.0,True,False
+ACM,ACM,AECOM,NYSE,868857,False,False,652.0,8711.0,Services-Engineering Services,DE,True,20.0,True,False
+SF,SF,Stifel Financial Corp,NYSE,720672,False,False,654.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,False
+SCI,SCI,Service Corp International/US,NYSE,89089,False,False,657.0,7200.0,Services-Personal Services,TX,True,20.0,True,False
+OC,OC,Owens Corning,NYSE,1370946,False,False,668.0,3290.0,"Abrasive, Asbestos & Misc Nonmetallic Mineral Prods",DE,True,20.0,True,False
+BWA,BWA,BorgWarner Inc,NYSE,908255,False,True,670.0,3714.0,Motor Vehicle Parts & Accessories,DE,True,20.0,True,True
+FHN,FHN,First Horizon Corp,NYSE,36966,False,False,682.0,6021.0,National Commercial Banks,TN,True,50.0,True,True
+KNX,KNX,Knight-Swift Transportation Ho,NYSE,1492691,False,False,684.0,4213.0,Trucking (No Local),,True,20.0,True,False
+AVTR,AVTR,Avantor Inc,NYSE,1722482,False,False,687.0,3826.0,Laboratory Analytical Instruments,,True,20.0,True,False
+BIO,BIO,Bio-Rad Laboratories Inc,NYSE,12208,False,True,689.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,True
+AMG,AMG,Affiliated Managers Group Inc,NYSE,1004434,False,True,690.0,6282.0,Investment Advice,DE,True,20.0,True,True
+LEVI,LEVI,Levi Strauss & Co,NYSE,94845,False,False,,2300.0,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,DE,True,20.0,True,False
+AA,AA,Alcoa Corp,NYSE,1675149,False,False,691.0,3334.0,Primary Production of  Aluminum,DE,True,20.0,True,False
+ORI,ORI,Old Republic International Cor,NYSE,74260,False,False,693.0,6351.0,Surety Insurance,DE,True,20.0,True,False
+AYI,AYI,Acuity Inc,NYSE,1144215,False,True,695.0,3640.0,Electric Lighting & Wiring Equipment,DE,True,20.0,True,True
+PCTY,PCTY,Paylocity Holding Corp,NASDAQ,1591698,False,False,694.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+JEF,JEF,Jefferies Financial Group Inc,NYSE,96223,False,True,698.0,6211.0,"Security Brokers, Dealers & Flotation Companies",NY,True,20.0,True,True
+FIVE,FIVE,Five Below Inc,NASDAQ,1177609,False,False,700.0,5331.0,Retail-Variety Stores,PA,True,20.0,True,False
+BRKR,BRKR,Bruker Corp,NASDAQ,1109354,False,False,704.0,3826.0,Laboratory Analytical Instruments,DE,True,20.0,True,False
+TTEK,TTEK,Tetra Tech Inc,NASDAQ,831641,False,False,709.0,8711.0,Services-Engineering Services,DE,True,20.0,True,False
+ARW,ARW,Arrow Electronics Inc,NYSE,7536,False,False,711.0,5065.0,"Wholesale-Electronic Parts & Equipment, NEC",NY,True,20.0,True,False
+SAIA,SAIA,Saia Inc,NASDAQ,1177702,False,False,718.0,4213.0,Trucking (No Local),DE,True,20.0,True,False
+TTC,TTC,Toro Co/The,NYSE,737758,False,False,723.0,3524.0,Lawn & Garden Tractors & Home Lawn & Gardens Equip,MN,True,20.0,True,False
+OSK,OSK,Oshkosh Corp,NYSE,775158,False,False,725.0,3711.0,Motor Vehicles & Passenger Car Bodies,WI,True,20.0,True,False
+KMX,KMX,CarMax Inc,NYSE,1170010,False,True,727.0,5500.0,Retail-Auto Dealers & Gasoline Stations,VA,True,20.0,True,True
+WMS,WMS,Advanced Drainage Systems Inc,NYSE,1604028,False,False,730.0,3086.0,Plastics Foam Products,DE,True,20.0,True,False
+HQY,HQY,HealthEquity Inc,NASDAQ,1428336,False,False,731.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,False
+ESTC,ESTC,Elastic NV,NYSE,1707753,False,False,741.0,7372.0,Services-Prepackaged Software,,True,20.0,True,False
+CGNX,CGNX,Cognex Corp,NASDAQ,851205,False,False,744.0,3823.0,"Industrial Instruments For Measurement, Display, and Control",MA,True,20.0,True,False
+ZION,ZION,Zions Bancorp NA,NASDAQ,109380,False,True,746.0,6021.0,National Commercial Banks,UT,True,100.0,True,True
+CFR,CFR,Cullen/Frost Bankers Inc,NYSE,39263,False,False,751.0,6021.0,National Commercial Banks,TX,True,20.0,True,False
+AXTA,AXTA,Axalta Coating Systems Ltd,NYSE,1616862,False,False,755.0,2851.0,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",D0,True,20.0,True,False
+DBX,DBX,Dropbox Inc,NASDAQ,1467623,False,False,754.0,7372.0,Services-Prepackaged Software,NV,True,20.0,True,False
+VOYA,VOYA,Voya Financial Inc,NYSE,1535929,False,False,757.0,6311.0,Life Insurance,DE,True,20.0,True,False
+EPAM,EPAM,EPAM Systems Inc,NYSE,1352010,False,True,758.0,7371.0,Services-Computer Programming Services,DE,True,20.0,True,True
+MHK,MHK,Mohawk Industries Inc,NYSE,851968,False,True,763.0,2273.0,Carpets & Rugs,DE,True,20.0,True,True
+HUBS,HUBS,HubSpot Inc,NYSE,1404655,False,False,764.0,7372.0,Services-Prepackaged Software,NY,True,20.0,True,False
+ESI,ESI,Element Solutions Inc,NYSE,1590714,False,False,773.0,2890.0,Miscellaneous Chemical Products,,True,20.0,True,False
+ZWS,ZWS,Zurn Elkay Water Solutions Corp,NYSE,1439288,False,False,775.0,3560.0,General Industrial Machinery & Equipment,DE,True,20.0,True,False
+AMKR,AMKR,Amkor Technology Inc,NASDAQ,1047127,False,False,778.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,False
+G,G,Genpact Ltd,NYSE,1398659,False,False,,8742.0,Services-Management Consulting Services,D0,True,20.0,True,False
+TKR,TKR,Timken Co/The,NYSE,98362,False,False,779.0,3562.0,Ball & Roller Bearings,OH,True,20.0,True,False
+LNC,LNC,Lincoln National Corp,NYSE,59558,False,True,781.0,6311.0,Life Insurance,IN,True,20.0,True,True
+AWI,AWI,Armstrong World Industries Inc,NYSE,7431,False,False,786.0,3089.0,"Plastics Products, NEC",PA,True,20.0,True,False
+SLAB,SLAB,Silicon Laboratories Inc,NASDAQ,1038074,False,False,787.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,False
+DAR,DAR,Darling Ingredients Inc,NYSE,916540,False,False,790.0,2070.0,Fats & Oils,DE,True,20.0,True,False
+POOL,POOL,Pool Corp,NASDAQ,945841,False,True,811.0,5090.0,Wholesale-Misc Durable Goods,DE,True,20.0,True,True
+UGI,UGI,UGI Corp,NYSE,884614,False,False,821.0,4932.0,Gas & Other Services Combined,PA,True,20.0,True,False
+VFC,VFC,VF Corp,NYSE,103379,False,True,824.0,2320.0,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",PA,True,20.0,True,True
+AGCO,AGCO,AGCO Corp,NYSE,880266,False,False,828.0,3523.0,Farm Machinery & Equipment,DE,True,20.0,True,False
+LW,LW,Lamb Weston Holdings Inc,NYSE,1679273,False,True,829.0,2030.0,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",DE,True,20.0,True,True
+WAL,WAL,Western Alliance Bancorp,NYSE,1212545,False,False,833.0,6022.0,State Commercial Banks,DE,True,100.0,True,False
+GAP,GAP,Gap Inc/The,NYSE,39911,False,True,841.0,5651.0,Retail-Family Clothing Stores,DE,True,20.0,True,True
+MSM,MSM,MSC Industrial Direct Co Inc,NYSE,1003078,False,False,845.0,5084.0,Wholesale-Industrial Machinery & Equipment,NY,True,20.0,True,False
+NXST,NXST,Nexstar Media Group Inc,NASDAQ,1142417,False,False,853.0,4833.0,Television Broadcasting Stations,DE,True,20.0,True,False
+CHDN,CHDN,Churchill Downs Inc,NASDAQ,20212,False,False,856.0,7948.0,"Services-Racing, Including Track Operation",KY,True,20.0,True,False
+CHE,CHE,Chemed Corp,NYSE,19584,False,False,858.0,8082.0,Services-Home Health Care Services,DE,True,20.0,True,False
+TFX,TFX,Teleflex Inc,NYSE,96943,False,True,859.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,True
+CROX,CROX,Crocs Inc,NASDAQ,1334036,False,False,860.0,3021.0,Rubber & Plastics Footwear,,True,20.0,True,False
+CAG,CAG,Conagra Brands Inc,NYSE,23217,False,True,863.0,2000.0,Food and Kindred Products,DE,True,20.0,True,True
+OMF,OMF,OneMain Holdings Inc,NYSE,1584207,False,False,864.0,6141.0,Personal Credit Institutions,DE,True,20.0,True,False
+ETSY,ETSY,Etsy Inc,NYSE,1370637,False,True,865.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+NOV,NOV,NOV Inc,NYSE,1021860,False,True,866.0,3533.0,Oil & Gas Field Machinery & Equipment,DE,True,20.0,True,True
+EMN,EMN,Eastman Chemical Co,NYSE,915389,False,True,869.0,2821.0,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",DE,True,20.0,True,True
+ZG,ZG,Zillow Group Inc,NASDAQ,1617640,False,False,876.0,7389.0,"Services-Business Services, NEC",WA,True,20.0,True,False
+ARWR,ARWR,Arrowhead Pharmaceuticals Inc,NASDAQ,879407,False,False,878.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,False
+RNG,RNG,RingCentral Inc,NYSE,1384905,False,False,877.0,7374.0,Services-Computer Processing & Data Preparation,,True,20.0,True,False
+LAD,LAD,Lithia Motors Inc,NYSE,1023128,False,False,880.0,5500.0,Retail-Auto Dealers & Gasoline Stations,OR,True,20.0,True,False
+SAIC,SAIC,Science Applications Internati,NASDAQ,1571123,False,False,885.0,7373.0,Services-Computer Integrated Systems Design,DE,True,20.0,True,False
+HXL,HXL,Hexcel Corp,NYSE,717605,False,False,886.0,2821.0,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",DE,True,20.0,True,False
+LYFT,LYFT,Lyft Inc,NASDAQ,1759509,False,False,891.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,False
+FAF,FAF,First American Financial Corp,NYSE,1472787,False,False,892.0,6361.0,Title Insurance,DE,True,20.0,True,False
+WEX,WEX,WEX Inc,NYSE,1309108,False,False,904.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,False
+OLLI,OLLI,Ollie's Bargain Outlet Holding,NASDAQ,1639300,False,False,913.0,5331.0,Retail-Variety Stores,DE,True,20.0,True,False
+ESNT,ESNT,Essent Group Ltd,NYSE,1448893,False,False,916.0,6351.0,Surety Insurance,D0,True,20.0,True,False
+MIDD,MIDD,Middleby Corp/The,NASDAQ,769520,False,False,919.0,3580.0,Refrigeration & Service Industry Machinery,DE,True,20.0,True,False
+AN,AN,AutoNation Inc,NYSE,350698,False,True,921.0,5500.0,Retail-Auto Dealers & Gasoline Stations,DE,True,20.0,True,True
+VRNS,VRNS,Varonis Systems Inc,NASDAQ,1361113,False,False,920.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+ST,ST,Sensata Technologies Holding P,NYSE,1477294,False,False,,3823.0,"Industrial Instruments For Measurement, Display, and Control",,True,20.0,True,False
+WH,WH,Wyndham Hotels & Resorts Inc,NYSE,1722684,False,False,934.0,7011.0,Hotels & Motels,DE,True,20.0,True,False
+BYD,BYD,Boyd Gaming Corp,NYSE,906553,False,False,935.0,7011.0,Hotels & Motels,NV,True,20.0,True,False
+INGR,INGR,Ingredion Inc,NYSE,1046257,False,False,940.0,2040.0,Grain Mill Products,DE,True,20.0,True,False
+FBIN,FBIN,Fortune Brands Innovations Inc,NYSE,1519751,False,True,942.0,2430.0,"Millwood, Veneer, Plywood, & Structural Wood Members",DE,True,20.0,True,True
+BILL,BILL,Bill Holdings Inc,NYSE,1786352,False,False,956.0,7372.0,Services-Prepackaged Software,,True,20.0,True,False
+EXP,EXP,Eagle Materials Inc,NYSE,918646,False,False,964.0,3241.0,"Cement, Hydraulic",DE,True,20.0,True,False
+CAR,CAR,Avis Budget Group Inc,NASDAQ,723612,False,False,974.0,7510.0,Services-Auto Rental & Leasing (No Drivers),DE,True,20.0,True,False
+TREX,TREX,Trex Co Inc,NYSE,1069878,False,False,978.0,2400.0,Lumber & Wood Products (No Furniture),DE,True,20.0,True,False
+LSTR,LSTR,Landstar System Inc,NASDAQ,853816,False,False,981.0,4213.0,Trucking (No Local),DE,True,20.0,True,False
+LEA,LEA,Lear Corp,NYSE,842162,False,False,994.0,3714.0,Motor Vehicle Parts & Accessories,DE,True,20.0,True,False
+CE,CE,Celanese Corp,NYSE,1306830,False,True,999.0,2820.0,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)",DE,True,20.0,True,True
+LKQ,LKQ,LKQ Corp,NASDAQ,1065696,False,True,1003.0,5010.0,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,DE,True,20.0,True,True
+LPX,LPX,Louisiana-Pacific Corp,NYSE,60519,False,False,1006.0,2400.0,Lumber & Wood Products (No Furniture),DE,True,20.0,True,False
+SITE,SITE,SiteOne Landscape Supply Inc,NYSE,1650729,False,False,1012.0,5040.0,Wholesale-Professional & Commercial Equipment & Supplies,DE,True,20.0,True,False
+TNL,TNL,Travel + Leisure Co,NYSE,1361658,False,False,1011.0,7011.0,Hotels & Motels,DE,True,20.0,True,True
+DLB,DLB,Dolby Laboratories Inc,NYSE,1308547,False,False,1013.0,6794.0,Patent Owners & Lessors,DE,True,20.0,True,False
+VVV,VVV,Valvoline Inc,NYSE,1674910,False,False,1024.0,2990.0,Miscellaneous Products of  Petroleum & Coal,,True,20.0,True,False
+CACC,CACC,Credit Acceptance Corp,NASDAQ,885550,False,False,1029.0,6141.0,Personal Credit Institutions,MI,True,20.0,True,False
+M,M,Macy's Inc,NYSE,794367,False,True,1030.0,5311.0,Retail-Department Stores,DE,True,20.0,True,True
+SYNA,SYNA,Synaptics Inc,NASDAQ,817720,False,False,1032.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,False
+BC,BC,Brunswick Corp/DE,NYSE,14930,False,False,1035.0,3510.0,Engines & Turbines,DE,True,20.0,True,False
+PEGA,PEGA,Pegasystems Inc,NASDAQ,1013857,False,False,1036.0,7374.0,Services-Computer Processing & Data Preparation,MA,True,20.0,True,False
+VIRT,VIRT,Virtu Financial Inc,NYSE,1592386,False,False,1037.0,6211.0,"Security Brokers, Dealers & Flotation Companies",DE,True,20.0,True,False
+KBR,KBR,KBR Inc,NYSE,1357615,False,False,1041.0,1600.0,Heavy Construction Other Than Bldg Const - Contractors,DE,True,20.0,True,False
+FND,FND,Floor & Decor Holdings Inc,NYSE,1507079,False,False,1046.0,5211.0,Retail-Lumber & Other Building Materials Dealers,DE,True,20.0,True,False
+IONS,IONS,Ionis Pharmaceuticals Inc,NASDAQ,874015,False,False,1052.0,2834.0,Pharmaceutical Preparations,CA,True,20.0,True,False
+DOX,DOX,Amdocs Ltd,NASDAQ,1062579,False,False,,7371.0,Services-Computer Programming Services,X0,True,20.0,True,False
+MTN,MTN,Vail Resorts Inc,NYSE,812011,False,False,1056.0,7990.0,Services-Miscellaneous Amusement & Recreation,DE,True,20.0,True,False
+VAC,VAC,Marriott Vacations Worldwide C,NYSE,1524358,False,False,1072.0,6531.0,Real Estate Agents & Managers (For Others),X1,True,20.0,True,False
+ALK,ALK,Alaska Air Group Inc,NYSE,766421,False,True,1082.0,4512.0,"Air Transportation, Scheduled",DE,True,20.0,True,True
+GNTX,GNTX,Gentex Corp,NASDAQ,355811,False,False,1089.0,3714.0,Motor Vehicle Parts & Accessories,MI,True,20.0,True,False
+MAT,MAT,Mattel Inc,NASDAQ,63276,False,True,1102.0,3942.0,Dolls & Stuffed Toys,DE,True,20.0,True,True
+PVH,PVH,PVH Corp,NYSE,78239,False,True,1117.0,2320.0,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",DE,True,20.0,True,True
+NVST,NVST,Envista Holdings Corp,NYSE,1757073,False,False,1131.0,3843.0,Dental Equipment & Supplies,DE,True,20.0,True,False
+QTWO,QTWO,Q2 Holdings Inc,NYSE,1410384,False,False,1129.0,7372.0,Services-Prepackaged Software,,True,20.0,True,False
+DNLI,DNLI,Denali Therapeutics Inc,NASDAQ,1714899,False,False,1158.0,2836.0,"Biological Products, (No Diagnostic Substances)",DE,True,20.0,True,False
+RHI,RHI,Robert Half Inc,NYSE,315213,False,True,1168.0,7363.0,Services-Help Supply Services,DE,True,20.0,True,True
+THO,THO,Thor Industries Inc,NYSE,730263,False,False,1169.0,3716.0,Motor Homes,DE,True,20.0,True,False
+PII,PII,Polaris Inc,NYSE,931015,False,False,1174.0,3790.0,Miscellaneous Transportation Equipment,DE,True,20.0,True,False
+OLED,OLED,Universal Display Corp,NASDAQ,1005284,False,False,1185.0,3670.0,Electronic Components & Accessories,PA,True,20.0,True,False
+WK,WK,Workiva Inc,NYSE,1445305,False,False,1186.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+ACHC,ACHC,Acadia Healthcare Co Inc,NASDAQ,1520697,False,False,1187.0,8093.0,"Services-Specialty Outpatient Facilities, NEC",DE,True,20.0,True,False
+COLM,COLM,Columbia Sportswear Co,NASDAQ,1050797,False,False,1191.0,2300.0,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,OR,True,20.0,True,False
+ASH,ASH,Ashland Inc,NYSE,1674862,False,False,1197.0,5160.0,Wholesale-Chemicals & Allied Products,DE,True,20.0,True,False
+POST,POST,Post Holdings Inc,NYSE,1530950,False,False,1222.0,2040.0,Grain Mill Products,MO,True,20.0,True,False
+GPK,GPK,Graphic Packaging Holding Co,NYSE,1408075,False,False,1224.0,2650.0,Paperboard Containers & Boxes,DE,True,20.0,True,False
+FRPT,FRPT,Freshpet Inc,NASDAQ,1611647,False,False,1248.0,2040.0,Grain Mill Products,DE,True,20.0,True,False
+SMG,SMG,Scotts Miracle-Gro Co/The,NYSE,825542,False,False,1249.0,2870.0,Agricultural Chemicals,OH,True,20.0,True,False
+HOG,HOG,Harley-Davidson Inc,NYSE,793952,False,True,1263.0,3751.0,"Motorcycles, Bicycles & Parts",WI,True,20.0,True,True
+ENPH,ENPH,Enphase Energy Inc,NASDAQ,1463101,False,True,1275.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+SLM,SLM,SLM Corp,NASDAQ,1032033,False,False,1283.0,6141.0,Personal Credit Institutions,DE,True,20.0,True,True
+RRR,RRR,Red Rock Resorts Inc,NASDAQ,1653653,False,False,1284.0,7011.0,Hotels & Motels,DE,True,20.0,True,False
+PGNY,PGNY,Progyny Inc,NASDAQ,1551306,False,False,1285.0,8090.0,"Services-Misc Health & Allied Services, NEC",DE,True,20.0,True,False
+IPGP,IPGP,IPG Photonics Corp,NASDAQ,1111928,False,True,1294.0,3674.0,Semiconductors & Related Devices,DE,True,20.0,True,True
+EEFT,EEFT,Euronet Worldwide Inc,NASDAQ,1029199,False,False,1311.0,6099.0,"Functions Related To Depository Banking, NEC",DE,True,20.0,True,False
+YETI,YETI,YETI Holdings Inc,NYSE,1670592,False,False,1350.0,3949.0,"Sporting & Athletic Goods, NEC",DE,True,20.0,True,False
+PENN,PENN,Penn Entertainment Inc,NASDAQ,921738,False,True,1353.0,7011.0,Hotels & Motels,PA,True,20.0,True,True
+BFAM,BFAM,Bright Horizons Family Solutions Inc,NYSE,1437578,False,False,1367.0,8351.0,Services-Child Day Care Services,,True,20.0,True,False
+DXC,DXC,DXC Technology Co,NYSE,1688568,False,True,1375.0,7374.0,Services-Computer Processing & Data Preparation,NV,True,20.0,True,True
+AAP,AAP,Advance Auto Parts Inc,NYSE,1158449,False,True,1386.0,5531.0,Retail-Auto & Home Supply Stores,DE,True,20.0,True,True
+SAM,SAM,Boston Beer Co Inc/The,NYSE,949870,False,False,1394.0,2082.0,Malt Beverages,MA,True,20.0,True,False
+AZTA,AZTA,Azenta Inc,NASDAQ,933974,False,False,1400.0,3559.0,"Special Industry Machinery, NEC",DE,True,20.0,True,False
+FIVN,FIVN,Five9 Inc,NASDAQ,1288847,False,False,1411.0,7374.0,Services-Computer Processing & Data Preparation,DE,True,20.0,True,False
+MAN,MAN,ManpowerGroup Inc,NYSE,871763,False,False,1415.0,7363.0,Services-Help Supply Services,WI,True,20.0,True,False
+RARE,RARE,Ultragenyx Pharmaceutical Inc,NASDAQ,1515673,False,False,1433.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,False
+WU,WU,Western Union Co/The,NYSE,1365135,False,True,1435.0,7389.0,"Services-Business Services, NEC",DE,True,20.0,True,True
+ENOV,ENOV,Enovis Corp,NYSE,1420800,False,False,1495.0,3842.0,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",DE,True,20.0,True,False
+OLN,OLN,Olin Corp,NYSE,74303,False,False,1496.0,2800.0,Chemicals & Allied Products,VA,True,20.0,True,False
+CC,CC,Chemours Co/The,NYSE,1627223,False,False,1498.0,2800.0,Chemicals & Allied Products,DE,True,20.0,True,False
+ZD,ZD,Ziff Davis Inc,NASDAQ,1084048,False,False,1506.0,4822.0,Telegraph & Other Message Communications,,True,20.0,True,False
+INSP,INSP,Inspire Medical Systems Inc,NYSE,1609550,False,False,1514.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,False
+XRAY,XRAY,DENTSPLY SIRONA Inc,NASDAQ,818479,False,True,1522.0,3843.0,Dental Equipment & Supplies,DE,True,20.0,True,True
+BL,BL,Blackline Inc,NASDAQ,1666134,False,False,1526.0,7372.0,Services-Prepackaged Software,DE,True,20.0,True,False
+SRPT,SRPT,Sarepta Therapeutics Inc,NASDAQ,873303,False,False,1531.0,2834.0,Pharmaceutical Preparations,DE,True,20.0,True,False
+OMCL,OMCL,Omnicell Inc,NASDAQ,926326,False,False,1537.0,3571.0,Electronic Computers,DE,True,20.0,True,False
+HUN,HUN,Huntsman Corp,NYSE,1307954,False,False,1562.0,2800.0,Chemicals & Allied Products,DE,True,20.0,True,False
+WHR,WHR,Whirlpool Corp,NYSE,106640,False,True,1561.0,3630.0,Household Appliances,DE,True,20.0,True,True
+TNDM,TNDM,Tandem Diabetes Care Inc,NASDAQ,1438133,False,False,1620.0,3841.0,Surgical & Medical Instruments & Apparatus,DE,True,20.0,True,False
+RH,RH,RH,NYSE,1528849,False,False,1643.0,5712.0,Retail-Furniture Stores,DE,True,20.0,True,False
+TRIP,TRIP,TripAdvisor Inc,NASDAQ,1526520,False,True,1694.0,7370.0,"Services-Computer Programming, Data Processing, Etc.",DE,True,20.0,True,True
+HELE,HELE,Helen of Troy Ltd,NASDAQ,916789,False,False,1715.0,3634.0,Electric Housewares & Fans,D0,True,20.0,True,False
+FOXF,FOXF,Fox Factory Holding Corp,NASDAQ,1424929,False,False,1739.0,3751.0,"Motorcycles, Bicycles & Parts",DE,True,20.0,True,False
+FMC,FMC,FMC Corp,NYSE,37785,False,True,1784.0,2800.0,Chemicals & Allied Products,DE,True,20.0,True,True
+CABO,CABO,Cable One Inc,NYSE,1632127,False,False,1984.0,4841.0,Cable & Other Pay Television Services,DE,True,20.0,True,False
+OZK,OZK,Bank OZK,NASDAQ,1569650,False,False,,,,AR,True,20.0,True,False
+PLNT,PLNT,Planet Fitness Inc,NYSE,1637207,False,False,,7997.0,Services-Membership Sports & Recreation Clubs,DE,True,20.0,True,False

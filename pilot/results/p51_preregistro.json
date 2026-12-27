@@ -1,0 +1,86 @@
+{
+ "id": "p51",
+ "titulo": "Aprender directamente los pesos de la cartera, sin y con costes (CPZ)",
+ "fecha_preregistro": "2026-12-23 (UTC)",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de las tres versiones. Visto: solo ejecuciones con el signo de cada mes al azar, que conservan el riesgo y borran las primas.",
+ "conocido_de_antes": [
+  "p49: p32 en CPZ, Sharpe neto 0,66 en 1987-2011 y 0,26 en 2004-2011; un modelo sin residualizar en carteras neutrales a beta, 1,14 y 0,56",
+  "p50: esa vía no mejoró a p32 en 2012-2026",
+  "diagnóstico de p50: IC positivo en CPZ 2012-2016",
+  "CPZ hasta 2016 ya se usó en el TFM"
+ ],
+ "hipotesis": "elegir los pesos de las señales para maximizar el Sharpe neto mejora el reparto a partes iguales",
+ "datos": {
+  "panel": "CPZ mensual, 500 mayores, 26 características que también existen en el motor 2012-2026",
+  "aprende": "cada enero con todo lo anterior desde 1967",
+  "desarrollo": "1977-1986: elige theta y z una vez por versión",
+  "decision": "1987-2016 (360 meses); tramo reciente 2004-2016 (156 meses)",
+  "coste": "10 pb por dólar negociado"
+ },
+ "versiones": {
+  "IGUAL": "los 11 temas de p32 a igual peso",
+  "PESOS": "pesos aprendidos sin costes",
+  "COSTES (principal)": "pesos aprendidos con costes dentro del objetivo"
+ },
+ "igual_en_las_tres": "características, neutralidad a mercado y beta, ajuste por volatilidad, tope 1,5 %, banda 0,05 %, motor de p49",
+ "parametros": {
+  "z (freno hacia el reparto igual)": [
+   0.01,
+   0.1,
+   1,
+   10
+  ],
+  "theta": [
+   0.25,
+   0.5,
+   1
+  ]
+ },
+ "contrastes": {
+  "principal": "COSTES - IGUAL",
+  "descriptivos": [
+   "PESOS - IGUAL: qué aporta aprender",
+   "COSTES - PESOS: qué aporta meter los costes"
+  ]
+ },
+ "filtro_todo": [
+  "COSTES mejora a IGUAL en Sharpe neto >= 0,15 en 1987-2016",
+  "p < 0,05 (bootstrap por bloques, una cola)",
+  "mejora > 0 en 2004-2016",
+  "Sharpe neto de COSTES >= 0,60 en 2004-2016"
+ ],
+ "decision": {
+  "PASA": "se preregistra aparte, sin cambios, una única ejecución en 2012-2026",
+  "NO_AYUDA": "en otro caso; se cierra el aprendizaje directo lineal de pesos en CPZ, sin más valores de z o theta"
+ },
+ "potencia": {
+  "error_dif_1987_2016": 0.23,
+  "error_dif_2004_2016": 0.43,
+  "minimo_para_p<0,05": "una mejora observada de unos 0,38",
+  "para_80_por_ciento": "una mejora verdadera de unos 0,57",
+  "error_sharpe_2004_2016": "unos 0,28"
+ },
+ "pruebas": {
+  "solucion": "única (dos puntos de partida, misma solución); derivada comprobada; con freno enorme devuelve IGUAL; coste 0 coincide con la fórmula exacta",
+  "senal_plantada": "misma prima en una señal lenta y otra rápida: la rápida pesa 0,40 de la lenta sin costes y 0,14 con costes",
+  "informacion_futura": "1e-14",
+  "placebo": "Sharpe bruto entre -0,15 y 0,10",
+  "neutralidad": "1e-16"
+ },
+ "avisos": [
+  "CPZ no es una muestra virgen",
+  "la señal y la compra usan el mismo cierre: favorece a la reversión",
+  "versión lineal: no captura lo que haría una red como la de Cramer",
+  "los costes de 10 pb son bajos para los años 80 y 90",
+  "2004-2016 tiene poca precisión",
+  "si la señal ha desaparecido desde 2017, un buen resultado aquí no garantiza nada en 2012-2026"
+ ],
+ "codigo": {
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ }
+}

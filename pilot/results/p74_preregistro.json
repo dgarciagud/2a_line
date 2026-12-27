@@ -1,0 +1,84 @@
+{
+ "id": "p74",
+ "titulo": "Neutralidad sectorial en LightGBM + optimizador con 26 características y seis trimestrales",
+ "fecha_preregistro": "2026-12-26 08:50 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de las versiones neutrales",
+ "origen": "petición del usuario tras ver p73",
+ "conocido_de_antes": [
+  "p73 M4Q: 1,72 en 1987-2016, 1,07 en 2004-2016; Darwinex 0,56 (2,14 / -0,52)",
+  "p70 descompuesta por sectores: 0,0 % anual de apuestas sectoriales, 4,5 % dentro de sector; desde 2023-09, 0,0 % y 0,1 %",
+  "p32 y p72, neutrales a sector: 0,25 y 0,17"
+ ],
+ "versiones": {
+  "BASE": "p73 M4Q",
+  "SECTOR": "PRINCIPAL: objetivo dentro de sector y optimizador con cada sector a cero",
+  "CARTERA": "descriptiva: predicciones de BASE, solo optimizador neutral"
+ },
+ "sectores": {
+  "CPZ": "industria SIC de 2 dígitos de la época, por grupos de IndMom (OSAP) del mes anterior; las de menos de 10 empresas y las que no tienen dato, juntas",
+  "2017 en adelante": "12 sectores FF con el SIC vigente hoy en la SEC",
+  "descartado": "sector inferido por comovimiento: coincide con el SIC de la SEC en el 46 % en 2012-2016"
+ },
+ "PASA_si_SECTOR": [
+  "Darwinex 2020-07..2026-11: Sharpe neto >= 0,60",
+  "positivo en 2020-07..2023-08 y 2023-09..2026-11",
+  ">= 0,30 con costes dobles",
+  "en CPZ 2004-2016 no pierde más de 0,10 frente a BASE"
+ ],
+ "si_pasa": "solo cuenta demo: es la prueba número 33 sobre los mismos años y elegida tras ver resultados",
+ "si_no_pasa": "sin variantes de sectores, umbrales, parámetros o universo",
+ "pruebas": {
+  "informacion_futura": "0,0",
+  "apuesta_sectorial": "0,000 (BASE 0,247 en el ensayo)",
+  "ensayo_inventado": "SECTOR - BASE +0,16 (error 0,20) en Darwinex y -0,09 (error 0,12) en 1987-2016: diferencias de ese tamaño son ruido",
+  "sin_converger": 0
+ },
+ "avisos": [
+  "77 meses: error del Sharpe alrededor de 0,40",
+  "lista de Darwinex de hoy",
+  "el SIC de hoy se aplica a todo el tramo desde 2017",
+  "industrias en CPZ y sectores amplios después: granularidad distinta"
+ ],
+ "codigo": {
+  "src/p74_sectorial.py": "6359b19f1ccc98f73b47f43eb1c95e567ae84dea0c674f5aa96159f0cca813a0",
+  "src/p74_baja.py": "9f59c28fd38c5619faeaa2bfc4cdc3d42afe46713849183ac6c1ab87a991a2a3",
+  "src/p73_completa.py": "528dce2f27284d10bddea3fea1b9a3c74988be52e68b721f74143d72de770a68",
+  "src/p73_senales.py": "938d54c4fb64ef04ee094bdbe7b2b5184cc73d5ae27732cbd5d688f072163234",
+  "src/p72_cuentas.py": "546c57897973f53d44bb52af450b7a36ab128134814e97aab3524390c2526da0",
+  "src/p70_darwinex.py": "d5d815589361a71f23bdd186b1df08ddc6eb7376389255ae1e509b9d572fbe66",
+  "src/p70_carac.py": "090c247b442e7293d7aea0be8461c11d57c99f80c60afe80aa2245f50c8cb06e",
+  "src/p70_academicas.py": "c3d21d6dde099c36a991e5875fbd954e6e9a8286c099d8fb4b4393d24f9aea89",
+  "src/p70_panel.py": "41b3102c0988159b41931c09554df82187d1e5c0e1a0d59c0e5dcbe9276a89c6",
+  "src/p70_volumen.py": "353c1ad57463c568f491b60a7f868db0b74208f395b024abe47b7d9059c3c63a",
+  "src/p32_referencia_v2.py": "a0d389a33e4278cb4885f9348286fd32d52b4316b4345c4ea09c60f2810a43c6",
+  "src/p69_escalera.py": "e5d09ffad8676d398ce17d75f445e28344e5dea4d15027483687654f3ef8842e",
+  "src/p68_amplia_opt.py": "1c86773b81cca594f32b6fbbae2d99958274d41469a780a6709101582414febc",
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250",
+  "data/processed/p70/carac_lista.parquet": "a1164e1bb9e8d71f0ef62d93a01a7e9c713927c69006abb476b4c34d7a680e22",
+  "data/processed/p70/carac_sp.parquet": "088476292f6b816cc8e8032d1daeaff2158e10f760a629c6a6303babcd9d569d",
+  "data/processed/p70/panel.parquet": "c7b347c933620d9a03fdefa73bbae7f665a2b58ac297d59b45b724449eb5a159",
+  "data/processed/p70/precios.pkl": "597ec12b199356f6bb70a85771d1532b063a8123c2e33e4edf6ce42ff1bd95e2",
+  "data/processed/p70/volumen.parquet": "b3d3c34be4cf9242e68a12a7f98ee40daa9679df0588dab2db78b5587a7f4efe",
+  "data/processed/p53/segmentos.pkl": "0b317123e48fdf42a0b7c594fe1734f651760dc31a10eb8ee97e7b3b0cceccb3",
+  "results/p65_universo_darwinex.csv": "ed9db9c9d13f1bd04dcabe36510c14c27fbf4b2ac9b5fd7c3b5f7482463ba6f2",
+  "data/processed/p73/sec.parquet": "46d2606d5413ebca0246be50687e6b642c4752f98dd96a6386694b3314ee515e",
+  "data/raw/osap_firma/senales.parquet": "1a667310edf50dceb0e79544571e4da0ee6253baf0d96134b54541486b64f1a5",
+  "data/raw/osap_firma/trimestrales2.parquet": "88f0a9ee246cc6f34fe64bff7229dadcb4f5d527f79da8ae94fd91856f9d05eb",
+  "data/processed/p56/enlace.parquet": "b23e23a168454be8612c00f522568c3b606c8edf9d7e28d7a7c4d935ad3a34e2",
+  "results/p69_series.csv": "706ac823d5fe74004ca81a3ca1c1b257b990751aaee35591d3a36ab9e1ffdc03",
+  "data/raw/osap_firma/indmom.parquet": "11ce8f38c65dbf0c2d5a031555c675b0e288c4cb2ffeb97ce73c3c9f0c5c59e5",
+  "results/p73_etapa1_series.csv": "9cb0a2ecd84ff6a3e8435dd1982af9a6397e28fb91fc87c27cf4619390f327b0",
+  "results/p73_etapa2_series.csv": "7bb5deada3364e2ac7640f11f30056a7d5837cf8dfdc9152d85113bbe4fbe20e"
+ }
+}

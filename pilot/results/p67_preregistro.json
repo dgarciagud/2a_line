@@ -1,0 +1,90 @@
+{
+ "id": "p67",
+ "titulo": "Los 11 temas de p32 en las 800 empresas más negociadas en lugar de las 500 mayores (CPZ, 1987-2011)",
+ "fecha_preregistro": "2026-12-25 13:48 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real con este universo. Solo ejecuciones con el signo de cada mes al azar",
+ "conocido_de_antes": [
+  "IGUAL, neto a 10 pb: 0,69 en 1987-2011; 0,89 en 1987-2003; 0,22 en 2004-2011",
+  "p61: en los fondos analizados, las empresas de fuera de nuestro panel rindieron casi igual que las de dentro y juntarlas mejoró casi siempre (2019-2026)",
+  "el TFM usó todo el panel de CPZ, incluidas estas empresas, para estudiar las características, y p49 aprendió con las 1.000 mayores: no es una muestra virgen"
+ ],
+ "hipotesis": "los mismos temas funcionan en las empresas añadidas y repartir entre más empresas mejora el Sharpe neto",
+ "universo": {
+  "regla": "cada mes, las 800 con más volumen en dólares, sin inmobiliarias. Imita la lista de Darwinex (p66: corte de unos 30 M$ diarios en 2019 y 5 de 70 REIT)",
+  "por_que_800": "las 665 de Darwinex son 1,59 veces las 419 de p32; 500 x 1,59 = 795. Un solo tamaño, no se ajusta",
+  "volumen": "DolVol de OSAP del mes anterior a la inversión (OSAP lo mide dos meses antes); en el 7-11 % sin enlace, estimado con los puestos de tamaño y rotación (R2 0,92-0,95)",
+  "inmobiliarias": "sector estimado por correlación (RlEst), unas 12-15 al mes: es aproximado",
+  "composicion": "el 40 % de las 800 no está entre las 500 mayores; puesto mediano por tamaño de las añadidas, 720"
+ },
+ "versiones": {
+  "IGUAL": "referencia, 500 mayores por tamaño",
+  "AMPLIA (PRINCIPAL, única que decide)": "800 más negociadas sin inmobiliarias, una sola cartera",
+  "VOL500 (control)": "500 más negociadas sin inmobiliarias",
+  "NUEVAS (parte del filtro)": "solo las de AMPLIA que no están entre las 500 mayores"
+ },
+ "costes": {
+  "principal": "10 pb por dólar negociado en las 500 mayores y 20 pb en el resto",
+  "informativo": "10 pb en todas",
+  "referencia_hoy": "comisión mediana de Darwinex: 1,3 pb en las de p32 y 2,8 pb en las adicionales, más el diferencial, que no está medido",
+  "no_incluye": "préstamo de títulos ni swaps"
+ },
+ "filtro_todo": [
+  "AMPLIA - IGUAL >= 0,10 de Sharpe neto, 1987-2011",
+  "mejora > 0 en 2004-2011",
+  "NUEVAS: t >= 2 neto (Newey-West), 1987-2011",
+  "NUEVAS > 0 en 2004-2011"
+ ],
+ "por_que_no_se_pide_p<0,025": "exigiría una mejora de 0,19 y descartaría casi siempre una mejora real de 0,15. A cambio el filtro deja pasar más errores, y por eso PASA no basta para operar. El p-valor se publicará igual",
+ "decision": {
+  "PASA": "preregistro aparte y una sola ejecución de p32 con la lista de Darwinex completa desde julio de 2020, cuando la lista ya estaba fijada, bajando antes los datos de las adicionales. Sería la confirmatoria número 30",
+  "NO_PASA": "p32 sigue solo con las empresas del S&P 500; no se prueban otros tamaños (600, 1.000), otros costes, otra definición de volumen ni VOL500 o NUEVAS sueltas"
+ },
+ "potencia": {
+  "error_de_la_mejora": {
+   "1987-2011": 0.097,
+   "1987-2003": 0.117,
+   "2004-2011": 0.191
+  },
+  "probabilidad_de_pasar": {
+   "mejora real 0": "4-13 %",
+   "mejora real 0,10": "29-36 %",
+   "mejora real 0,15": "51-56 %",
+   "mejora real 0,20": "70-73 %",
+   "mejora real 0,30": "90 %"
+  },
+  "supuesto": "cálculo aproximado, con Sharpe neto de las nuevas de 0,3 a 0,8 y correlación 0 o 0,5"
+ },
+ "pruebas": {
+  "IGUAL frente al motor de p49": "1,4e-17",
+  "neutralidad": "2e-16",
+  "coste_anual": {
+   "IGUAL": 0.0058,
+   "AMPLIA": 0.0099,
+   "NUEVAS": 0.0196
+  },
+  "placebo_prima_igual_en_todas": "mejora bruta 0,13 y neta 0,02: el mayor coste se come casi toda la ganancia",
+  "placebo_prima_solo_en_las_500": "empeora 0,14 neto"
+ },
+ "avisos": [
+  "lo más probable es que no pase",
+  "la mejora posible es pequeña: AMPLIA e IGUAL se parecen 0,89",
+  "el volumen del Nasdaq está contado de más en los años antiguos, así que puede sobrar tecnología",
+  "el nombre del universo es parecido, no idéntico: Darwinex tiene huecos que no se pueden explicar",
+  "IGUAL incluye inmobiliarias y AMPLIA no",
+  "aunque pase, no lleva p32 a 0,60 por sí solo"
+ ],
+ "cuenta_de_pruebas": "no usa 2012-2026; siguen 29 confirmatorias",
+ "codigo": {
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250"
+ }
+}

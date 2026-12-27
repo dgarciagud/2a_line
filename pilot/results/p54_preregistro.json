@@ -1,0 +1,99 @@
+{
+ "id": "p54",
+ "titulo": "Aprender la cartera a varias velocidades y con árboles (CPZ)",
+ "fecha_preregistro": "2026-12-24",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de VELOC ni ARBOLES. Visto: solo ejecuciones con el signo de cada mes al azar o con señales plantadas.",
+ "conocido_de_antes": [
+  "REF es p51 COSTES: Sharpe neto 1,01 en 1987-2016 y 0,53 en 2004-2016",
+  "p49: LightGBM y ridge que predicen rentabilidades, sin mejora en 2012-2026 (p50)",
+  "p46: el Sharpe de las primas cae década a década en CPZ"
+ ],
+ "hipotesis": "olvidar lo antiguo a varias velocidades y añadir combinaciones no lineales mejora los pesos aprendidos de p51, sobre todo desde 2004",
+ "datos": {
+  "panel": "CPZ mensual, 500 mayores, 26 características",
+  "aprende": "cada enero con lo anterior desde 1967",
+  "desarrollo": "1977-1986: elige solo el número de árboles",
+  "decision": "1987-2016; tramo reciente 2004-2016",
+  "coste": "10 pb por dólar negociado"
+ },
+ "versiones": {
+  "REF": "p51 COSTES",
+  "VELOC": "REF con semividas de 36 meses, 120 meses e infinita, mezcladas cada enero según su Sharpe neto real de los últimos 60 meses",
+  "ARBOLES (principal)": "VELOC más árboles de profundidad 3 que maximizan el mismo objetivo neto de costes; paso 3 %"
+ },
+ "fijo_sin_elegir": {
+  "z": 0.1,
+  "theta": 0.5,
+  "semividas": [
+   36,
+   120,
+   "infinita"
+  ],
+  "mezcla": "exp(Sharpe de 60 meses)/suma; iguales con menos de 24 meses",
+  "profundidad": 3,
+  "hoja_minima": "peso efectivo 2000 filas"
+ },
+ "se_elige": {
+  "arboles": [
+   10,
+   30,
+   100
+  ]
+ },
+ "contrastes": {
+  "principal": "ARBOLES - REF",
+  "descriptivos": [
+   "VELOC - REF: qué aporta la velocidad",
+   "ARBOLES - VELOC: qué aporta la no linealidad"
+  ]
+ },
+ "filtro_todo": [
+  "mejora sobre REF >= 0,10 en 2004-2016",
+  "Sharpe neto >= 0,60 en 2004-2016 (como REF tiene 0,53, lo implica la condición anterior)",
+  "mejora sobre REF > 0 con p < 0,025 en 1987-2016 (bootstrap por bloques, una cola)",
+  "no peor que VELOC en 1987-2016"
+ ],
+ "decision": {
+  "PASA": "se preregistra aparte una única ejecución en 2012-2026 con los datos reparados de p53",
+  "NO_AYUDA": "en otro caso; se cierran en CPZ las velocidades y los árboles sobre este objetivo, sin variantes"
+ },
+ "compromiso_p51": "p51 cerró el aprendizaje lineal en CPZ. VELOC es lineal: cuenta como prueba adicional y no puede adoptarse aunque sea la mejor",
+ "potencia": {
+  "error_dif_1987_2016": 0.08,
+  "error_dif_2004_2016": 0.12,
+  "nota": "medido en placebo; con primas reales puede ser mayor",
+  "minimo_para_p<0,025": "mejora observada de unos 0,16",
+  "error_sharpe_2004_2016": "unos 0,28"
+ },
+ "pruebas": {
+  "equivalencia_con_p51": "1e-6 relativo sin olvido",
+  "gradiente": "numérico/analítico 0,99998",
+  "informacion_futura": 0,
+  "velocidad": "señal que cambia de signo en 1974, peso en 1980: -0,02 (36 m), +0,03 (120 m), +0,05 (toda)",
+  "no_linealidad": "interacción plantada: correlación 0,01-0,02 el lineal, 0,27-0,34 con 100 árboles",
+  "placebo": "Sharpe bruto 0,06-0,19 y no pasa el filtro",
+  "sobreajuste": "con 100 árboles el objetivo de entrenamiento sube de 4 a 9 veces en placebo"
+ },
+ "fallos_corregidos_antes_de_congelar": [
+  "el gradiente chocaba con la precisión de LightGBM y los árboles no crecían con muestras largas: se reescala",
+  "tras corregirlo crecían demasiado: paso del 10 % al 3 %, calibrado solo con placebo",
+  "la comprobación de información futura no recalculaba volatilidades: corregida"
+ ],
+ "avisos": [
+  "CPZ está muy usada; el umbral es más exigente que en p51",
+  "2004-2016 tiene poca precisión: 0,60 y 0,53 no se distinguen por sí solos",
+  "señal y compra usan el mismo cierre, lo que favorece a la reversión y a los modelos rápidos",
+  "los pesos se reestiman una vez al año: la memoria corta reacciona con hasta 12 meses de retraso",
+  "un buen resultado hasta 2016 no garantiza nada después"
+ ],
+ "codigo": {
+  "src/p54_velocidades.py": "d0d0a92bec7aa0188b15be02875f2b43cbf133c15fa9b127bdea08db6296671c",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "enmienda_2026-12-24": "La primera ejecución se paró antes de guardar o mostrar ningún resultado: la comprobación de que REF reproduce p51 comparaba 360 meses con 480. Se corrige solo esa línea; el cálculo no cambia y no tiene azar. No se vio ningún dato."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "p50",
+ "titulo": "La MEZCLA de p49 aplicada una sola vez a 2012-2026",
+ "fecha_preregistro": "2026-12-23 (UTC)",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de M, MEZCLA o V0RES en 2012-2026. Visto: rotación, costes y pesos con rentabilidades barajadas y modelos entrenados con datos barajados.",
+ "conocido_de_antes": [
+  "p32 en 2012-2026: Sharpe neto 0,29 (TODOS) y 0,22 (LISTA_DARWINEX)",
+  "p47: otros modelos entrenados con CPZ dieron 0,20-0,41 neto en este periodo",
+  "p49: MEZCLA 0,80 neto en 2001-2011 y 0,48 en 2004-2011"
+ ],
+ "hipotesis": "la mezcla mejora a p32 también en 2012-2026",
+ "datos": {
+  "periodo": "2012-02..2026-11, 178 meses, tres segmentos (WIKI, AlgoSeek, Yahoo)",
+  "universos": [
+   "TODOS (unas 484 acciones)",
+   "LISTA_DARWINEX (unas 365)"
+  ],
+  "coste": "0,02 $/acción + 6 pb, máximo 40 pb"
+ },
+ "carteras": {
+  "MEZCLA (principal)": "0.2801 de p32 y el resto de M; pesos de p49",
+  "M": "modelo residual, libros B1 y B2, theta 0,5",
+  "V0": "p32 de referencia",
+  "V0RES": "descriptiva: señal de p32 en los libros de M. No decide y no puede adoptarse con este resultado, aunque gane"
+ },
+ "traducciones_obligadas": [
+  "modelos entrenados solo con CPZ: reentrenados cada enero de 2012 a 2017 y fijos después (CPZ acaba en 2016-12)",
+  "26 características equivalentes; las que faltan valen el centro del rango",
+  "volatilidad con la misma regla de p49; pendiente de los 60 meses anteriores, primero de CPZ y luego del motor",
+  "beta de 252 días en vez de su rango",
+  "factores de B1 con la historia que haya desde 2010: 24 meses al empezar, 60 desde 2015",
+  "ejecución al cierre del día siguiente a la señal"
+ ],
+ "decision": {
+  "FUERTE": "MEZCLA mejora a V0 en los dos universos, Sharpe neto >= 0,60 en TODOS y alfa neta de M con t >= 2 -> pasa a demo como candidata a sustituir a p32",
+  "INDICIO": "mejora en los dos universos, Sharpe neto >= 0,30 y t >= 1 -> demo en paralelo con p32",
+  "NO_AYUDA": "en otro caso -> se cierra; sin variantes de esta idea en 2012-2026"
+ },
+ "potencia": {
+  "error_sharpe": "unos 0,26 en 14,8 años",
+  "error_dif_MEZCLA_V0": 0.18,
+  "si_el_sharpe_verdadero_fuera_0,48": "habría cerca de un 32 % de probabilidad de ver >= 0,60",
+  "alfa": "hace falta una razón de información de unos 0,73 para tener un 80 % de probabilidad de t >= 2"
+ },
+ "pruebas": {
+  "mismo_modelo_que_p49": 0.0,
+  "V0_reproduce_p32_referencia": "1e-16",
+  "informacion_futura": "inventar los precios desde 2019-06-28 no cambia las carteras hasta esa fecha (0)",
+  "barajado": "Sharpe bruto entre -0,12 y 0,14",
+  "neutralidad": "mercado y beta 1e-16",
+  "equivalencia_caracteristicas": {
+   "parecido_perfil": {
+    "BEME": 0.9489178698534716,
+    "E2P": 0.8355785575177956,
+    "S2P": 0.911984687732927,
+    "CF2P": 0.8835104029088277,
+    "D2P": 0.7261998857972677,
+    "ROE": 0.9505078529914667,
+    "OP": 0.8511966856564004,
+    "CF": 0.7751907432752329,
+    "PM": 0.9423116679508663,
+    "PROF": 0.8075430175476086,
+    "ROA": 0.9147008189515703,
+    "CTO": 0.8924409640906142,
+    "r12_2": 0.8118867205671676,
+    "Rel2High": 0.9275424470521269,
+    "Investment": 0.6302043298504931,
+    "DPI2A": 0.7322518929996373,
+    "NOA": 0.6465421228953437,
+    "OA": 0.640418868082552,
+    "AC": 0.9466974309300644,
+    "Lev": 0.5070292444171488,
+    "C": 0.849960298655371,
+    "Beta": 0.9272776168036212,
+    "IdioVol": 0.9265617096020999,
+    "Resid_Var": 0.8794028019716582,
+    "ST_REV": 0.9679723228608651,
+    "LME": 0.849957098615439
+   },
+   "global": 0.8452559969449192
+  }
+ },
+ "numero_de_pruebas": "29 confirmatorias en esta muestra; unas 99 con la exploración de p47. DSR con ambas",
+ "avisos": [
+  "muestra ya usada: un resultado bueno no sería una confirmación limpia; uno malo sí sería informativo",
+  "las características contables no miden exactamente lo mismo que en CPZ: Lev 0,51, Investment 0,63, OA 0,64 y NOA 0,65 son las menos parecidas; gp_at falta en el 44 % de los casos",
+  "M no es neutral a sector porque CPZ no trae sectores; se informa de la exposición máxima",
+  "M tiene unas 480 posiciones: con un millón de euros son unos 2.000 € por valor, viable pero con redondeos",
+  "no incluye el coste de préstamo de los cortos, igual que p32",
+  "el modelo no aprende nada posterior a 2016"
+ ],
+ "codigo": {
+  "src/p50_mezcla.py": "d05da810dbda43de7f48f038c4a5e684e08659cd198764af7afd0f838a638cec",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_referencia.py": "f8e6b553e2562c7ec076fee4121b566693b328fb27b11213c4b1edcd5d046fb2",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p33_rotacion.py": "983e79bfdef194d2bfbc6c1df5e668c5bb48f4293f2ec3c9ff4ca8ecfe91f618",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937",
+  "src/p39_escalera.py": "e63fe97736a32a45886246ba45014590b4fddde81b506bd16a43285d83630e8a",
+  "src/p44_control_cap.py": "84f15ebf14cf0a0bae5895b9d7f1f111d5be5e828a5f28423e7529f16ccbd8fd",
+  "results/p49_resultado.json": "d9ba496bfbc74c2d2f7b0ee75826b68c015b0542dd334471a466cbd273b3c7bd",
+  "results/p32_referencia.csv": "a6bc52226b550771c6aee4d5781892a3b5eba7b4deed9d2d2967abc08ac8d478"
+ }
+}

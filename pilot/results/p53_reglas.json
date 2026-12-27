@@ -1,0 +1,18 @@
+{
+ "id": "p53",
+ "tipo": "corrección de datos",
+ "fecha": "2026-12-24",
+ "fijado": "antes de calcular cobertura, acuerdo o parecido de los datos reparados",
+ "reglas_de_reparacion": "docstring de src/p53_reparacion.py",
+ "acuerdo_minimo": 0.8,
+ "tolerancia_JKP": 0.03,
+ "aceptacion_por_caracteristica": [
+  "la cobertura no baja",
+  "el parecido con el factor JKP (2012-2025) no baja más de 0,03",
+  "el sustituto concuerda con el dato publicado donde existen ambos (Spearman medio >= 0,8), si la característica usa sustituto"
+ ],
+ "despues": "p32 se recalcula una sola vez con las características aceptadas y sin cambiar ninguna regla. El dato reparado pasa a ser la referencia salga mejor o peor.",
+ "no_se_mira": "rentabilidad media ni Sharpe hasta cerrar la reparación",
+ "sha256": "f6b016c9848f65050ad58c23c1c27103415744fdc4bd005ab2242a2003359988",
+ "nota": "huella actualizada tras corregir un fallo de sintaxis (y.eq) que impedía ejecutar; no se había medido nada"
+}

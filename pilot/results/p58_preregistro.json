@@ -1,0 +1,124 @@
+{
+ "id": "p58",
+ "titulo": "Predecir y optimizar frente a aprender la cartera directamente (CPZ)",
+ "fecha_preregistro": "2026-12-24 11:21 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de LINEAL_OPT, IGUAL_OPT o LINEAL_REG. Visto: ejecuciones con signo de cada mes al azar o prima plantada, y la varianza real de carteras de señales al azar en 1977-1986",
+ "conocido_de_antes": [
+  "Sharpe neto 1987-2011 / 2004-2011: DIRECTO (p51) 1,05 / 0,38; IGUAL 0,69 / 0,22; dos pasos sin optimizador y con LightGBM, entrenado con 1.000 empresas (p49 BRUTO) 1,14 / 0,56",
+  "p45, 2012-2026: optimizador completo sobre p32 0,23 frente a 0,29; sus versiones sencillas 0,47 y 0,46"
+ ],
+ "pregunta": "con las mismas empresas, características y costes, ¿es mejor predecir y optimizar o aprender la cartera?",
+ "versiones": {
+  "LINEAL_OPT (principal)": "ridge con freno 0,1 hacia partes iguales (el mismo z de p51) sobre retorno relativo ajustado por volatilidad; optimizador media-varianza con costes, tope 1,5 %, bruto <= 1, neutral a mercado y beta",
+  "IGUAL_OPT": "11 temas a partes iguales con el mismo optimizador; su escala es una pendiente estimada con el pasado",
+  "LINEAL_REG": "la misma predicción con la regla de p49",
+  "DIRECTO": "p51 COSTES",
+  "IGUAL": "p51 IGUAL"
+ },
+ "riesgo": {
+  "riesgo": "CARACT",
+  "tabla_1977_1986_senales_al_azar": {
+   "DIAG": {
+    "varianza_real_relativa_a_DIAG": 1.0,
+    "real/prevista": 0.9376969485410648
+   },
+   "PCA5": {
+    "varianza_real_relativa_a_DIAG": 1.0655371730229823,
+    "real/prevista": 1.3559719752548038
+   },
+   "PCA10": {
+    "varianza_real_relativa_a_DIAG": 1.0942056592704918,
+    "real/prevista": 1.5538942442493806
+   },
+   "CARACT": {
+    "varianza_real_relativa_a_DIAG": 0.9068635629085808,
+    "real/prevista": 1.0501310064055212
+   },
+   "CARACT_PCA5": {
+    "varianza_real_relativa_a_DIAG": 1.0577450015698497,
+    "real/prevista": 1.7427561972868226
+   }
+  }
+ },
+ "se_elige_con_1977_1986": {
+  "gamma": [
+   10,
+   30,
+   100
+  ],
+  "kappa (parte del coste que cuenta el optimizador)": [
+   0.25,
+   0.5,
+   1
+  ],
+  "theta (LINEAL_REG)": [
+   0.25,
+   0.5,
+   1
+  ],
+  "nota": "9 combinaciones, frente a 12 que tuvo p51"
+ },
+ "datos": {
+  "decision": "1987-2011",
+  "reciente": "2004-2011",
+  "no_se_mira": "2012-2016 ni 2012-2026"
+ },
+ "filtro_metodo": [
+  "LINEAL_OPT gana a DIRECTO >= 0,10 en 1987-2011",
+  "p < 0,05 (una cola)",
+  "gana a DIRECTO en 2004-2011",
+  "gana a LINEAL_REG en 1987-2011"
+ ],
+ "decision": {
+  "dos_pasos_mejor": "cumple las cuatro: el método de dos pasos sustituye a DIRECTO como modelo que se lleva sobre el papel en la demo",
+  "no": "se mantiene DIRECTO, y se cierra la comparación en CPZ sin otros riesgos, gammas ni modelos",
+  "2012_2026": "solo si además LINEAL_OPT tiene Sharpe neto >= 0,60 en 2004-2011; se preregistraría aparte",
+  "IGUAL_OPT": "descriptiva: responde a la duda de p45, no puede adoptarse"
+ },
+ "potencia": {
+  "error_dif_1987_2011": 0.14,
+  "error_dif_2004_2011": 0.24,
+  "minimo_para_p<0,05": "unos +0,23",
+  "nota": "medido en placebo frente a LINEAL_REG"
+ },
+ "pruebas": {
+  "optimizador": "coincide con otro solver (pesos, dif. <= 0,6 %)",
+  "informacion_futura": "3e-18",
+  "neutralidad": "4e-16",
+  "placebo": "Sharpe bruto -0,17 a -0,03",
+  "real/prevista": 0.87,
+  "simulado": "con prima conocida, dos pasos y DIRECTO empatan; el optimizador gana a la regla en unos 0,2"
+ },
+ "avisos": [
+  "CPZ muy usada",
+  "datos mensuales: correlaciones menos precisas que con datos diarios; PCA no mejoró a la diagonal",
+  "al salir del modelo elegido basado en características, los dos métodos son parecidos en teoría: se espera poca diferencia",
+  "optimizador de un solo periodo: kappa aproxima el reparto del coste en el tiempo",
+  "un ganador aquí no resuelve la caída desde 2004"
+ ],
+ "codigo": {
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "results/p58_config.json": "65802b77c942b1b771ff7510e15c3a783c73d6e1ddbbf29b881ed40f100598de",
+  "results/p54_series.csv": "69f5f4b66977d660c0768acfa9704d4c10f473dc249720f3c2f08018e392b29c",
+  "results/p51_series.csv": "1f9b35b4978a01a488b072254199b707137c05458b03e44de5adf8e4a00317e4",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937",
+  "src/p58_diag/simetria.py": "5f6f16a6360ee95db084791a6441a50f90319c03439988bb13e52d9fb8338d0c"
+ },
+ "enmienda": {
+  "fecha": "2026-12-24 11:25 UTC",
+  "antes_de_ver_resultados_reales": true,
+  "motivo": "con prima plantada, dos pasos salía peor que DIRECTO (0,20 frente a 0,45). La regresión no tenía el freno hacia partes iguales que sí tiene DIRECTO: la comparación no era simétrica",
+  "cambio": "el ridge usa el mismo freno que p51; nada más",
+  "simulaciones (6, media del Sharpe neto)": {
+   "DIRECTO": 0.225,
+   "dos pasos sin freno": 0.137,
+   "dos pasos con freno": 0.2,
+   "misma predicción con regla": 0.01
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "p46",
+ "titulo": "Señales lentas y rápidas: la lenta decide qué tener y la rápida cuándo operar",
+ "fecha_preregistro": "2026-12-23",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de las reglas nuevas. Visto: autocorrelaciones, rotación, costes y pesos con señales reales; rentabilidades solo barajadas entre acciones. Conocido de antes: p32, p33, p45 y el IC univariante de las características en CPZ (TFM).",
+ "motivo": "los costes restan 0,24 puntos de Sharpe a p32 y las señales rápidas obligan a mover toda la cartera; quitarlas (p33) ahorra coste pero pierde rentabilidad",
+ "velocidad": {
+  "regla": "rápida si la autocorrelación de rangos a un mes es < 0,25; el corte cae en un hueco (de 0,03 a 0,46), así que el valor exacto no influye",
+  "rapidas_CPZ": [
+   "ST_REV"
+  ],
+  "rapidas_motor": [
+   "seas_2_5an",
+   "ret_1_0",
+   "rskew_21d"
+  ],
+  "nota": "Seasonality se parte: seas_2_5an es rápida y coskew lenta. Low Risk y Profit Growth quedan en la lenta"
+ },
+ "reglas": {
+  "V0": "p32: todas las señales, 100/100 con permanencia 150",
+  "V1_PRINCIPAL": "objetivo de la puntuación lenta con las mismas reglas; una orden se ejecuta si la rápida no la contradice (mismo signo) y si no espera al mes siguiente. Se ejecuta siempre si la acción sale del universo o si pesa más del 1,5 %",
+  "PLACEBO": "V1 con la señal rápida barajada entre acciones cada mes: mismo retraso sin información",
+  "LENTA": "descriptiva, solo fase A: lenta sin esperas",
+  "DOS": "descriptiva, solo fase A: dos carteras, lenta y rápida, al 50 % del bruto con órdenes compensadas"
+ },
+ "sin_parametros_ajustados": "ni esperas máximas, ni ritmos, ni umbrales elegidos con rentabilidades",
+ "fase_A": {
+  "datos": "CPZ, 500 mayores por capitalización cada mes, 1967-01..2011-12 (540 meses)",
+  "temas": "10 lentos + reversión (sin Profit Growth, Seasonality ni rskew_21d)",
+  "neutral": "beta (rango) y mercado; sin sector, CPZ no lo trae",
+  "coste": "10 pb por dólar negociado, como el medio de p32 en el motor (9,9); no son los costes históricos",
+  "filtro (todo)": [
+   "mejora de Sharpe neto V1 - V0 >= 0,10",
+   "p < 0,05 de una cola (bootstrap de bloques de 6 meses)",
+   "mejora > 0 en 2001-2011",
+   "V1 mejor que los 39 placebos (p = 1/40 si ninguno lo iguala)"
+  ],
+  "si_no_pasa": "NO_AYUDA; la fase B no se ejecuta"
+ },
+ "fase_B": {
+  "datos": "motor S&P 500 con dato corregido, 2012-02..2026-11, TODOS y LISTA_DARWINEX; una sola ejecución con V0, V1 y 19 placebos",
+  "decision": {
+   "SUSTITUYE": "TODOS: Sharpe neto >= 0,30, mejora >= 0,10 sobre p32 con p < 0,05, y mejora > 0 en LISTA",
+   "INDICIO": "lo mismo con 0,05 <= p < 0,15",
+   "NO_AYUDA": "en otro caso"
+  },
+  "informe": "subperiodos, costes, PnL sin costes, placebo, DSR con N = 28, alfa FF5 + momentum",
+  "despues": "aunque sustituya, demo antes que cuenta; no se prueban variantes de esta regla en la muestra"
+ },
+ "potencia": {
+  "error_dif_sharpe_A": 0.09,
+  "mejora_detectable_A": "unos 0,15",
+  "error_dif_sharpe_B": 0.16,
+  "mejora_detectable_B": "unos 0,26"
+ },
+ "rotacion_prevista": {
+  "A": {
+   "V0": 0.233,
+   "V1": 0.103,
+   "LENTA": 0.137,
+   "DOS": 0.418
+  },
+  "B_TODOS": {
+   "V0": 0.29,
+   "V1": 0.128
+  },
+  "B_LISTA": {
+   "V0": 0.279,
+   "V1": 0.122
+  }
+ },
+ "pruebas": {
+  "V0 reproduce p32_referencia": "diferencia máxima 1e-16 en ambos brazos",
+  "informacion_futura": "alterar rentabilidades futuras no cambia las carteras anteriores (0)",
+  "tope": "peso máximo 1,5 %"
+ },
+ "avisos": [
+  "CPZ es mensual: la señal y la compra usan el mismo cierre. El rebote entre compra y venta infla la reversión, sobre todo antes de 2001; por eso se exige mejora en 2001-2011",
+  "la señal rápida de A es solo la reversión; en el motor son tres características",
+  "CPZ no es virgen: se usó en el TFM y se conoce que ST_REV era fuerte",
+  "en B, solo el ahorro de costes ya valdría unos 0,13 puntos si no se perdiera señal; el placebo separa ahorro e información",
+  "p33 y p45 ya probaron operar menos en 2012-2026; esta es la prueba 28 en esa muestra"
+ ],
+ "codigo": {
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "results/p46_config.json": "b185d4ad8e092bd4ab7d6bceec41a3c29b0d0d927cf8ef2fb77893e296e4d121",
+  "src/p32_referencia.py": "f8e6b553e2562c7ec076fee4121b566693b328fb27b11213c4b1edcd5d046fb2",
+  "results/p32_referencia.csv": "a6bc52226b550771c6aee4d5781892a3b5eba7b4deed9d2d2967abc08ac8d478"
+ }
+}

@@ -1,0 +1,7 @@
+{"fecha": "2026-12-25", "tipo": "diagnóstico descriptivo de fondos comparables; no cambia p32 ni suma ensayos",
+ "escrito_antes_de": "ver rentabilidades o posiciones de estos fondos, salvo VMNFX, QMNIX, BDMIX, QLEIX y BTAL, ya vistos en p60",
+ "seleccion": "registro anual de series de la SEC 2011-2026. Grupo A: 'market neutral' en el nombre y acciones (fuera inmobiliarios, cripto y rastreadores de ETF). Grupo B: largo-corto de acciones con gestión cuantitativa declarada. Vivos o cerrados, con informes N-PORT desde 2019-09",
+ "rentabilidad": "la mensual que cada fondo declara en N-PORT (3 meses por informe), neta de comisiones, menos letras. Clase con más historia. Grupo B además sin beta",
+ "medidas": ["Sharpe por periodo 2019-07/2020-12 y 2021-01/2026-09, y todo", "alfa con FF5+momentum", "exposición a los 13 temas de p32 en acciones de nuestro panel y R2 de los pesos", "tipo de proceso, señales y sectores según folleto e informes anuales"],
+ "pregunta": "¿qué comparten los que funcionan y qué los separa de los que no?",
+ "avisos": ["los fondos funcionan desde 2019-07 a 2026-09: pocos regímenes", "muchas comparaciones con pocos fondos: sirve para formular hipótesis, no para confirmarlas"]}

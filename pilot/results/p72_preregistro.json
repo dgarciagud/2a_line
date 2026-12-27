@@ -1,0 +1,98 @@
+{
+ "id": "p72",
+ "titulo": "Cambios en las cuentas trimestrales, comprando en la primera sesión tras su publicación",
+ "fecha_preregistro": "2026-12-25 23:39 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de estas carteras. Solo rentabilidades con el signo de cada mes al azar y primas inventadas",
+ "confirmatoria": "número 31 en 2012-2026",
+ "hipotesis": "usar los cambios contables en cuanto se publican, y no a fin de mes, da una rentabilidad neta que p32 no recoge",
+ "conocido_de_antes": [
+  "p71: Anomaly Time, empresas grandes 1998-2016, 0,53 % en 30 días y 0,91 % en 120, sin costes",
+  "p71: carteras públicas de sorpresas trimestrales y reacción al anuncio, positivas en 2017-2025",
+  "p26: comprar según la reacción del precio a los resultados, Sharpe bruto 0,00 desde 2012 en grandes",
+  "p56-p57: las noticias sobre beneficios no mejoran en 2004-2011",
+  "p32 ya contiene niq_su, saleq_su, at_gr1 y cowc_gr1a, usados a fin de mes; sus temas se han visto en 2012-2026"
+ ],
+ "senales": {
+  "RESULTADOS (+)": [
+   "niq_su",
+   "saleq_su",
+   "niq_at_chg1",
+   "opq_at_chg1",
+   "ocfq_at_chg1"
+  ],
+  "BALANCE (-)": [
+   "at_gr1",
+   "noa_gr1a",
+   "cowc_gr1a",
+   "chcsho_12m"
+  ],
+  "peso": "dos bloques a igual peso; dentro de cada bloque, media de puestos; sin dato = neutral; mínimo 5 señales, 2 por bloque",
+  "por_que_sin_aprender_pesos": "no hay años anteriores con hora de publicación y cuentas trimestrales gratuitas donde entrenar sin gastar la muestra"
+ },
+ "cartera": {
+  "universo": "S&P 500 con miembros históricos, 2012-02..2026-11 (178 meses), unas 472 empresas activas",
+  "compra": "cierre de la primera sesión que abre después de publicarse el informe en la SEC (mediana 17 horas entre publicación y apertura)",
+  "permanencia": "hasta el informe siguiente, máximo 75 sesiones",
+  "limites": "neutral a sector y beta, bruto <= 1, máximo 1,5 % por acción; no se opera un desvío menor de 5 pb salvo informe nuevo",
+  "costes": "0,02 $/acción + 6 pb (12 pb fuera del S&P 500), máximo 40 pb; sin swaps; sensibilidad con préstamo del 0,5 % en cortos y con costes dobles"
+ },
+ "versiones": {
+  "RAPIDA": "PRINCIPAL y única que decide",
+  "TARDIA": "control: lo mismo 21 sesiones después",
+  "CORTA": "descriptiva: solo 21 sesiones",
+  "RESULTADOS, BALANCE": "descriptivas: un solo bloque",
+  "DARWINEX": "RAPIDA y TARDIA en la lista actual desde 2020-07 (77 meses; lista de hoy, con sesgo a favor)"
+ },
+ "decision": {
+  "PASA": "neto >= 0,60; positivo en 2012-02..2019-06 y en 2019-07..2026-11; >= 0,30 con costes dobles; positivo en la lista de Darwinex -> cuenta demo",
+  "SUMA": "neto >= 0,30; positivo en las dos mitades y en la lista; alfa frente a p32 con t >= 2; RAPIDA > TARDIA -> se puede preparar un plan que la combine con p32; no se opera sola",
+  "NO_PASA": "en otro caso -> se cierra. Sin variantes de señales, permanencia, velocidad, costes o universo. Las descriptivas no se adoptan aunque ganen"
+ },
+ "potencia": {
+  "error_del_sharpe": 0.26,
+  "sharpe_neto_que_espero": "0,2-0,4 (cifras de Anomaly Time llevadas a bruto 1, menos 0,57 % anual de costes y algo de desgaste)",
+  "probabilidad_de_neto_0,60_y_dos_mitades": {
+   "0": 0.01,
+   "0,2": 0.06,
+   "0,3": 0.12,
+   "0,45": 0.29,
+   "0,6": 0.5,
+   "0,8": 0.78
+  }
+ },
+ "comprobaciones": {
+  "cobertura": "965 de 967 empresas; niq_su 77 % de los informes en 2012 y >= 89 % desde 2013; saleq_su 65 % en 2012, 74-80 % en 2013-2019 y >= 92 % desde 2020",
+  "parecido_con_OSAP": {
+   "niq_su~EarningsSurprise": 0.9,
+   "saleq_su~RevenueSurprise": 0.8
+  },
+  "parecido_con_las_señales_equivalentes_de_p32": 0.69,
+  "sesiones_que_se_adelanta_a_p32": "mediana 10",
+  "retraso_tras_el_comunicado_de_resultados": "10-Q: 49 % en un día o menos, mediana 1,0; 10-K: 21 %, mediana 13,2 días",
+  "informacion_futura": "0 de 9.144 señales cambian con cuentas cortadas en 2018-06 (40 empresas); 0,0 de diferencia en pesos con precios e informes cambiados desde el 5-8-2019",
+  "prima_plantada": "0,3 % por desviación en 21 sesiones sube el Sharpe 0,47 en dos sorteos; TARDIA recoge la mitad",
+  "azar": "tres ensayos sin prima dan bruto 0,05, -0,44 y 0,11",
+  "coste": "0,57 % anual; rotación 2,8 veces al año por lado; beta media 0,015"
+ },
+ "avisos": [
+  "la información es en gran parte la de p32: la novedad es llegar unas 10 sesiones antes",
+  "el comunicado suele salir antes que el informe: parte del movimiento ya ha pasado",
+  "2012-2026 está muy usada",
+  "un informe con error corregido después entra con la cifra publicada entonces, salvo etiquetas que la SEC haya borrado"
+ ],
+ "codigo": {
+  "src/p72_trimestrales.py": "03197b0046cfcb652508efdf9c9fc9577bba9e300ef8d5b3f7352a654696cf85",
+  "src/p72_cuentas.py": "546c57897973f53d44bb52af450b7a36ab128134814e97aab3524390c2526da0",
+  "src/p32_referencia_v2.py": "a0d389a33e4278cb4885f9348286fd32d52b4316b4345c4ea09c60f2810a43c6",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937",
+  "src/p36_holdout.py": "e8c4b9e592424e0c0848a30768bc7af8436aff8ae5fb2f22708bcbba5ea0aa99"
+ },
+ "datos_sha256": {
+  "data/processed/p72/informes.parquet": "9527fee2812f5d2c7fc23619a405b10fb9361493f5c925ac5f75d6921cd646ce",
+  "data/processed/p53/segmentos.pkl": "0b317123e48fdf42a0b7c594fe1734f651760dc31a10eb8ee97e7b3b0cceccb3",
+  "data/processed/p70/panel.parquet": "c7b347c933620d9a03fdefa73bbae7f665a2b58ac297d59b45b724449eb5a159",
+  "data/processed/p70/precios.pkl": "597ec12b199356f6bb70a85771d1532b063a8123c2e33e4edf6ce42ff1bd95e2",
+  "results/p53_series.csv": "999693de96c6805f74fd770d5bfcd906344d5c059ea5890f8f3d805ed8dea890",
+  "results/p65_universo_darwinex.csv": "ed9db9c9d13f1bd04dcabe36510c14c27fbf4b2ac9b5fd7c3b5f7482463ba6f2"
+ }
+}

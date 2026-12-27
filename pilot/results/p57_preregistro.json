@@ -1,0 +1,84 @@
+{
+ "id": "p57",
+ "titulo": "Aprender a la vez los pesos de las 26 características y las 9 señales de noticias",
+ "fecha_preregistro": "2026-12-24 07:32 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real. Visto: solo ejecuciones con el signo de cada mes al azar o con una señal plantada",
+ "origen": "petición expresa del usuario tras p56. Reabre dos vías cerradas (p51/p54 en CPZ y noticias en p56): es una segunda oportunidad, y por eso p < 0,025 en lugar de 0,05",
+ "conocido_de_antes": [
+  "p56: NOTICIAS sola, Sharpe neto 0,33 en 1987-2003 y -0,26 en 2004-2011; añadida a partes iguales, +0,07",
+  "p56: AnnouncementReturn + NumEarnIncrease 0,47 en 1987-2011 y 0,23 en 2004-2011",
+  "con 26 entradas, ya visto: lineal 1,05 / 1,31 / 0,38 y árboles 1,17 / 1,43 / 0,50 en 1987-2011 / 1987-2003 / 2004-2011"
+ ],
+ "hipotesis": "un algoritmo que cuenta los costes puede sacar de las noticias lo que se perdía a partes iguales",
+ "versiones": {
+  "LINEAL (principal)": "p51 COSTES con 35 entradas frente a 26",
+  "ARBOLES (descriptiva)": "p54 ARBOLES, 100 árboles, con 35 entradas frente a 26. No puede adoptarse por sí sola"
+ },
+ "fijo_sin_elegir": {
+  "z": 0.1,
+  "theta": 0.5,
+  "arboles": 100,
+  "freno": "hacia 11 temas + noticias como tema 12, a partes iguales",
+  "escala_del_freno": "la de las 26 originales, para que sin noticias salga exactamente p51"
+ },
+ "datos": {
+  "decision": "1987-2011",
+  "reciente": "2004-2011",
+  "aprende": "cada enero con lo anterior desde 1967; las noticias existen desde los años 70 y las recomendaciones desde 1993",
+  "no_se_mira": "2012-2016"
+ },
+ "filtro_todo (LINEAL)": [
+  "mejora sobre 26 entradas >= 0,10 en 1987-2011",
+  "p < 0,025 (bootstrap por bloques, una cola)",
+  "mejora > 0 en 2004-2011",
+  "Sharpe neto >= 0,60 en 2004-2011"
+ ],
+ "decision": {
+  "PASA": "se preregistra aparte una única ejecución en 2012-2026",
+  "NO_PASA": "se cierra el aprendizaje de pesos con noticias en CPZ, sin subconjuntos de señales, otros frenos ni otros algoritmos"
+ },
+ "potencia": {
+  "error_dif_lineal": {
+   "1987-2011": 0.03,
+   "2004-2011": 0.05
+  },
+  "error_dif_arboles": {
+   "1987-2011": 0.06,
+   "2004-2011": 0.11
+  },
+  "nota": "medido en placebo, donde el algoritmo opera menos; con datos reales será mayor",
+  "error_sharpe_2004_2011": "unos 0,35"
+ },
+ "pruebas": {
+  "noticias vacías = p51": "2e-5 relativo",
+  "noticia plantada": "peso de -0,02 a 0,26, la primera de 35",
+  "informacion_futura": "6e-14",
+  "neutralidad": "3e-16",
+  "placebo": "Sharpe bruto 0,06 y 0,10; no pasa"
+ },
+ "avisos": [
+  "CPZ muy usada y señales publicadas porque funcionaron en parte de estos años",
+  "7 de las 9 señales no tienen fuente en vivo comprobada",
+  "señal y compra al mismo cierre",
+  "10 pb es poco para los años 80 y 90"
+ ],
+ "codigo": {
+  "src/p57_conjunto.py": "30384ca883ebc16cc6eb98da0a78b0b5b96b37e6055f7bcd28b3516c5fb78626",
+  "src/p54_velocidades.py": "d0d0a92bec7aa0188b15be02875f2b43cbf133c15fa9b127bdea08db6296671c",
+  "src/p56_noticias.py": "3f7cb871848c527d988e69e480515d23cefec435939eec3d34ad89db67d322a5",
+  "src/p56_enlace.py": "a5084fefd32f819a0c1538cd0a90410d65ac0e6f035cc4748065443245034604",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/raw/osap_firma/senales.parquet": "1a667310edf50dceb0e79544571e4da0ee6253baf0d96134b54541486b64f1a5",
+  "data/raw/osap_firma/senales_resto.parquet": "7215cb8c622395fe5761ea78b8f74f768b09a93e909a89a32e106b48fd64de87",
+  "data/processed/p56/enlace.parquet": "b23e23a168454be8612c00f522568c3b606c8edf9d7e28d7a7c4d935ad3a34e2",
+  "data/raw/osap/SignalDoc.csv": "0ceb11020c2138c2477b732948beaac2e67ccaad8428753e3a79af2bb5ea0178",
+  "results/p54_series.csv": "69f5f4b66977d660c0768acfa9704d4c10f473dc249720f3c2f08018e392b29c"
+ }
+}

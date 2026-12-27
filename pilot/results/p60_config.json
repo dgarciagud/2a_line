@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-25", "tipo": "diagnóstico descriptivo, no es una prueba de estrategia ni cambia p32; no suma ensayos porque no se elige ninguna cartera",
+ "escrito_antes_de": "ver exposiciones o atribuciones. Ya se conocían: rentabilidad mensual de los fondos y número/peso total de posiciones",
+ "fondo_principal": "VMNFX (28 trimestres con posiciones, 2019-09 a 2026-06, más 2026-09 parcial). QMNIX secundario: solo acciones de EE. UU. directas, porque parte del periodo usa swaps sin detalle. BDMIX: sin N-PORT localizado por ticker, fuera",
+ "A_universo": "peso bruto dentro y fuera de nuestro panel p53 en la fecha de corte",
+ "B_senales": "exposición = suma(peso x rango centrado [-0.5,0.5]) por característica y por tema, dentro del panel y con sector neutralizado; regresión de pesos sobre los 13 temas por trimestre, R2 medio",
+ "C_atribucion": "posiciones del corte mantenidas hasta el corte siguiente con precios diarios; partes: dentro / fuera del panel; entre sectores / dentro del sector; dentro del panel, parte explicada por los 13 temas / resto. Bruto de costes y comisiones. Control: correlación de la réplica con la rentabilidad real del fondo",
+ "D_copia": "igual, pero comprando el día siguiente a la publicación (unos 60 días después del corte)",
+ "E_series": "regresión de la rentabilidad mensual del fondo sobre factores French+momentum y sobre p32, 2010-2026",
+ "avisos": ["28 trimestres: error de un Sharpe de 0,38", "los fondos se eligieron sabiendo que les fue bien desde 2021", "cualquier idea que salga se preregistra y se prueba con datos anteriores a 2012 o en demo, no en 2019-2026"]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "p76",
+ "titulo": "Cesta de ETF de Darwinex a igual riesgo, con bolsa de EE. UU. por factores",
+ "fecha_preregistro": "2026-12-26 18:31 UTC",
+ "estado": "congelado antes de calcular la rentabilidad de esta cesta; en la preparación no se ha mirado ninguna media de rentabilidad",
+ "conocido_de_antes": [
+  "p47: SPY/IEF/GLD a igual riesgo 0,82 neto y 0,61 en exceso de letras en 2012-2026; IEF no está en Darwinex",
+  "p47: p32 + cesta, 0,36 en 2022-2026",
+  "p47: bolsa + bono con acciones tipo p32, en exceso: 0,67 en 2000-2011",
+  "tendencia con ETF (réplica Muse1): 0,02"
+ ],
+ "cartera": {
+  "bolsa": "60 % EE. UU. (MTUM, VLUE, QUAL, USMV a partes iguales), 26,7 % EFA, 13,3 % EEM",
+  "bonos": "50 % TLT, 50 % TIP",
+  "oro": "GLD",
+  "pesos": "inversos a la volatilidad de 36 meses de cada bloque, suma 100 %, ajuste mensual"
+ },
+ "versiones": {
+  "FACTORES": "principal",
+  "SPY": "control: SPY en lugar de los cuatro factores",
+  "FILTRO": "efectivo al 0 % si la pieza no gana a las letras en 12 meses; sustituye a la principal solo si mejora >= 0,10 en la etapa 1"
+ },
+ "datos": "ETF desde su inicio; antes, carteras de Kenneth French, fondos VUSTX y VIPSX, futuro del oro y medias mensuales del oro hasta 2000-08, menos comisión. Correlación en común 0,88-0,99",
+ "etapa_1": {
+  "periodo": "1993-07..2011-12",
+  "pasa_si": "Sharpe neto en exceso de letras >= 0,40"
+ },
+ "etapa_2": {
+  "solo_si": "pasa la etapa 1",
+  "periodo": "2012-01..2026-11",
+  "PASA": [
+   "Sharpe neto en exceso de letras >= 0,60",
+   "positivo en 2012-01..2019-06 y 2019-07..2026-11",
+   ">= 0,45 con costes dobles y retención del 15 % sobre dividendos"
+  ]
+ },
+ "factores": "se dice que aportan solo si FACTORES - SPY es > 0 en las dos etapas; si no, en demo se usaría SPY",
+ "si_pasa": "cuenta demo",
+ "si_no_pasa": "sin cambiar pesos, piezas, ventanas ni periodos",
+ "potencia": "error del Sharpe en 15 años, 0,26: si el real es 0,45, llega a 0,60 un 28 % de las veces; si es 0,60, un 50 %",
+ "pruebas": {
+  "informacion_futura": "0,0",
+  "calculo_independiente": "0,0",
+  "azar": "0,03 (desviación 0,18)",
+  "coste_anual": "0,03 %",
+  "retencion_anual": "0,27 %"
+ },
+ "avisos": [
+  "no es neutral al mercado",
+  "2012-2026 ya visto con una cesta parecida: un PASA confirma poco",
+  "los ETF se eligen hoy; los de factores nacieron en 2011-2013, tras publicarse sus factores",
+  "bolsa EE. UU. por factores antes de 2012: carteras académicas sin costes de rotación propios",
+  "mensual al cierre, sin un día de retraso",
+  "trato de los dividendos en Darwinex Zero sin confirmar"
+ ],
+ "codigo": {
+  "src/p76_cesta.py": "d6365d2ff373abd8f254ad9443b247167e7cd7f5ef7392c1ad10d85e6f484c71",
+  "src/p76_datos.py": "35245cec72929da2dfde24b0070f35c72578d5a7cf43d72f2becb0305969ec33"
+ },
+ "datos_sha256": {
+  "data/processed/p76/piezas.parquet": "b1c27d0eed6cf694ed20f9d4187e485de9bd8b08187c2a282d4ea1c035dfe13c",
+  "data/processed/p76/dividendos.parquet": "66fa89d9f6ee217558275de7f3a18f0830b029b284f24544b5346bc407ef93fc",
+  "data/processed/p76/letras.parquet": "053a45e42a66c443d6cabda2091f22491d4e5cb32b2396973865047fb38eba8b"
+ }
+}

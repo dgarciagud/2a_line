@@ -1,0 +1,106 @@
+{
+ "id": "p73",
+ "titulo": "LightGBM + optimizador con las 26 características y las seis señales contables trimestrales",
+ "fecha_preregistro": "2026-12-26 00:39 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real con señales trimestrales en estas carteras",
+ "origen": "petición expresa del usuario tras p72. Es una segunda oportunidad para las cuentas trimestrales: por eso p < 0,025 y controles",
+ "conocido_de_antes": [
+  "p69: M4 2,14 en 1987-2003 y 1,17 en 2004-2011",
+  "p57: noticias sobre beneficios en 500 mayores, árboles 0,43 frente a 0,50 en 2004-2011",
+  "p70: M4 0,46 en Darwinex 2020-07..2026-11, negativo desde 2023-09",
+  "p72: cambios trimestrales con regla fija, 0,17",
+  "p71: carteras públicas de sorpresas trimestrales y de roaq, vistas"
+ ],
+ "senales": {
+  "regla": "todas las señales publicadas (Predictor) de OSAP hechas con cuentas trimestrales; ninguna se elige por su resultado",
+  "lista": [
+   "EarningsSurprise",
+   "RevenueSurprise",
+   "ChTax",
+   "NumEarnIncrease",
+   "roaq",
+   "Cash"
+  ],
+  "por_que_no_las_nueve_de_p72": "no existe versión académica antigua de varias; las de balance ya están en las 26 con dato anual",
+  "parecido_SEC_con_OSAP_a_un_mes": {
+   "EarningsSurprise": 0.83,
+   "RevenueSurprise": 0.73,
+   "ChTax": 0.9,
+   "NumEarnIncrease": 0.69,
+   "roaq": 0.96,
+   "Cash": 0.96
+  }
+ },
+ "etapa_1": {
+  "datos": "CPZ, 800 más negociadas, 1987-2016 (2012-2016 no se había medido con este modelo)",
+  "versiones": "M4 (p69), M4Q principal, ROT1 y ROT2 controles con las señales de otra empresa",
+  "pasa_si": [
+   "M4Q - M4 >= 0,10 en 1987-2016",
+   "p < 0,025",
+   "M4Q - M4 >= 0,10 en 2004-2016",
+   "M4Q gana a los dos controles en 2004-2016",
+   "M4Q neto >= 0,60 en 2004-2016"
+  ]
+ },
+ "etapa_2": {
+  "solo_si": "pasa la etapa 1; cuenta como confirmatoria número 32",
+  "datos": "los de p70; trimestrales de la SEC conocidas al cierre de mes",
+  "PASA": [
+   "Sharpe neto >= 0,60",
+   "positivo en 2020-07..2023-08 y 2023-09..2026-11",
+   ">= 0,30 con costes dobles",
+   "mejora a M4"
+  ],
+  "si_pasa": "cuenta demo"
+ },
+ "si_no_pasa": "se cierran las cuentas trimestrales también con LightGBM y optimizador; sin variantes de señales, parámetros o universo",
+ "pruebas": {
+  "informacion_futura": "0,0 en las dos etapas",
+  "azar": "sin prima no opera",
+  "con_prima_base_y_sin_prima_trimestral": "M4Q - M4 -0,02 (error 0,10), NO pasa; un control sube 0,28 en 2004-2016 por puro ruido",
+  "con_prima_trimestral_inventada": "M4Q - M4 +0,36 (error 0,15), pasa",
+  "potencia": "con p < 0,025 hace falta una mejora de unas dos veces el error: 0,20-0,30 en 1987-2016"
+ },
+ "avisos": [
+  "en OSAP las señales llegan alrededor de un mes más tarde que con la SEC",
+  "2004-2011 ya está muy usado",
+  "la lista de Darwinex es la de hoy"
+ ],
+ "codigo": {
+  "src/p73_completa.py": "528dce2f27284d10bddea3fea1b9a3c74988be52e68b721f74143d72de770a68",
+  "src/p73_senales.py": "938d54c4fb64ef04ee094bdbe7b2b5184cc73d5ae27732cbd5d688f072163234",
+  "src/p72_cuentas.py": "546c57897973f53d44bb52af450b7a36ab128134814e97aab3524390c2526da0",
+  "src/p70_darwinex.py": "d5d815589361a71f23bdd186b1df08ddc6eb7376389255ae1e509b9d572fbe66",
+  "src/p70_carac.py": "090c247b442e7293d7aea0be8461c11d57c99f80c60afe80aa2245f50c8cb06e",
+  "src/p70_academicas.py": "c3d21d6dde099c36a991e5875fbd954e6e9a8286c099d8fb4b4393d24f9aea89",
+  "src/p70_panel.py": "41b3102c0988159b41931c09554df82187d1e5c0e1a0d59c0e5dcbe9276a89c6",
+  "src/p70_volumen.py": "353c1ad57463c568f491b60a7f868db0b74208f395b024abe47b7d9059c3c63a",
+  "src/p32_referencia_v2.py": "a0d389a33e4278cb4885f9348286fd32d52b4316b4345c4ea09c60f2810a43c6",
+  "src/p69_escalera.py": "e5d09ffad8676d398ce17d75f445e28344e5dea4d15027483687654f3ef8842e",
+  "src/p68_amplia_opt.py": "1c86773b81cca594f32b6fbbae2d99958274d41469a780a6709101582414febc",
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250",
+  "data/processed/p70/carac_lista.parquet": "a1164e1bb9e8d71f0ef62d93a01a7e9c713927c69006abb476b4c34d7a680e22",
+  "data/processed/p70/carac_sp.parquet": "088476292f6b816cc8e8032d1daeaff2158e10f760a629c6a6303babcd9d569d",
+  "data/processed/p70/panel.parquet": "c7b347c933620d9a03fdefa73bbae7f665a2b58ac297d59b45b724449eb5a159",
+  "data/processed/p70/precios.pkl": "597ec12b199356f6bb70a85771d1532b063a8123c2e33e4edf6ce42ff1bd95e2",
+  "data/processed/p70/volumen.parquet": "b3d3c34be4cf9242e68a12a7f98ee40daa9679df0588dab2db78b5587a7f4efe",
+  "data/processed/p53/segmentos.pkl": "0b317123e48fdf42a0b7c594fe1734f651760dc31a10eb8ee97e7b3b0cceccb3",
+  "results/p65_universo_darwinex.csv": "ed9db9c9d13f1bd04dcabe36510c14c27fbf4b2ac9b5fd7c3b5f7482463ba6f2",
+  "data/processed/p73/sec.parquet": "46d2606d5413ebca0246be50687e6b642c4752f98dd96a6386694b3314ee515e",
+  "data/raw/osap_firma/senales.parquet": "1a667310edf50dceb0e79544571e4da0ee6253baf0d96134b54541486b64f1a5",
+  "data/raw/osap_firma/trimestrales2.parquet": "88f0a9ee246cc6f34fe64bff7229dadcb4f5d527f79da8ae94fd91856f9d05eb",
+  "data/processed/p56/enlace.parquet": "b23e23a168454be8612c00f522568c3b606c8edf9d7e28d7a7c4d935ad3a34e2",
+  "results/p69_series.csv": "706ac823d5fe74004ca81a3ca1c1b257b990751aaee35591d3a36ab9e1ffdc03"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "riesgo": "CARACT",
+ "tabla_1977_1986_senales_al_azar": {
+  "DIAG": {
+   "varianza_real_relativa_a_DIAG": 1.0,
+   "real/prevista": 0.9376969485410648
+  },
+  "PCA5": {
+   "varianza_real_relativa_a_DIAG": 1.0655371730229823,
+   "real/prevista": 1.3559719752548038
+  },
+  "PCA10": {
+   "varianza_real_relativa_a_DIAG": 1.0942056592704918,
+   "real/prevista": 1.5538942442493806
+  },
+  "CARACT": {
+   "varianza_real_relativa_a_DIAG": 0.9068635629085808,
+   "real/prevista": 1.0501310064055212
+  },
+  "CARACT_PCA5": {
+   "varianza_real_relativa_a_DIAG": 1.0577450015698497,
+   "real/prevista": 1.7427561972868226
+  }
+ }
+}

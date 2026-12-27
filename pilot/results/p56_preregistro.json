@@ -1,0 +1,97 @@
+{
+ "id": "p56",
+ "titulo": "Tema de noticias sobre beneficios, etapa A (CPZ + señales por empresa de OSAP)",
+ "fecha_preregistro": "2026-12-24 00:39 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de estas versiones (salvo IGUAL, ya vista en p51). Visto: solo ejecuciones con el signo de cada mes al azar.",
+ "conocido_de_antes": [
+  "p55: carteras públicas brutas de OSAP: AnnouncementReturn 0,81 y AnalystRevision 0,40 en 2004-2011; 0,69 y 0,74 en 2012-2025. La idea sale de haber visto esas tablas",
+  "p55: añadir analistas a balances + precio no mejoró el conjunto (0,91 -> 0,88 en 2004-2016)",
+  "p51: IGUAL, neto, 0,73 en 1987-2016 y 0,49 en 2004-2016",
+  "AnnouncementReturn ya entró en p40 entre muchas señales de precio"
+ ],
+ "hipotesis": "las noticias recientes sobre beneficios aportan rentabilidad que no está en los 11 temas ni en el momentum",
+ "datos": {
+  "universo": "500 mayores de CPZ; enlazadas con OSAP entre el 89 % (1977-86) y el 94 % (2001-11) de las filas",
+  "enlace": "por la secuencia de momentum 12-2 y distancia al máximo; comprobado con características no usadas (BEME~BMdec 0,97; NOA -0,83; PROF 0,73)",
+  "senales": "cierre del mes anterior; sin dato = neutral",
+  "desarrollo": "1977-1986: elige solo theta (0,25/0,5/1)",
+  "decision": "1987-2011 (300 meses); tramo reciente 2004-2011",
+  "coste": "10 pb por dólar negociado",
+  "no_se_mira": "2012-2016 en CPZ"
+ },
+ "versiones": {
+  "NOTICIAS (principal)": [
+   "AnnouncementReturn",
+   "EarningsStreak",
+   "NumEarnIncrease",
+   "AnalystRevision",
+   "REV6",
+   "UpRecomm",
+   "DownRecomm",
+   "ChangeInRecommendation",
+   "ChForecastAccrual"
+  ],
+  "regla_NOTICIAS": "dentro de las cuatro categorías de OSAP, las que miden un cambio o una sorpresa; fuera niveles, posiciones cortas, cobertura y EarningsSurprise (ya está en p32). La elección es conceptual y por tanto discutible: por eso existe CATEGORIA",
+  "CATEGORIA (control)": "las 17 de esas cuatro categorías; ChNAnalyst no tiene datos en grandes empresas, quedan 16",
+  "PUBLICAS (descriptiva)": [
+   "AnnouncementReturn",
+   "NumEarnIncrease"
+  ],
+  "MOMENTUM (control)": "tema de momentum solo",
+  "TEMA12": "11 temas + NOTICIAS a igual peso",
+  "MITAD": "mitad IGUAL, mitad NOTICIAS"
+ },
+ "filtro_todo": [
+  "NOTICIAS: alfa neto frente a IGUAL y MOMENTUM con t >= 2",
+  "NOTICIAS: Sharpe neto >= 0,40",
+  "NOTICIAS: alfa > 0 en 2004-2011",
+  "CATEGORIA: alfa > 0",
+  "la combinación con mayor Sharpe neto (TEMA12 o MITAD) gana a IGUAL >= 0,10",
+  "y gana > 0 en 2004-2011"
+ ],
+ "decision": {
+  "PASA": "etapa B, una sola ejecución y sin cambios de señales: p32 reparado (0,25 / 0,21) con la combinación elegida en A, 2012-02 a 2026-01. Se considera que aporta si mejora el Sharpe neto de TODOS >= 0,10 con p < 0,10, mejora LISTA_DARWINEX y mejora en 2017-2025. El objetivo de 0,60 se informa aparte. Antes hay que enlazar nuestros valores con OSAP y registrar el código",
+  "NO_PASA": "se cierra el tema de noticias sobre beneficios; no se prueban PUBLICAS, señales sueltas ni otros pesos en 2012-2026"
+ },
+ "potencia": {
+  "alfa": "error del IR 0,20 en 25 años: t >= 2 pide un IR observado de 0,40; 80 % de probabilidad de detectarlo exige uno verdadero de 0,57",
+  "error_TEMA12_IGUAL": 0.05,
+  "error_MITAD_IGUAL": 0.13,
+  "error_MITAD_IGUAL_2004_2011": 0.3
+ },
+ "pruebas": {
+  "fecha": "la señal del mes t-1 se parece a la rentabilidad de t-1 (AnnouncementReturn 0,20)",
+  "neutralidad": "1e-16",
+  "placebo": "Sharpe bruto entre -0,10 y 0,20 (error 0,20)",
+  "parecido_puntuaciones": {
+   "NOTICIAS~IGUAL": 0.07,
+   "NOTICIAS~MOMENTUM": 0.35,
+   "NOTICIAS~CATEGORIA": 0.88
+  }
+ },
+ "avisos": [
+  "las señales las publicaron sus autores (1984-2012) porque funcionaron en parte de estos años: el resultado de A está favorecido",
+  "2004-2011 y 2012-2025 se vieron en bruto en p55: ni A ni B son muestras vírgenes",
+  "las señales de analistas y recomendaciones no se pueden calcular hoy en vivo sin una fuente de pago o por comprobar",
+  "las recomendaciones solo existen desde 1993",
+  "10 pb es poco para los años 80 y 90",
+  "señal y compra al mismo cierre"
+ ],
+ "cuenta_de_pruebas": "A no usa 2012-2026. B sería la prueba confirmatoria número 30 en esa muestra",
+ "codigo": {
+  "src/p56_noticias.py": "3f7cb871848c527d988e69e480515d23cefec435939eec3d34ad89db67d322a5",
+  "src/p56_enlace.py": "a5084fefd32f819a0c1538cd0a90410d65ac0e6f035cc4748065443245034604",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/raw/osap_firma/senales.parquet": "1a667310edf50dceb0e79544571e4da0ee6253baf0d96134b54541486b64f1a5",
+  "data/raw/osap_firma/senales_resto.parquet": "7215cb8c622395fe5761ea78b8f74f768b09a93e909a89a32e106b48fd64de87",
+  "data/processed/p56/enlace.parquet": "b23e23a168454be8612c00f522568c3b606c8edf9d7e28d7a7c4d935ad3a34e2",
+  "data/raw/osap/SignalDoc.csv": "0ceb11020c2138c2477b732948beaac2e67ccaad8428753e3a79af2bb5ea0178"
+ }
+}

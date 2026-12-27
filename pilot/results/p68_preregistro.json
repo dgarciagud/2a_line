@@ -1,0 +1,96 @@
+{
+ "id": "p68",
+ "titulo": "Las 800 más negociadas con partes iguales y optimizador con costes por acción (CPZ, 1987-2011)",
+ "fecha_preregistro": "2026-12-25 20:56 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad real de AMPLIA_OPT o PLANO_OPT. Solo ejecuciones con el signo de cada mes al azar y una prima inventada",
+ "conocido_de_antes": [
+  "Sharpe neto 1987-2003 / 2004-2011: AMPLIA con regla (p67) 1,28 / 0,20; IGUAL_OPT (p58) 1,02 / 0,52; IGUAL 0,89 / 0,22",
+  "se propone después de ver los dos: las dos piezas ya se conocían en esta muestra"
+ ],
+ "relacion_con_cierres": "p67 cerró la ampliación con la regla sencilla y p58 cerró las comparaciones de optimizadores en CPZ y dijo que IGUAL_OPT no se adopta. p68 reabre las dos cosas a petición del usuario; por eso exige además Sharpe >= 0,60 en 2004-2011 y confirmación con otros datos",
+ "optimizador": {
+  "formula": "max alfa'w - gamma/2 w'Sw - kappa · suma c_i |w_i - w0_i|",
+  "c_i": "10 pb en las 500 mayores y 20 pb en el resto, por dólar negociado",
+  "w0": "cartera que ya se tiene, tras la deriva del mes",
+  "kappa": "0,25: el coste se paga una vez y se reparte entre 4 meses; la puntuación conserva 0,81 de parecido a 3 meses y 0,71 a 6",
+  "gamma": 30,
+  "de_donde_salen": "los eligió p58 para IGUAL_OPT con 1977-1986 en las 500 mayores; no se vuelve a elegir nada",
+  "alfa": "puntuación a partes iguales x volatilidad x pendiente estimada cada enero con el pasado, en su grupo de empresas",
+  "riesgo": "CARACT de p58",
+  "limites": "neutral a mercado y beta, 1,5 % por acción, bruto <= 1",
+  "coste_que_se_resta": "entero en cada operación, incluidas las ventas de lo que sale del grupo, que el optimizador no prevé",
+  "no_incluye": "préstamo de títulos, swaps ni impacto en el precio"
+ },
+ "versiones": {
+  "AMPLIA_OPT": "PRINCIPAL, única que decide",
+  "IGUAL_OPT": "500 mayores con el mismo optimizador (referencia)",
+  "AMPLIA, IGUAL": "regla de p67",
+  "PLANO_OPT": "descriptiva: el optimizador cree que todas cuestan 10 pb"
+ },
+ "filtro_todo": [
+  "AMPLIA_OPT - IGUAL_OPT >= 0,10 de Sharpe neto, 1987-2011",
+  "AMPLIA_OPT - IGUAL_OPT > 0 en 2004-2011",
+  "AMPLIA_OPT - AMPLIA > 0 en 2004-2011",
+  "Sharpe neto de AMPLIA_OPT >= 0,60 en 2004-2011"
+ ],
+ "decision": {
+  "PASA": "preregistro aparte y una sola ejecución con la lista de Darwinex desde julio de 2020; sería la confirmatoria número 30",
+  "NO_PASA": "se cierra en CPZ la combinación de más empresas y optimizador, sin otros gamma, kappa, costes, tamaños ni modelos de riesgo. IGUAL_OPT y PLANO_OPT no se adoptan aunque salgan mejor"
+ },
+ "potencia": {
+  "error": {
+   "AMPLIA_OPT - IGUAL_OPT": {
+    "1987-2011": 0.145,
+    "2004-2011": 0.23
+   },
+   "AMPLIA_OPT - AMPLIA": {
+    "1987-2011": 0.14,
+    "2004-2011": 0.24
+   },
+   "Sharpe en 2004-2011": 0.35
+  },
+  "probabilidad_de_pasar": {
+   "sin mejora real, Sharpe real 0,2": "2-4 %",
+   "sin mejora real, Sharpe real 0,5": "6-10 %",
+   "mejora 0,15, Sharpe real 0,5": "17-24 %",
+   "mejora 0,15, Sharpe real 0,7": "27-35 %",
+   "mejora 0,30, Sharpe real 0,8": "49-56 %"
+  },
+  "supuesto": "cálculo aproximado"
+ },
+ "pruebas": {
+  "frente a otro solver": "pesos, dif. <= 0,04 %",
+  "informacion_futura": 0,
+  "neutralidad": "3e-16",
+  "sin_converger": 0,
+  "simulado_4_sorteos": {
+   "rotacion_mensual": "0,14 frente a 0,26 con la regla",
+   "coste_anual": "0,44-0,56 % frente a 0,99 %",
+   "costes_por_accion_frente_a_planos": "+0,05 a +0,06 de Sharpe neto en los cuatro",
+   "mejora_sobre_la_regla": "+0,11 a +0,43"
+  },
+  "real/prevista": "0,65-0,71 en simulado, porque el signo al azar borra parte del riesgo común"
+ },
+ "avisos": [
+  "muestra muy usada y resultado parcialmente previsible: es una segunda oportunidad después de p67",
+  "lo más probable es que no pase",
+  "los costes de 1987-2003 eran mayores que 10-20 pb",
+  "volatilidad de la cartera de un 2,5 % anual: rentabilidad en euros pequeña sin apalancamiento"
+ ],
+ "cuenta_de_pruebas": "no usa 2012-2026; siguen 29 confirmatorias",
+ "codigo": {
+  "src/p68_amplia_opt.py": "1c86773b81cca594f32b6fbbae2d99958274d41469a780a6709101582414febc",
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250"
+ }
+}

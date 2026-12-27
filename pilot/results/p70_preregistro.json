@@ -1,0 +1,101 @@
+{
+ "id": "p70",
+ "titulo": "LightGBM con optimizador (peldaño final de p69) en la lista real de Darwinex, 2020-07..2026-11",
+ "fecha_preregistro": "2026-12-25 22:41 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad o acierto real de estas carteras en 2020-2026. Solo rentabilidades con el signo de cada mes al azar y primas inventadas",
+ "confirmatoria": "número 30 en 2012-2026",
+ "conocido_de_antes": [
+  "p69 (CPZ, 800 más negociadas): 2,14 en 1987-2003 y 1,17 en 2004-2011; se elige con esos datos",
+  "p50: una mezcla con LightGBM dio 0,26 neto en 2012-2026 en el S&P 500 y su parte aprendida -0,08 en 2022-2026",
+  "p32 en 2022-2026: 0,29"
+ ],
+ "correccion_de_datos": {
+  "problema": "p50 usó traducciones de las 26 características que no medían lo mismo que CPZ. Parecido por rangos, misma empresa y mes, 2014-2016 (362 empresas): media 0,67; AC 0,07, DPI2A 0,07, OA 0,11, D2P 0,25",
+  "arreglo": "p70_carac.py: media 0,91, mínimo 0,72 (AC y OA). Cada definición se eligió solo por ese parecido",
+  "predicciones_del_modelo_con_datos_propios_frente_a_CPZ": {
+   "traduccion_p50": 0.83,
+   "p70": 0.93
+  },
+  "alcance": "p50 no se recalcula ni se reabre"
+ },
+ "carteras": {
+  "M4_OPT": "PRINCIPAL y única que decide",
+  "M0_OPT, M4_REGLA, M0_REGLA": "descriptivas: qué aporta el modelo y qué el optimizador"
+ },
+ "entrenamiento": "cada enero con todo lo anterior: CPZ hasta 2016, S&P 500 con miembros históricos 2017-01..2020-06 y la lista desde 2020-07. En CPZ 2004-2011, congelar el modelo costaba 0,30 de Sharpe",
+ "universo": "lista oficial del 24-12-2026: corto permitido, sin ARCC, con cuentas en la SEC, un año de precios, volumen mediano de 63 días >= 20 M$ y precio >= 5 $. Entre 616 y 649 empresas",
+ "ejecucion_y_costes": "señal al cierre de mes, compra al cierre del día siguiente; 0,02 $/acción + 6 pb (S&P 500) o 12 pb (resto), máximo 40 pb; sin swaps ni préstamo (sensibilidad con 0,5 % anual en cortos). El diferencial es un supuesto: la tabla de Darwinex no lo publica",
+ "optimizador": {
+  "formula": "max alfa'w - gamma/2 w'Sw - kappa · suma c_i |w_i - w0_i|",
+  "c_i": "10 pb en las 500 mayores y 20 pb en el resto, por dólar negociado",
+  "w0": "cartera que ya se tiene, tras la deriva del mes",
+  "kappa": "0,25: el coste se paga una vez y se reparte entre 4 meses; la puntuación conserva 0,81 de parecido a 3 meses y 0,71 a 6",
+  "gamma": 30,
+  "de_donde_salen": "los eligió p58 para IGUAL_OPT con 1977-1986 en las 500 mayores; no se vuelve a elegir nada",
+  "alfa": "puntuación a partes iguales x volatilidad x pendiente estimada cada enero con el pasado, en su grupo de empresas",
+  "riesgo": "CARACT de p58",
+  "limites": "neutral a mercado y beta, 1,5 % por acción, bruto <= 1",
+  "coste_que_se_resta": "entero en cada operación, incluidas las ventas de lo que sale del grupo, que el optimizador no prevé",
+  "no_incluye": "préstamo de títulos, swaps ni impacto en el precio"
+ },
+ "decision": {
+  "PASA": "Sharpe neto >= 0,60, positivo en las dos mitades (2020-07..2023-08 y 2023-09..2026-11) y >= 0,30 con el doble de costes -> cuenta demo con esta cartera",
+  "INDICIO": "Sharpe neto >= 0,30 y positivo en las dos mitades -> solo seguimiento sin dinero; no se adopta",
+  "NO_PASA": "en otro caso -> se cierra; sin variantes de modelo, entradas, universo, costes o parámetros. Las descriptivas no se adoptan aunque ganen"
+ },
+ "potencia": {
+  "error_del_sharpe_en_77_meses": 0.4,
+  "probabilidad_de_PASA_segun_sharpe_real": {
+   "0": 0.04,
+   "0,3": 0.16,
+   "0,6": 0.41,
+   "0,8": 0.61,
+   "1,0": 0.78,
+   "1,2": 0.9
+  }
+ },
+ "pruebas": {
+  "informacion_futura": "inventar los precios tras la compra del 3-7-2023 no cambia ningún peso hasta esa compra (0,0); las características salen iguales con datos cortados en la señal (3 fechas)",
+  "rentabilidades_al_azar": "no opera",
+  "prima_plantada_en_partes_iguales": "M4_OPT 1,25 y 0,17; M0_OPT 1,56 y 0,98 en dos sorteos",
+  "neutralidad": "2e-16",
+  "sin_converger": 0,
+  "beta_real_media": "0,02-0,03",
+  "filas_comunes_con_p53": "iguales salvo ope_be y oaccruals_at, que no se usan aquí"
+ },
+ "avisos": [
+  "la lista es de hoy: faltan las empresas que Darwinex retiró desde 2020. En CPZ 2005-2011 ese sesgo inflaba LightGBM +0,04-0,08 (error 0,2) y las partes iguales +0,35 (error 0,17): M0_OPT saldrá demasiado bien",
+  "2020-2026 no es virgen para el S&P 500, sí para las 246 adicionales y para este modelo con características corregidas",
+  "77 meses: un Sharpe de 0,60 tiene un margen de error de 0,40",
+  "el diferencial de las adicionales y el préstamo de cortos no están comprobados en MT5"
+ ],
+ "codigo": {
+  "src/p70_darwinex.py": "d5d815589361a71f23bdd186b1df08ddc6eb7376389255ae1e509b9d572fbe66",
+  "src/p70_carac.py": "090c247b442e7293d7aea0be8461c11d57c99f80c60afe80aa2245f50c8cb06e",
+  "src/p70_academicas.py": "c3d21d6dde099c36a991e5875fbd954e6e9a8286c099d8fb4b4393d24f9aea89",
+  "src/p70_panel.py": "41b3102c0988159b41931c09554df82187d1e5c0e1a0d59c0e5dcbe9276a89c6",
+  "src/p70_volumen.py": "353c1ad57463c568f491b60a7f868db0b74208f395b024abe47b7d9059c3c63a",
+  "src/p32_referencia_v2.py": "a0d389a33e4278cb4885f9348286fd32d52b4316b4345c4ea09c60f2810a43c6",
+  "src/p69_escalera.py": "e5d09ffad8676d398ce17d75f445e28344e5dea4d15027483687654f3ef8842e",
+  "src/p68_amplia_opt.py": "1c86773b81cca594f32b6fbbae2d99958274d41469a780a6709101582414febc",
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250",
+  "data/processed/p70/carac_lista.parquet": "a1164e1bb9e8d71f0ef62d93a01a7e9c713927c69006abb476b4c34d7a680e22",
+  "data/processed/p70/carac_sp.parquet": "088476292f6b816cc8e8032d1daeaff2158e10f760a629c6a6303babcd9d569d",
+  "data/processed/p70/panel.parquet": "c7b347c933620d9a03fdefa73bbae7f665a2b58ac297d59b45b724449eb5a159",
+  "data/processed/p70/precios.pkl": "597ec12b199356f6bb70a85771d1532b063a8123c2e33e4edf6ce42ff1bd95e2",
+  "data/processed/p70/volumen.parquet": "b3d3c34be4cf9242e68a12a7f98ee40daa9679df0588dab2db78b5587a7f4efe",
+  "data/processed/p53/segmentos.pkl": "0b317123e48fdf42a0b7c594fe1734f651760dc31a10eb8ee97e7b3b0cceccb3",
+  "results/p65_universo_darwinex.csv": "ed9db9c9d13f1bd04dcabe36510c14c27fbf4b2ac9b5fd7c3b5f7482463ba6f2"
+ }
+}

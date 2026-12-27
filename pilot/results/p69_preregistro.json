@@ -1,0 +1,99 @@
+{
+ "id": "p69",
+ "titulo": "Escalera de modelos de predicción, de partes iguales a LightGBM, en las 800 más negociadas con el optimizador de p68 (CPZ)",
+ "fecha_preregistro": "2026-12-25 21:45 UTC",
+ "estado": "congelado antes de calcular ninguna rentabilidad o acierto real de estos modelos en las 800. Solo rentabilidades con el signo de cada mes al azar y primas inventadas",
+ "relacion_con_p68": "p68 no se lanza por separado: es el peldaño M0 de esta prueba y su preregistro queda sustituido sin haberse ejecutado",
+ "conocido_de_antes": [
+  "TFM (compuestos, 1977-2003): ningún peldaño mejora de forma significativa al anterior",
+  "p39 (S&P 500, 2017-2026): ningún modelo gana a partes iguales",
+  "p57/p58 (500 mayores): aprender ayuda mucho hasta 2003 y nada claro en 2004-2011; ridge + optimizador 1,54 y 0,13",
+  "p67: las 800 con regla, 1,28 y 0,20"
+ ],
+ "escalera": {
+  "M0": "partes iguales (AMPLIA_OPT de p68)",
+  "M1": "Fama-MacBeth (Lewellen)",
+  "M2": "OLS conjunta, peso 1/N(t); control: corr de predicciones con M1 > 0,95",
+  "M3": "ridge; freno en {0,001; 0,01; 0,1; 1; 10} elegido cada enero por IC en los 60 últimos meses del pasado",
+  "M4": "LightGBM, parámetros fijos de p49 (300 árboles, ritmo 0,03, profundidad 3, 2.000 casos mínimos por hoja); sin búsqueda",
+  "sin": "Random Forest ni EBM, a petición del usuario"
+ },
+ "comun": {
+  "entradas": "26 características que forman los 11 temas",
+  "objetivo": "rentabilidad del mes siguiente neutral a mercado y beta, en unidades de volatilidad",
+  "entrenamiento": "cada enero con todo lo anterior desde 1967, en las 800; ventana creciente porque en p54 olvidar antes no ayudó (la guía del TFM pide 10 años)",
+  "escala": "pendiente sobre las predicciones pasadas fuera de muestra desde 1977",
+  "optimizador_costes_y_riesgo": {
+   "formula": "max alfa'w - gamma/2 w'Sw - kappa · suma c_i |w_i - w0_i|",
+   "c_i": "10 pb en las 500 mayores y 20 pb en el resto, por dólar negociado",
+   "w0": "cartera que ya se tiene, tras la deriva del mes",
+   "kappa": "0,25: el coste se paga una vez y se reparte entre 4 meses; la puntuación conserva 0,81 de parecido a 3 meses y 0,71 a 6",
+   "gamma": 30,
+   "de_donde_salen": "los eligió p58 para IGUAL_OPT con 1977-1986 en las 500 mayores; no se vuelve a elegir nada",
+   "alfa": "puntuación a partes iguales x volatilidad x pendiente estimada cada enero con el pasado, en su grupo de empresas",
+   "riesgo": "CARACT de p58",
+   "limites": "neutral a mercado y beta, 1,5 % por acción, bruto <= 1",
+   "coste_que_se_resta": "entero en cada operación, incluidas las ventas de lo que sale del grupo, que el optimizador no prevé",
+   "no_incluye": "préstamo de títulos, swaps ni impacto en el precio"
+  }
+ },
+ "regla_de_subida": "en orden M1, M2, M3, M4: se sube si la mejora mensual de IC de Spearman frente al peldaño aceptado tiene t NW(6) >= 2 en 1977-2003. Se ejecutan y publican los cinco aunque no se suba",
+ "filtro_todo_sobre_el_peldaño_final": [
+  "mejora >= 0,10 de Sharpe neto sobre las 500 mayores con partes iguales y optimizador, 1987-2011",
+  "también > 0 en 2004-2011",
+  "gana a las 800 con regla (p67) en 2004-2011",
+  "Sharpe neto >= 0,60 en 2004-2011",
+  "si el peldaño final no es M0, gana a M0 en 2004-2011"
+ ],
+ "decision": {
+  "PASA": "preregistro aparte y una sola ejecución del peldaño final con la lista de Darwinex desde julio de 2020; confirmatoria número 30",
+  "NO_PASA": "se cierra en CPZ la predicción aprendida y el optimizador con más empresas. No se adopta otro peldaño porque salga mejor, ni se cambian parámetros, entradas, ventana, gamma, kappa o costes"
+ },
+ "descriptivo": "la misma escalera en las 500 mayores, para ver si con más empresas se aprende mejor",
+ "potencia": {
+  "error_mejora_IC": 0.0034,
+  "mejora_IC_para_t2": 0.007,
+  "mejora_IC_con_80%": 0.0095,
+  "error_Sharpe": {
+   "peldaño - M0": {
+    "1987-2011": "0,16-0,22",
+    "2004-2011": "0,29-0,48"
+   },
+   "nivel 2004-2011": 0.35
+  },
+  "probabilidad_de_pasar": "como mucho la de p68 (27-35 % con mejora real 0,15 y Sharpe real 0,7); algo menor si el peldaño final no es M0"
+ },
+ "pruebas": {
+  "M0 frente a p68": "igual (0,86 en el mismo sorteo)",
+  "informacion_futura": 0,
+  "neutralidad": "3e-16",
+  "sin_converger": 0,
+  "prima en partes iguales": "la escalera se queda en M0 y los modelos predicen peor",
+  "prima en un solo tema": "sube a M1 (t 7,3) y se para",
+  "prima que solo ve un modelo no lineal": "sube a M4 (t 5,6)",
+  "corr M1-M2": "0,954 en ese sorteo"
+ },
+ "avisos": [
+  "el peldaño se elige en 1977-2003, justo los años en que ya sabemos que aprender ayuda: es fácil que suba y que falle después",
+  "2004-2011 ya se ha mirado con modelos parecidos: no es una muestra limpia",
+  "cinco modelos sobre una muestra muy usada",
+  "tiempo de cálculo: unos 2-3 minutos"
+ ],
+ "cuenta_de_pruebas": "no usa 2012-2026; siguen 29 confirmatorias",
+ "codigo": {
+  "src/p69_escalera.py": "e5d09ffad8676d398ce17d75f445e28344e5dea4d15027483687654f3ef8842e",
+  "src/p68_amplia_opt.py": "1c86773b81cca594f32b6fbbae2d99958274d41469a780a6709101582414febc",
+  "src/p58_dos_pasos.py": "771e962f7331c6b1418a7e2926e66aa5bf93dcf74280589d7e5f2ca0660fadbf",
+  "src/p67_amplia.py": "0cfb14f1fe3a4dbd62903e12bdcc28fdfd670cd2fb7227faeabb76e9e9450caf",
+  "src/p67_volumen.py": "4ccd76abd5133ae7406bff9371b4f8898a3ea840c15a3f0438668f6c44b2867e",
+  "src/p51_pesos.py": "cf7b3f2e0ce35257ed206b6adf6f369c4558eaf35387d97b4d3cced4550211ff",
+  "src/p49_residual.py": "a3c2d188e66baf48b6c3297c350e7dcd806bd95d8fe9f7c0e2fb637386f18c8e",
+  "src/p46_velocidad.py": "39246bce9a09590b1ab1b1676560e8876baf51d6bbf8fc93618d57af58f9edef",
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "src/p32_multitema.py": "ebfcc354eddacf63926920b8befc9ab8f50d3f958deaf93c02f3f1e665a92e2d",
+  "src/p28_sectorial.py": "e785e4bd14affd06491244f372fc6c271fcd218d7c2487aec1eed4b7c9b80937"
+ },
+ "datos_sha256": {
+  "data/processed/p67_volumen.parquet": "87d9d4246015643754439dc305b15120df30c97cd7f9c5be491491c77ca23250"
+ }
+}

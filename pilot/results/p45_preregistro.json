@@ -1,0 +1,121 @@
+{
+ "id": "p45",
+ "titulo": "p32 con un modelo de riesgo completo en la construcción de la cartera",
+ "fecha_preregistro": "2026-12-23",
+ "estado": "congelado antes de calcular ninguna rentabilidad de p32 con la nueva cartera. Se ha usado: rentabilidades con señales placebo (solo riesgo) y con señales barajadas; rotación, coste, alfa prevista y riesgo previsto con la señal real.",
+ "pregunta": "¿Mejora el Sharpe neto de p32 si los pesos salen de una matriz de covarianzas completa en vez de repartir a igual peso y neutralizar solo sector y beta?",
+ "motivo": "el IC neutral de p32 varía 0,081 al mes frente a 0,045 si las acciones fueran independientes: el 69 % de su varianza es riesgo común que la cartera actual no controla.",
+ "senal": "compuesto de p32 con el dato corregido (p32_referencia), sin cambios",
+ "riesgo": {
+  "modelo": "20 componentes principales de la correlación diaria de 252 días + diagonal específica; volatilidades de 252 días",
+  "eleccion": "mayor cociente alfa/riesgo realizado en 12 señales placebo (combinaciones de los 13 temas con signos y pesos al azar, fijos), entre 6 candidatos; K=20 es el extremo de la rejilla y no se amplía",
+  "validacion_placebo": {
+   "P32": {
+    "cociente_vs_P32": 1.0,
+    "min_placebo": 1.0,
+    "cociente_vs_P32_mensual": 1.0,
+    "vol_diaria_anualizada": 0.04083029419542522,
+    "sesgo_vol_real/prevista": null
+   },
+   "PCA5_252": {
+    "cociente_vs_P32": 1.4606309878614525,
+    "min_placebo": 1.2441763262053023,
+    "cociente_vs_P32_mensual": 1.3302773530920013,
+    "vol_diaria_anualizada": 0.018193486275302196,
+    "sesgo_vol_real/prevista": 1.697056281601218
+   },
+   "PCA10_252": {
+    "cociente_vs_P32": 1.57610521027185,
+    "min_placebo": 1.2908280566690198,
+    "cociente_vs_P32_mensual": 1.4139463208603382,
+    "vol_diaria_anualizada": 0.0161985663765776,
+    "sesgo_vol_real/prevista": 1.636252634756929
+   },
+   "PCA20_252": {
+    "cociente_vs_P32": 1.6626360170911079,
+    "min_placebo": 1.319286397662092,
+    "cociente_vs_P32_mensual": 1.470448041533852,
+    "vol_diaria_anualizada": 0.014794443349133176,
+    "sesgo_vol_real/prevista": 1.6344278550771978
+   },
+   "PCA5_504": {
+    "cociente_vs_P32": 1.4217204790903784,
+    "min_placebo": 1.222096379494864,
+    "cociente_vs_P32_mensual": 1.2791705289982482,
+    "vol_diaria_anualizada": 0.01902721968856375,
+    "sesgo_vol_real/prevista": 1.705877158089825
+   },
+   "PCA10_504": {
+    "cociente_vs_P32": 1.5290244975546656,
+    "min_placebo": 1.28770284970054,
+    "cociente_vs_P32_mensual": 1.3749110360516255,
+    "vol_diaria_anualizada": 0.017011156321633,
+    "sesgo_vol_real/prevista": 1.6290910316936147
+   },
+   "PCA20_504": {
+    "cociente_vs_P32": 1.6449243539999732,
+    "min_placebo": 1.3528982287159634,
+    "cociente_vs_P32_mensual": 1.451615084627375,
+    "vol_diaria_anualizada": 0.015155256638418952,
+    "sesgo_vol_real/prevista": 1.5482175029341136
+   },
+   "DIAGONAL": {
+    "cociente_vs_P32": 1.0537810250396147,
+    "min_placebo": 1.0112181214950802,
+    "cociente_vs_P32_mensual": 1.0371196439625783,
+    "vol_diaria_anualizada": 0.028667539637221136,
+    "sesgo_vol_real/prevista": 1.7375524122125205
+   }
+  }
+ },
+ "cartera": "w* proporcional a S^-1 (alfa - exposiciones a sector y beta), alfa = puntuación x volatilidad; neutral exacto a sector FF12 y beta; bruto 1; tope 1 %; se opera la fracción theta de la distancia a w*; banda de 0,05 %; ejecución al cierre siguiente; coste 0,02 $/acción + 6 pb",
+ "variantes": {
+  "R1_PRINCIPAL": "todas las acciones, covarianza completa",
+  "R2": "las acciones que elige la regla 100/100 con permanencia 150 de p32 y pesos óptimos (más ejecutable)",
+  "R3": "como R1 con covarianza diagonal: separa el efecto de la covarianza del de operar más despacio y usar todas las acciones"
+ },
+ "theta": {
+  "regla": "máximo de 0,53 x señal retenida - coste/volatilidad previstos; no usa rentabilidades",
+  "R1": 0.4,
+  "R2": 0.25,
+  "R3": 0.4,
+  "rotacion_mensual_prevista": {
+   "R1": 0.101,
+   "R2": 0.139,
+   "R3": 0.096
+  }
+ },
+ "evaluacion": "178 meses (2012-02..2026-11); brazos TODOS y LISTA_DARWINEX (señal y riesgo calculados con cada universo); p32_referencia como base",
+ "decision": {
+  "SUSTITUYE": "R1 en L3 neto TODOS: Sharpe >= 0,30, mejora >= 0,10 sobre p32 con p < 0,05 de una cola (bootstrap circular de bloques de 6 meses de la diferencia de Sharpe), y mejora > 0 en LISTA",
+  "INDICIO": "lo mismo con 0,05 <= p < 0,15",
+  "NO_AYUDA": "en otro caso",
+  "descriptivas": "R2 y R3 no pueden sustituir a p32 por sí mismas",
+  "despues": "aunque sustituya, validación hacia delante en demo antes de la cuenta. Si NO_AYUDA, no se prueban otros K, ventanas, theta ni topes en esta muestra"
+ },
+ "umbral": "para un solo modelo principal, p < 0,05 de una cola equivale a t de 1,7-1,9 (calibrado con p42)",
+ "informe": [
+  "L2 y L3 por variante, brazo y subperiodo",
+  "volatilidad, rotación, costes, bruto y número de valores",
+  "R1 frente a R3 (valor de la covarianza)",
+  "PBO, DSR con N = 27 y alfa frente a FF5 + momentum",
+  "redondeo a acciones enteras para cuentas de 100.000, 250.000 y 1.000.000 $"
+ ],
+ "pruebas_previas": {
+  "optimizador": "coincide con un optimizador general (varianza 1,000 veces la mínima sin topes activos y 1,011 con topes)",
+  "informacion_futura": "alterar los precios futuros no cambia las carteras anteriores (diferencia 0)",
+  "P32": "el motor original se recalcula y debe reproducir p32_referencia"
+ },
+ "avisos": [
+  "la mejora con placebo (x1,47 mensual, bruta) es un techo: supone que la rentabilidad no viene de los factores comunes que se eliminan; si la prima de Low Risk o Momentum es una prima por riesgo común, se pierde con él",
+  "con el bruto limitado al 100 %, bajar el riesgo hace que los costes pesen más en Sharpe",
+  "R1 tiene unas 480 posiciones: con 100.000 $ son menos de 200 $ cada una y el redondeo la deformaría",
+  "prueba 25-27 sobre una muestra ya muy usada"
+ ],
+ "codigo": {
+  "src/p45_riesgo.py": "27a502adc95ebd665bb28ac8371be9aaeadf6bae0b8971066dee9dc08efc55e5",
+  "results/p45_config.json": "186849a89154ff17f58f128636f6770bf36226db4e2446b65ff36bb186069934",
+  "src/p32_referencia.py": "f8e6b553e2562c7ec076fee4121b566693b328fb27b11213c4b1edcd5d046fb2",
+  "results/p32_referencia.csv": "a6bc52226b550771c6aee4d5781892a3b5eba7b4deed9d2d2967abc08ac8d478"
+ }
+}
