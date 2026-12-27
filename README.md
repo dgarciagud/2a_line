@@ -102,7 +102,7 @@ El piloto sigue con los pasos p17–p36: datos 2022–2026, universo Darwinex, r
 
 Pasos p37–p44: selección de señales dentro de familia con OSAP (p37) y prueba de amplitud (p38); escalera de modelos de la 2.A con los 13 compuestos como entradas (p39) y la misma entrenada con la rentabilidad neutralizada por sector y beta (p42); ampliación con señales OSAP de precio y negociación (p40); diagnósticos de IC y Sharpe por fold (p41) y de importancia MDA (p43); y control de calidad de la capitalización (p44). Ni la selección, ni los modelos, ni la amplitud mejoran la cartera neta de p32, que sigue siendo la referencia: Sharpe neto 0,29 (t 1,44) en 2012–2026, sin alfa significativo frente a FF5 + momentum. Desde p44 se usa el dato corregido (`pilot/src/p32_referencia.py`, `pilot/results/p32_referencia.json`); p32–p43 conservan el original. Las señales y carteras de Open Source Asset Pricing son de Chen y Zimmermann (openassetpricing.com). p40 necesita además `pilot/src/p40_lanza_sec.sh`, que baja el historial de presentaciones de la SEC con la identidad de `pilot/.env`.
 
-Pasos p45–p76: búsqueda de un Sharpe neto de 0,6 para una cuenta de acciones y ETF al contado de Darwinex Zero, sin apalancamiento. Ninguna versión cumple todos sus criterios en datos recientes.
+Pasos p45–p77: búsqueda de un Sharpe neto de 0,6 para una cuenta de acciones y ETF al contado de Darwinex Zero, sin apalancamiento. Ninguna versión cumple todos sus criterios en datos recientes.
 
 | Pasos | Qué se prueba | Resultado |
 |---|---|---|
@@ -119,8 +119,9 @@ Pasos p45–p76: búsqueda de un Sharpe neto de 0,6 para una cuenta de acciones 
 | p74 | Neutralidad sectorial | No pasa: 0,29 |
 | p75 | Diagnóstico de la caída desde 2023-09 con SHAP | Reversión y tamaño; posible sesgo de la lista actual |
 | p76 | Cesta de ETF a igual riesgo | No pasa: 0,54 en exceso de letras en 2012–2026, frente a 0,60 |
+| p77 | Momentum residual (Blitz, Huij y Martens) en las 800 más negociadas, 1970–2026; descriptivo | Sharpe bruto de 1,2–1,3 por década hasta 1999, casi nulo en 2000–2020 y 0,47 desde julio de 2020 (0,30 neto), sin distinguirse de cero |
 
-De p63 solo se publica la parte de OSAP: los datos de FINRA no se usan en ningún modelo. No se publican datos de terceros: precios, capitalizaciones, rentabilidades de fondos, letras del Tesoro ni series de Kenneth French. Los ficheros `*_sin_precios.csv`, `*_sin_letras.csv` y `p60_*_replica.csv` son versiones recortadas; las huellas de los preregistros corresponden a los originales. Los `*_lanza_*.sh` leen la identidad para la SEC de `pilot/.env`, que no se sube. `reproducir/` aún no cubre p37–p76. Señales por empresa de Open Source Asset Pricing (Chen y Zimmermann), CC BY 4.0; carteras de Jensen, Kelly y Pedersen, CC BY-NC 4.0.
+De p63 solo se publica la parte de OSAP: los datos de FINRA no se usan en ningún modelo. No se publican datos de terceros: precios, capitalizaciones, rentabilidades de fondos, letras del Tesoro ni series de Kenneth French. Los ficheros `*_sin_precios.csv`, `*_sin_letras.csv` y `p60_*_replica.csv` son versiones recortadas; las huellas de los preregistros corresponden a los originales. Los `*_lanza_*.sh` leen la identidad para la SEC de `pilot/.env`, que no se sube. `reproducir/` aún no cubre p37–p77. Señales por empresa de Open Source Asset Pricing (Chen y Zimmermann), CC BY 4.0; carteras de Jensen, Kelly y Pedersen, CC BY-NC 4.0.
 
 ## Réplica de Muse1 (`muse1_replica/`)
 
